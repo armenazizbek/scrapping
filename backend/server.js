@@ -14,6 +14,7 @@ const betssonRoutes = require('./routes/betsson');
 const betliveRoutes = require('./routes/betlive');
 const tipsportRoutes = require('./routes/tipsport');
 const pinnacleRoutes = require('./routes/pinnacle');
+const surebetsRoutes = require('./routes/surebets');
 
 app.use('/api/toto', totoRoutes);
 app.use('/api/vivaro', vivaroRoutes);
@@ -23,6 +24,7 @@ app.use('/api/betsson', betssonRoutes);
 app.use('/api/betlive', betliveRoutes);
 app.use('/api/tipsport', tipsportRoutes);
 app.use('/api/pinnacle', pinnacleRoutes);
+app.use('/api/surebets', surebetsRoutes);
 
 // ── Provider Registry (used by frontend to list available providers) ──────────
 app.get('/api/providers', (req, res) => {
