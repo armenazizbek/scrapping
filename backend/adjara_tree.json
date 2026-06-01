@@ -1,0 +1,6430 @@
+[
+  {
+    "id": 1,
+    "name": "Football",
+    "externalIds": {
+      "91": "91111",
+      "iconId": "soccer",
+      "imgUnified": "21116",
+      "RampFeed": "6",
+      "betradarUnified": "sr:sport:1",
+      "RotoWireFeed": "91111",
+      "LSportsFeed": "71116046",
+      "PerformFeed": "2"
+    },
+    "priority": 1,
+    "templateId": 11,
+    "matchCount": 264,
+    "inPlayMatchCount": 5,
+    "tournamentCount": 17,
+    "inPlayTournamentCount": 17,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 500000038,
+        "name": "Brazil",
+        "priority": 11,
+        "templateId": 11,
+        "iconCode": "BRA",
+        "matchCount": 22,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 827,
+            "name": "Brazilian Carioca Matches",
+            "externalIds": {
+              "RampFeed": "9453",
+              "betradarUnified": "sr:tournament:92",
+              "LSportsFeed": "711234694"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          },
+          {
+            "id": 677,
+            "name": "Brazilian Serie B",
+            "externalIds": {
+              "RampFeed": "7103",
+              "betradarUnified": "sr:tournament:390"
+            },
+            "priority": 2,
+            "templateId": 309,
+            "matchCount": 4,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          },
+          {
+            "id": 4450,
+            "name": "Brazilian Copa do Nordeste",
+            "externalIds": {
+              "RampFeed": "30121",
+              "betradarUnified": "sr:tournament:1596"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          },
+          {
+            "id": 6789,
+            "name": "Brazilian Serie D",
+            "externalIds": {
+              "RampFeed": "30208",
+              "betradarUnified": "sr:tournament:15335"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 4,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          },
+          {
+            "id": 6406,
+            "name": "Brazilian Serie C",
+            "externalIds": {
+              "RampFeed": "27950",
+              "betradarUnified": "sr:tournament:1281"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          },
+          {
+            "id": 26,
+            "name": "Brazilian U20",
+            "externalIds": {
+              "RampFeed": "26831",
+              "betradarUnified": "sr:simple_tournament:108272",
+              "LSportsFeed": "711221725"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          },
+          {
+            "id": 4701,
+            "name": "Brazilian Cup",
+            "externalIds": {
+              "RampFeed": "3662",
+              "betradarUnified": "sr:tournament:373",
+              "LSportsFeed": "711227388"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 7,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000038
+          }
+        ]
+      },
+      {
+        "id": 500000006,
+        "name": "Norway",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "NOR",
+        "matchCount": 4,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1096,
+            "name": "Norwegian 1st Division",
+            "externalIds": {
+              "imgUnified": "21116982",
+              "RampFeed": "3854",
+              "betradarUnified": "sr:tournament:22"
+            },
+            "priority": 0,
+            "templateId": 300,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000006
+          },
+          {
+            "id": 39,
+            "name": "Norwegian 3rd Division",
+            "externalIds": {
+              "RampFeed": "29481",
+              "betradarUnified": "sr:tournament:24646"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000006
+          }
+        ]
+      },
+      {
+        "id": 500000067,
+        "name": "Zimbabwe",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "ZWE",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1193,
+            "name": "Zimbabwe Premier League",
+            "externalIds": {
+              "RampFeed": "35522",
+              "betradarUnified": "sr:tournament:23479",
+              "LSportsFeed": "711212554"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000067
+          }
+        ]
+      },
+      {
+        "id": 500000023,
+        "name": "Romania",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "ROU",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 6388,
+            "name": "Romanian Matches",
+            "externalIds": {
+              "RampFeed": "7230",
+              "betradarUnified": "sr:simple_tournament:92323"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000023
+          }
+        ]
+      },
+      {
+        "id": 500000141,
+        "name": "International",
+        "priority": 1,
+        "templateId": 11,
+        "iconCode": "INT",
+        "matchCount": 102,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 16,
+        "inPlayTournamentCount": 16,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 12611,
+            "name": "FIFA World Cup ",
+            "externalIds": {
+              "RampFeed": "49532",
+              "betradarUnified": "sr:tournament:16",
+              "RotoWireFeed": "91121_7",
+              "LSportsFeed": "711231004"
+            },
+            "priority": 2,
+            "templateId": 309,
+            "matchCount": 69,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 16,
+            "inPlayTournamentCount": 16,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 11,
+            "featuredPriority": 7,
+            "sportId": 1,
+            "categoryId": 500000141
+          },
+          {
+            "id": 1759,
+            "name": "Friendlies International",
+            "externalIds": {
+              "imgUnified": "21118110",
+              "RampFeed": "49473",
+              "betradarUnified": "sr:tournament:24990",
+              "LSportsFeed": "711233078"
+            },
+            "priority": 27,
+            "templateId": 11,
+            "matchCount": 33,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 9,
+            "featuredPriority": 6,
+            "sportId": 1,
+            "categoryId": 500000141
+          }
+        ]
+      },
+      {
+        "id": 500000036,
+        "name": "Bolivia",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "BOL",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 672,
+            "name": "Bolivia. Premier Division",
+            "externalIds": {
+              "RampFeed": "29325",
+              "betradarUnified": "sr:simple_tournament:4330",
+              "LSportsFeed": "711225006"
+            },
+            "priority": 1,
+            "templateId": 11,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000036
+          }
+        ]
+      },
+      {
+        "id": 500000066,
+        "name": "USA",
+        "priority": 12,
+        "templateId": 11,
+        "iconCode": "USA",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 6055,
+            "name": "USL League Two",
+            "externalIds": {
+              "RampFeed": "30231",
+              "betradarUnified": "sr:tournament:28743"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000066
+          },
+          {
+            "id": 1032,
+            "name": "US United Soccer League",
+            "externalIds": {
+              "RampFeed": "11558",
+              "betradarUnified": "sr:tournament:28163"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000066
+          }
+        ]
+      },
+      {
+        "id": 500000011,
+        "name": "Algeria",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "DZA",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1080,
+            "name": "Algeria. Ligue 1",
+            "externalIds": {
+              "RampFeed": "18813",
+              "betradarUnified": "sr:tournament:841",
+              "LSportsFeed": "71121730"
+            },
+            "priority": 1,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000011
+          }
+        ]
+      },
+      {
+        "id": 500000015,
+        "name": "Peru",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "PER",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 834,
+            "name": "Peruvian Segunda Division",
+            "externalIds": {
+              "RampFeed": "30083",
+              "betradarUnified": "sr:simple_tournament:69593"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000015
+          }
+        ]
+      },
+      {
+        "id": 500000084,
+        "name": "Estonia",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "EST",
+        "matchCount": 5,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 951,
+            "name": "Estonian Esiliiga",
+            "externalIds": {
+              "imgUnified": "21117829",
+              "RampFeed": "29342",
+              "betradarUnified": "sr:tournament:678",
+              "LSportsFeed": "711211718"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000084
+          },
+          {
+            "id": 953,
+            "name": "Estonian Esiliiga B",
+            "externalIds": {
+              "RampFeed": "29193",
+              "betradarUnified": "sr:tournament:35797",
+              "LSportsFeed": "711211568"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000084
+          }
+        ]
+      },
+      {
+        "id": 500000190,
+        "name": "Football - Simulated SRL",
+        "priority": 0,
+        "templateId": 145,
+        "matchCount": 5,
+        "inPlayMatchCount": 2,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 13367,
+            "name": "Simulated SRL Friendlies",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:36215"
+            },
+            "priority": 0,
+            "templateId": 145,
+            "matchCount": 5,
+            "inPlayMatchCount": 2,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000190
+          }
+        ]
+      },
+      {
+        "id": 500000072,
+        "name": "Morocco",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "MAR",
+        "matchCount": 5,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 801,
+            "name": "Moroccan Botola Pro 1",
+            "externalIds": {
+              "RampFeed": "18815",
+              "betradarUnified": "sr:tournament:937"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 5,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000072
+          }
+        ]
+      },
+      {
+        "id": 500000057,
+        "name": "Colombia",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "COL",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 651,
+            "name": "Colombia.Primera A",
+            "externalIds": {
+              "RampFeed": "27654",
+              "betradarUnified": "sr:tournament:27072"
+            },
+            "priority": 1,
+            "templateId": 302,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000057
+          },
+          {
+            "id": 24665,
+            "name": "Colombian Liga Femenina Profesional",
+            "externalIds": {
+              "RampFeed": "102130"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000057
+          }
+        ]
+      },
+      {
+        "id": 500000020,
+        "name": "Australia",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "AUS",
+        "matchCount": 6,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 4744,
+            "name": "Australia. NPL - Queensland",
+            "externalIds": {
+              "imgUnified": "21118398",
+              "RampFeed": "27151",
+              "betradarUnified": "sr:tournament:32341"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000020
+          },
+          {
+            "id": 12575,
+            "name": "Australian Queensland Premier League",
+            "externalIds": {
+              "RampFeed": "54176"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000020
+          },
+          {
+            "id": 24474,
+            "name": "Australian Victoria PL 1",
+            "externalIds": {
+              "imgUnified": "21118126",
+              "RampFeed": "101913"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000020
+          },
+          {
+            "id": 24605,
+            "name": "Australian NPL Northern NSW Ladies",
+            "externalIds": {
+              "imgUnified": "21118403",
+              "RampFeed": "102030"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000020
+          }
+        ]
+      },
+      {
+        "id": 500000091,
+        "name": "Germany",
+        "priority": 5,
+        "templateId": 11,
+        "iconCode": "DEU",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 9724,
+            "name": "German Regionalliga Playoffs",
+            "externalIds": {
+              "RampFeed": "52930",
+              "betradarUnified": "sr:tournament:36943"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000091
+          }
+        ]
+      },
+      {
+        "id": 500000081,
+        "name": "Ecuador",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "ECU",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1031,
+            "name": "Ecuador. Serie A",
+            "externalIds": {
+              "RampFeed": "7106",
+              "betradarUnified": "sr:tournament:240"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000081
+          }
+        ]
+      },
+      {
+        "id": 500000053,
+        "name": "Chile",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "CHL",
+        "matchCount": 10,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 19,
+            "name": "Chilean Primera Division",
+            "externalIds": {
+              "RampFeed": "29252",
+              "betradarUnified": "sr:tournament:27665",
+              "LSportsFeed": "711218279"
+            },
+            "priority": 1,
+            "templateId": 283,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000053
+          },
+          {
+            "id": 604,
+            "name": "Chilean Primera B",
+            "externalIds": {
+              "RampFeed": "22599",
+              "betradarUnified": "sr:tournament:1240"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000053
+          }
+        ]
+      },
+      {
+        "id": 500000013,
+        "name": "Paraguay",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "PRY",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 23690,
+            "name": "Paraguayan Division Intermedia",
+            "externalIds": {
+              "RampFeed": "30092"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000013
+          }
+        ]
+      },
+      {
+        "id": 500000019,
+        "name": "Portugal",
+        "priority": 8,
+        "templateId": 11,
+        "iconCode": "PRT",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 26899,
+            "name": "Portuguese U23 Cup",
+            "externalIds": {
+              "RampFeed": "101598"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000019
+          }
+        ]
+      },
+      {
+        "id": 500000142,
+        "name": "International Youth",
+        "priority": 14,
+        "templateId": 11,
+        "matchCount": 4,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 2127,
+            "name": "U19 Internationals",
+            "externalIds": {
+              "RampFeed": "3269",
+              "betradarUnified": "sr:simple_tournament:70722",
+              "LSportsFeed": "711211746"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000142
+          },
+          {
+            "id": 16941,
+            "name": "Toulon Tournament",
+            "externalIds": {
+              "RampFeed": "16649",
+              "LSportsFeed": "711258680"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000142
+          }
+        ]
+      },
+      {
+        "id": 500000109,
+        "name": "Japan",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "JPN",
+        "matchCount": 11,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 26150,
+            "name": "Japanese J. League 2/3 100 Year Vision",
+            "externalIds": {
+              "RampFeed": "102773"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000109
+          },
+          {
+            "id": 26109,
+            "name": "Japanese J. League Special Tournament",
+            "externalIds": {
+              "RampFeed": "102744"
+            },
+            "priority": 2,
+            "templateId": 11,
+            "matchCount": 10,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000109
+          }
+        ]
+      },
+      {
+        "id": 500000082,
+        "name": "Egypt",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "EGY",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 11996,
+            "name": "Egyptian League Cup",
+            "externalIds": {
+              "RampFeed": "54824",
+              "betradarUnified": "sr:tournament:36193"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000082
+          }
+        ]
+      },
+      {
+        "id": 500000056,
+        "name": "Ukraine",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "UKR",
+        "matchCount": 6,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 755,
+            "name": "Ukrainian Persha Liga",
+            "externalIds": {
+              "RampFeed": "29666",
+              "betradarUnified": "sr:tournament:691",
+              "LSportsFeed": "71123039"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000056
+          }
+        ]
+      },
+      {
+        "id": 500000209,
+        "name": "Daily Offer",
+        "priority": 15,
+        "templateId": 11,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 500000028,
+            "name": "Daily Offer",
+            "priority": 1,
+            "templateId": 224,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 12,
+            "featuredPriority": 8,
+            "sportId": 1,
+            "categoryId": 500000209
+          }
+        ]
+      },
+      {
+        "id": 500000116,
+        "name": "Luxembourg",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "LUX",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 600,
+            "name": "Luxembourg Division Nationale",
+            "externalIds": {
+              "RampFeed": "23706",
+              "betradarUnified": "sr:tournament:690"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000116
+          }
+        ]
+      },
+      {
+        "id": 500000041,
+        "name": "South Korea",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "KOR",
+        "matchCount": 8,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1023,
+            "name": "South Korean K League Challenge",
+            "externalIds": {
+              "RampFeed": "30311",
+              "betradarUnified": "sr:tournament:777",
+              "LSportsFeed": "711228898"
+            },
+            "priority": 0,
+            "templateId": 300,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000041
+          }
+        ]
+      },
+      {
+        "id": 500000111,
+        "name": "Kenya",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "KEN",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 25173,
+            "name": "Kenyan National Super League",
+            "externalIds": {
+              "RampFeed": "102420"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000111
+          }
+        ]
+      },
+      {
+        "id": 2520,
+        "name": "Sierra Leone",
+        "externalIds": {
+          "betradarUnified": "sr:category:963"
+        },
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "SLE",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 24465,
+            "name": "Sierra Leone Premier League",
+            "externalIds": {
+              "RampFeed": "101938"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 2520
+          }
+        ]
+      },
+      {
+        "id": 500000100,
+        "name": "Iceland",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "ISL",
+        "matchCount": 4,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 6011,
+            "name": "Icelandic 3 Deild",
+            "externalIds": {
+              "RampFeed": "29452",
+              "betradarUnified": "sr:tournament:28879"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000100
+          },
+          {
+            "id": 6004,
+            "name": "Icelandic 2 Deild",
+            "externalIds": {
+              "RampFeed": "29506",
+              "betradarUnified": "sr:tournament:15283",
+              "LSportsFeed": "71124387"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000100
+          },
+          {
+            "id": 6005,
+            "name": "Icelandic 1 Deild",
+            "externalIds": {
+              "RampFeed": "29436",
+              "betradarUnified": "sr:tournament:675"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000100
+          }
+        ]
+      },
+      {
+        "id": 500000058,
+        "name": "Uruguay",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "URY",
+        "matchCount": 14,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 57,
+            "name": "Uruguayan Primera Division",
+            "externalIds": {
+              "RampFeed": "3446",
+              "betradarUnified": "sr:tournament:278",
+              "LSportsFeed": "7112821"
+            },
+            "priority": 0,
+            "templateId": 300,
+            "matchCount": 10,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000058
+          },
+          {
+            "id": 903,
+            "name": "Uruguayan Reserves",
+            "externalIds": {
+              "RampFeed": "30213",
+              "betradarUnified": "sr:simple_tournament:16440"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 4,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000058
+          }
+        ]
+      },
+      {
+        "id": 500000087,
+        "name": "Finland",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "FIN",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 20879,
+            "name": "Finland. Ykkosliiga",
+            "externalIds": {
+              "RampFeed": "97467",
+              "LSportsFeed": "711276485"
+            },
+            "priority": 2,
+            "templateId": 300,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000087
+          }
+        ]
+      },
+      {
+        "id": 500000118,
+        "name": "International Clubs",
+        "priority": 13,
+        "templateId": 11,
+        "iconCode": "INC",
+        "matchCount": 15,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1791,
+            "name": "CONMEBOL Copa Sudamericana",
+            "externalIds": {
+              "RampFeed": "49644",
+              "betradarUnified": "sr:tournament:480"
+            },
+            "priority": 12,
+            "templateId": 309,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000118
+          },
+          {
+            "id": 1615,
+            "name": "CONMEBOL Copa Libertadores",
+            "externalIds": {
+              "RampFeed": "3062",
+              "betradarUnified": "sr:tournament:384",
+              "LSportsFeed": "711227738"
+            },
+            "priority": 11,
+            "templateId": 309,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000118
+          },
+          {
+            "id": 55,
+            "name": "Friendly Matches",
+            "externalIds": {
+              "imgUnified": "21117763",
+              "RampFeed": "2230",
+              "betradarUnified": "sr:simple_tournament:100984",
+              "LSportsFeed": "711268914"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000118
+          }
+        ]
+      },
+      {
+        "id": 500000001,
+        "name": "Argentina",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "ARG",
+        "matchCount": 9,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 697,
+            "name": "Argentinian Primera C",
+            "externalIds": {
+              "RampFeed": "29213",
+              "betradarUnified": "sr:tournament:26174"
+            },
+            "priority": 4,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000001
+          },
+          {
+            "id": 685,
+            "name": "Argentina. Primera B Metropolitana",
+            "externalIds": {
+              "RampFeed": "29246",
+              "betradarUnified": "sr:tournament:1347"
+            },
+            "priority": 2,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000001
+          },
+          {
+            "id": 1244,
+            "name": "Argentina. Argentinian Cup",
+            "externalIds": {
+              "RampFeed": "29290"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 5,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000001
+          }
+        ]
+      },
+      {
+        "id": 500000004,
+        "name": "Sweden",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "SWE",
+        "matchCount": 6,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 1004,
+            "name": "Swedish Division 1",
+            "externalIds": {
+              "RampFeed": "29544",
+              "betradarUnified": "sr:tournament:68",
+              "LSportsFeed": "711222055"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000004
+          }
+        ]
+      },
+      {
+        "id": 500000048,
+        "name": "Thailand",
+        "priority": 0,
+        "templateId": 11,
+        "iconCode": "THA",
+        "matchCount": 2,
+        "inPlayMatchCount": 2,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 24205,
+            "name": "Chang U Champion Cup",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:169605"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 2,
+            "inPlayMatchCount": 2,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 500000048
+          }
+        ]
+      },
+      {
+        "id": 2408,
+        "name": "Thailand",
+        "externalIds": {
+          "LSportsFeed": "711130_6046"
+        },
+        "priority": 0,
+        "templateId": 11,
+        "matchCount": 1,
+        "inPlayMatchCount": 1,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 1,
+        "leagues": [
+          {
+            "id": 22261,
+            "name": "Universities Championship",
+            "externalIds": {
+              "LSportsFeed": "711281707"
+            },
+            "priority": 0,
+            "templateId": 11,
+            "matchCount": 1,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 1,
+            "categoryId": 2408
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Basketball",
+    "externalIds": {
+      "91": "91112",
+      "iconId": "basketball",
+      "imgUnified": "21118",
+      "RampFeed": "16",
+      "betradarUnified": "sr:sport:2",
+      "RotoWireFeed": "91112",
+      "LSportsFeed": "711148242",
+      "PerformFeed": "4"
+    },
+    "priority": 3,
+    "templateId": 12,
+    "matchCount": 46,
+    "inPlayMatchCount": 1,
+    "tournamentCount": 7,
+    "inPlayTournamentCount": 7,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 338,
+        "name": "Israel",
+        "externalIds": {
+          "imgUnified": "2111260",
+          "betradarUnified": "sr:category:188"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "ISR",
+        "matchCount": 6,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 148,
+            "name": "Israel. Super League",
+            "externalIds": {
+              "imgUnified": "21118243",
+              "RampFeed": "13185",
+              "betradarUnified": "sr:tournament:1197"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 338
+          }
+        ]
+      },
+      {
+        "id": 347,
+        "name": "Brazil",
+        "externalIds": {
+          "imgUnified": "2111119",
+          "betradarUnified": "sr:category:263",
+          "LSportsFeed": "7111183_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "BRA",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 15817,
+            "name": "Women. Brazil. LBF",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:39171"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 347
+          },
+          {
+            "id": 167,
+            "name": "Brazil. NBB",
+            "externalIds": {
+              "imgUnified": "21112508",
+              "RampFeed": "25574",
+              "betradarUnified": "sr:tournament:1562"
+            },
+            "priority": 1,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 347
+          }
+        ]
+      },
+      {
+        "id": 323,
+        "name": "Germany",
+        "externalIds": {
+          "betradarUnified": "sr:category:111",
+          "LSportsFeed": "7111161_48242"
+        },
+        "priority": 0,
+        "templateId": 69,
+        "iconCode": "DEU",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 107,
+            "name": "Germany. BBL",
+            "externalIds": {
+              "RampFeed": "6965",
+              "betradarUnified": "sr:tournament:227",
+              "LSportsFeed": "7112621"
+            },
+            "priority": 1,
+            "templateId": 69,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 323
+          }
+        ]
+      },
+      {
+        "id": 331,
+        "name": "Greece",
+        "externalIds": {
+          "imgUnified": "2111312",
+          "betradarUnified": "sr:category:108"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "GRC",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 130,
+            "name": "Greece. A1 League",
+            "externalIds": {
+              "imgUnified": "21118230",
+              "RampFeed": "6968",
+              "betradarUnified": "sr:tournament:304"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 331
+          }
+        ]
+      },
+      {
+        "id": 427,
+        "name": "Puerto Rico",
+        "externalIds": {
+          "betradarUnified": "sr:category:844"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "PRI",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 4844,
+            "name": "Puerto Rico. BSN",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:31943"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 427
+          }
+        ]
+      },
+      {
+        "id": 321,
+        "name": "France",
+        "externalIds": {
+          "imgUnified": "211127",
+          "betradarUnified": "sr:category:110",
+          "LSportsFeed": "7111147_48242"
+        },
+        "priority": 0,
+        "templateId": 12,
+        "iconCode": "FRA",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 102,
+            "name": "France. Pro A",
+            "externalIds": {
+              "imgUnified": "21112480",
+              "betradarUnified": "sr:tournament:156"
+            },
+            "priority": 0,
+            "templateId": 12,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 321
+          }
+        ]
+      },
+      {
+        "id": 349,
+        "name": "Philippines",
+        "externalIds": {
+          "imgUnified": "211128",
+          "betradarUnified": "sr:category:539"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "PHL",
+        "matchCount": 3,
+        "inPlayMatchCount": 1,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 18203,
+            "name": "Philippines. MPBL",
+            "externalIds": {
+              "LSportsFeed": "711226145"
+            },
+            "priority": 0,
+            "templateId": 256,
+            "matchCount": 3,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 349
+          }
+        ]
+      },
+      {
+        "id": 320,
+        "name": "International",
+        "externalIds": {
+          "imgUnified": "211174",
+          "RampFeed": "146",
+          "betradarUnified": "sr:category:103",
+          "LSportsFeed": "7111248_48242"
+        },
+        "priority": 1,
+        "templateId": 12,
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 89,
+            "name": "VTB United League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1438"
+            },
+            "priority": 11,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 320
+          }
+        ]
+      },
+      {
+        "id": 334,
+        "name": "Slovenia",
+        "externalIds": {
+          "betradarUnified": "sr:category:292",
+          "LSportsFeed": "711185_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "SVN",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 142,
+            "name": "Slovenia. KBM",
+            "externalIds": {
+              "RampFeed": "13198",
+              "betradarUnified": "sr:tournament:745"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 334
+          }
+        ]
+      },
+      {
+        "id": 325,
+        "name": "Czech Republic",
+        "externalIds": {
+          "betradarUnified": "sr:category:154",
+          "LSportsFeed": "7111202_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "CZE",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 113,
+            "name": "Czech Republic. NBL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:250",
+              "LSportsFeed": "7112840"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 325
+          }
+        ]
+      },
+      {
+        "id": 360,
+        "name": "Argentina",
+        "externalIds": {
+          "imgUnified": "2111120",
+          "betradarUnified": "sr:category:264",
+          "LSportsFeed": "7111203_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "ARG",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 9688,
+            "name": "Argentina. La Liga",
+            "externalIds": {
+              "imgUnified": "21118281",
+              "RampFeed": "48878",
+              "betradarUnified": "sr:tournament:34496",
+              "LSportsFeed": "711243517"
+            },
+            "priority": 0,
+            "templateId": 256,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 360
+          }
+        ]
+      },
+      {
+        "id": 319,
+        "name": "USA",
+        "externalIds": {
+          "RampFeed": "16",
+          "betradarUnified": "sr:category:15",
+          "LSportsFeed": "71114_48242"
+        },
+        "priority": 2,
+        "templateId": 12,
+        "iconCode": "USA",
+        "matchCount": 7,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 4,
+        "inPlayTournamentCount": 4,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 8804,
+            "name": "NCAA Division I National Championship",
+            "externalIds": {
+              "RampFeed": "71563",
+              "betradarUnified": "sr:tournament:28370"
+            },
+            "priority": 0,
+            "templateId": 12,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 319
+          },
+          {
+            "id": 4491,
+            "name": "WNBA",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:486"
+            },
+            "priority": 9,
+            "templateId": 69,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 319
+          },
+          {
+            "id": 19625,
+            "name": "NBA",
+            "externalIds": {
+              "RampFeed": "19476",
+              "betradarUnified": "sr:tournament:132",
+              "LSportsFeed": "711264"
+            },
+            "priority": 5,
+            "templateId": 250,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 1,
+            "featuredPriority": 11,
+            "sportId": 2,
+            "categoryId": 319
+          },
+          {
+            "id": 8820,
+            "name": "Ncaa Division I National Championship, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:33946"
+            },
+            "priority": 0,
+            "templateId": 12,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 319
+          }
+        ]
+      },
+      {
+        "id": 332,
+        "name": "Turkey",
+        "externalIds": {
+          "betradarUnified": "sr:category:112",
+          "LSportsFeed": "7111103_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "TUR",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 136,
+            "name": "Turkey. TBSL",
+            "externalIds": {
+              "RampFeed": "10545",
+              "betradarUnified": "sr:tournament:519"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 332
+          }
+        ]
+      },
+      {
+        "id": 327,
+        "name": "Poland",
+        "externalIds": {
+          "betradarUnified": "sr:category:284",
+          "LSportsFeed": "711122_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "POL",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 120,
+            "name": "Poland. PLK",
+            "externalIds": {
+              "RampFeed": "8363",
+              "betradarUnified": "sr:tournament:263"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 327
+          }
+        ]
+      },
+      {
+        "id": 353,
+        "name": "Romania",
+        "externalIds": {
+          "betradarUnified": "sr:category:324"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "ROU",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 179,
+            "name": "Romania. LNB",
+            "externalIds": {
+              "RampFeed": "48986",
+              "betradarUnified": "sr:tournament:1948"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 353
+          }
+        ]
+      },
+      {
+        "id": 370,
+        "name": "Venezuela",
+        "externalIds": {
+          "betradarUnified": "sr:category:839"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "VEN",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 8849,
+            "name": "Superliga",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:34024"
+            },
+            "priority": 0,
+            "templateId": 69,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 370
+          }
+        ]
+      },
+      {
+        "id": 350,
+        "name": "Bulgaria",
+        "externalIds": {
+          "betradarUnified": "sr:category:372"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "BGR",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 174,
+            "name": "Bulgaria. NBL",
+            "externalIds": {
+              "RampFeed": "50219",
+              "betradarUnified": "sr:tournament:1920"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 350
+          }
+        ]
+      },
+      {
+        "id": 326,
+        "name": "Italy",
+        "externalIds": {
+          "imgUnified": "211126",
+          "betradarUnified": "sr:category:107"
+        },
+        "priority": 0,
+        "templateId": 69,
+        "iconCode": "ITA",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 116,
+            "name": "Italy. Serie A",
+            "externalIds": {
+              "imgUnified": "21117520",
+              "RampFeed": "6966",
+              "betradarUnified": "sr:tournament:262"
+            },
+            "priority": 0,
+            "templateId": 12,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 326
+          }
+        ]
+      },
+      {
+        "id": 409,
+        "name": "New Zealand",
+        "externalIds": {
+          "betradarUnified": "sr:category:277"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "NZL",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 6041,
+            "name": "New Zealand. NBL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:28543"
+            },
+            "priority": 1,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 409
+          }
+        ]
+      },
+      {
+        "id": 328,
+        "name": "Spain",
+        "externalIds": {
+          "imgUnified": "2111297",
+          "betradarUnified": "sr:category:109",
+          "LSportsFeed": "7111142_48242"
+        },
+        "priority": 0,
+        "templateId": 69,
+        "iconCode": "ESP",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 123,
+            "name": "Spain.  Liga ACB",
+            "externalIds": {
+              "imgUnified": "21113792",
+              "betradarUnified": "sr:tournament:264",
+              "LSportsFeed": "71123111"
+            },
+            "priority": 1,
+            "templateId": 12,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 13,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 328
+          }
+        ]
+      },
+      {
+        "id": 333,
+        "name": "Croatia",
+        "externalIds": {
+          "betradarUnified": "sr:category:190"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "HRV",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 140,
+            "name": "Croatia. Premier League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:579"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 333
+          }
+        ]
+      },
+      {
+        "id": 337,
+        "name": "Lithuania",
+        "externalIds": {
+          "imgUnified": "2111123",
+          "betradarUnified": "sr:category:168",
+          "LSportsFeed": "7111128_48242"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "LTU",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 146,
+            "name": "Lithuania. LKL",
+            "externalIds": {
+              "imgUnified": "21116384",
+              "RampFeed": "20607",
+              "betradarUnified": "sr:tournament:975"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 337
+          }
+        ]
+      },
+      {
+        "id": 378,
+        "name": "Chinese Taipei",
+        "externalIds": {
+          "betradarUnified": "sr:category:1120"
+        },
+        "priority": 0,
+        "templateId": 70,
+        "iconCode": "TWN",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 2,
+        "leagues": [
+          {
+            "id": 22081,
+            "name": "TPBL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:44675"
+            },
+            "priority": 0,
+            "templateId": 70,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 2,
+            "categoryId": 378
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Baseball",
+    "externalIds": {
+      "iconId": "baseball",
+      "betradarUnified": "sr:sport:3",
+      "PerformFeed": "120"
+    },
+    "priority": 0,
+    "templateId": 20,
+    "matchCount": 9,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 2,
+    "inPlayTournamentCount": 2,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 3,
+        "name": "USA",
+        "externalIds": {
+          "betradarUnified": "sr:category:16"
+        },
+        "priority": 2,
+        "templateId": 20,
+        "iconCode": "USA",
+        "matchCount": 9,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 3,
+        "leagues": [
+          {
+            "id": 75,
+            "name": "MLB",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:109"
+            },
+            "priority": 1,
+            "templateId": 20,
+            "matchCount": 9,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 1,
+            "featuredPriority": 0,
+            "sportId": 3,
+            "categoryId": 3
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Japan",
+        "externalIds": {
+          "betradarUnified": "sr:category:211"
+        },
+        "priority": 0,
+        "templateId": 20,
+        "iconCode": "JPN",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 3,
+        "leagues": [
+          {
+            "id": 77,
+            "name": "Professional Baseball",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1036"
+            },
+            "priority": 0,
+            "templateId": 20,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 3,
+            "categoryId": 4
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Republic of Korea",
+        "externalIds": {
+          "betradarUnified": "sr:category:384"
+        },
+        "priority": 0,
+        "templateId": 76,
+        "iconCode": "KOR",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 3,
+        "leagues": [
+          {
+            "id": 78,
+            "name": "KBO League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:2541"
+            },
+            "priority": 0,
+            "templateId": 76,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 3,
+            "categoryId": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ice Hockey",
+    "externalIds": {
+      "91": "91113",
+      "iconId": "ice-hockey",
+      "imgUnified": "21112",
+      "betradarUnified": "sr:sport:4",
+      "RotoWireFeed": "91113",
+      "PerformFeed": "109"
+    },
+    "priority": 4,
+    "templateId": 13,
+    "matchCount": 3,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1452,
+        "name": "USA",
+        "externalIds": {
+          "imgUnified": "21113",
+          "betradarUnified": "sr:category:37"
+        },
+        "priority": 2,
+        "templateId": 13,
+        "iconCode": "USA",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 4,
+        "leagues": [
+          {
+            "id": 455,
+            "name": "AHL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:844"
+            },
+            "priority": 0,
+            "templateId": 13,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 4,
+            "categoryId": 1452
+          },
+          {
+            "id": 454,
+            "name": "NHL",
+            "externalIds": {
+              "91": "91123_1",
+              "imgUnified": "21113238",
+              "betradarUnified": "sr:tournament:234",
+              "RotoWireFeed": "91123_1"
+            },
+            "priority": 1,
+            "templateId": 13,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 3,
+            "featuredPriority": 12,
+            "sportId": 4,
+            "categoryId": 1452
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Tennis",
+    "externalIds": {
+      "iconId": "tennis",
+      "imgUnified": "21115",
+      "RampFeed": "13",
+      "betradarUnified": "sr:sport:5",
+      "LSportsFeed": "711154094",
+      "PerformFeed": "3"
+    },
+    "priority": 2,
+    "templateId": 14,
+    "matchCount": 154,
+    "inPlayMatchCount": 14,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 500000180,
+        "name": "Simulated SRL - Tennis",
+        "priority": 0,
+        "templateId": 150,
+        "matchCount": 14,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 5,
+        "leagues": [
+          {
+            "id": 27103,
+            "name": "Simulated- SRL Spring Invitational Tweed Heads, AUS",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:51822"
+            },
+            "priority": 0,
+            "templateId": 150,
+            "matchCount": 7,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000180
+          },
+          {
+            "id": 27104,
+            "name": "Simulated - SRL Spring Invitational Tweed Heads, AUS, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:51824"
+            },
+            "priority": 0,
+            "templateId": 150,
+            "matchCount": 7,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000180
+          }
+        ]
+      },
+      {
+        "id": 500000090,
+        "name": "ATP Challenger",
+        "priority": 0,
+        "templateId": 14,
+        "matchCount": 94,
+        "inPlayMatchCount": 9,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 5,
+        "leagues": [
+          {
+            "id": 20159,
+            "name": "ATP Challenger Qualifiers",
+            "externalIds": {
+              "RampFeed": "27907",
+              "betradarUnified": "sr:tournament:50272"
+            },
+            "priority": 0,
+            "templateId": 14,
+            "matchCount": 53,
+            "inPlayMatchCount": 8,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000090
+          },
+          {
+            "id": 19218,
+            "name": "ATP Challenger Doubles",
+            "externalIds": {
+              "RampFeed": "85356",
+              "betradarUnified": "sr:tournament:50274"
+            },
+            "priority": 0,
+            "templateId": 14,
+            "matchCount": 7,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000090
+          },
+          {
+            "id": 19217,
+            "name": "ATP Challenger",
+            "externalIds": {
+              "RampFeed": "12579"
+            },
+            "priority": 0,
+            "templateId": 14,
+            "matchCount": 34,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000090
+          }
+        ]
+      },
+      {
+        "id": 500000092,
+        "name": "WTA",
+        "priority": 4,
+        "templateId": 263,
+        "matchCount": 15,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 5,
+        "leagues": [
+          {
+            "id": 20038,
+            "name": "WTA 125k Doubles",
+            "externalIds": {
+              "RampFeed": "85785",
+              "betradarUnified": "sr:tournament:46377"
+            },
+            "priority": 0,
+            "templateId": 263,
+            "matchCount": 4,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000092
+          },
+          {
+            "id": 7342,
+            "name": "Roland Garros. Women. Clay.Doubles France ",
+            "externalIds": {
+              "RampFeed": "16560",
+              "betradarUnified": "sr:tournament:2585"
+            },
+            "priority": 3,
+            "templateId": 263,
+            "matchCount": 5,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000092
+          },
+          {
+            "id": 5085,
+            "name": "Women. Roland Garros. Clay. France",
+            "externalIds": {
+              "RampFeed": "541",
+              "betradarUnified": "sr:tournament:2583"
+            },
+            "priority": 1,
+            "templateId": 263,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 11,
+            "featuredPriority": 10,
+            "sportId": 5,
+            "categoryId": 500000092
+          }
+        ]
+      },
+      {
+        "id": 500000200,
+        "name": "Mixed Doubles",
+        "priority": 0,
+        "templateId": 14,
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 5,
+        "leagues": [
+          {
+            "id": 9665,
+            "name": "Mixed. Roland Garros. Clay. France",
+            "externalIds": {
+              "imgUnified": "21117222",
+              "RampFeed": "11562",
+              "betradarUnified": "sr:tournament:2587"
+            },
+            "priority": 0,
+            "templateId": 263,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000200
+          }
+        ]
+      },
+      {
+        "id": 500000121,
+        "name": "ITF",
+        "priority": 0,
+        "templateId": 142,
+        "matchCount": 19,
+        "inPlayMatchCount": 5,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 5,
+        "leagues": [
+          {
+            "id": 22627,
+            "name": "ITF Qualifiers",
+            "externalIds": {
+              "RampFeed": "85359"
+            },
+            "priority": 0,
+            "templateId": 142,
+            "matchCount": 19,
+            "inPlayMatchCount": 5,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000121
+          }
+        ]
+      },
+      {
+        "id": 500000085,
+        "name": "ATP",
+        "priority": 3,
+        "templateId": 263,
+        "matchCount": 10,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 5,
+        "leagues": [
+          {
+            "id": 7331,
+            "name": "Roland Garros. Men. Clay. Doubles. France",
+            "externalIds": {
+              "RampFeed": "27190",
+              "betradarUnified": "sr:tournament:2581"
+            },
+            "priority": 0,
+            "templateId": 263,
+            "matchCount": 4,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 5,
+            "categoryId": 500000085
+          },
+          {
+            "id": 5051,
+            "name": "Roland Garros. Men. Clay. France ",
+            "externalIds": {
+              "RampFeed": "9149",
+              "betradarUnified": "sr:tournament:2579",
+              "LSportsFeed": "711258996"
+            },
+            "priority": 2,
+            "templateId": 263,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": true,
+            "sportPriority": 10,
+            "featuredPriority": 9,
+            "sportId": 5,
+            "categoryId": 500000085
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Handball",
+    "externalIds": {
+      "iconId": "handball",
+      "imgUnified": "211111",
+      "betradarUnified": "sr:sport:6",
+      "PerformFeed": "108"
+    },
+    "priority": 8,
+    "templateId": 15,
+    "matchCount": 42,
+    "inPlayMatchCount": 1,
+    "tournamentCount": 2,
+    "inPlayTournamentCount": 2,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 984,
+        "name": "Hungary",
+        "externalIds": {
+          "betradarUnified": "sr:category:151"
+        },
+        "priority": 0,
+        "templateId": 15,
+        "iconCode": "HUN",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 368,
+            "name": "Hungary. Nb I",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:816"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 984
+          }
+        ]
+      },
+      {
+        "id": 986,
+        "name": "Poland",
+        "externalIds": {
+          "betradarUnified": "sr:category:311"
+        },
+        "priority": 0,
+        "templateId": 15,
+        "iconCode": "POL",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 371,
+            "name": "Poland. Superliga",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:818"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 986
+          }
+        ]
+      },
+      {
+        "id": 974,
+        "name": "Denmark",
+        "externalIds": {
+          "betradarUnified": "sr:category:59"
+        },
+        "priority": 3,
+        "templateId": 15,
+        "iconCode": "DNK",
+        "matchCount": 4,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 339,
+            "name": "Denmark. Herreligaen",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:157"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 974
+          },
+          {
+            "id": 340,
+            "name": "Women. Denmark. Kvindeligaen",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:158"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 974
+          }
+        ]
+      },
+      {
+        "id": 989,
+        "name": "Israel",
+        "externalIds": {
+          "betradarUnified": "sr:category:410"
+        },
+        "priority": 0,
+        "templateId": 15,
+        "iconCode": "ISR",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 378,
+            "name": "Division 1",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1163"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 989
+          }
+        ]
+      },
+      {
+        "id": 973,
+        "name": "Austria",
+        "externalIds": {
+          "betradarUnified": "sr:category:69"
+        },
+        "priority": 0,
+        "templateId": 15,
+        "iconCode": "AUT",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 336,
+            "name": "Austria. HLA. Meisterliga",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:85"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 973
+          }
+        ]
+      },
+      {
+        "id": 972,
+        "name": "Germany",
+        "externalIds": {
+          "imgUnified": "211133",
+          "betradarUnified": "sr:category:53"
+        },
+        "priority": 4,
+        "templateId": 15,
+        "iconCode": "DEU",
+        "matchCount": 17,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 335,
+            "name": "Germany. 2nd Bundesliga",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:921"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 9,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 972
+          },
+          {
+            "id": 333,
+            "name": "Germany. Bundesliga",
+            "externalIds": {
+              "imgUnified": "21112347",
+              "betradarUnified": "sr:tournament:149"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 972
+          }
+        ]
+      },
+      {
+        "id": 981,
+        "name": "Croatia",
+        "externalIds": {
+          "betradarUnified": "sr:category:214"
+        },
+        "priority": 0,
+        "templateId": 15,
+        "iconCode": "HRV",
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 363,
+            "name": "Croatia. Premijer liga",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:576"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 981
+          }
+        ]
+      },
+      {
+        "id": 975,
+        "name": "France",
+        "externalIds": {
+          "betradarUnified": "sr:category:121"
+        },
+        "priority": 0,
+        "templateId": 15,
+        "iconCode": "FRA",
+        "matchCount": 8,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 345,
+            "name": "France. LNH Starligue",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:159"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 975
+          }
+        ]
+      },
+      {
+        "id": 971,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:73"
+        },
+        "priority": 2,
+        "templateId": 15,
+        "matchCount": 4,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 2,
+        "inPlayTournamentCount": 2,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 315,
+            "name": "Champions League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:30"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 971
+          },
+          {
+            "id": 320,
+            "name": "Women. Champions League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:288"
+            },
+            "priority": 0,
+            "templateId": 15,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 971
+          }
+        ]
+      },
+      {
+        "id": 987,
+        "name": "Russia",
+        "externalIds": {
+          "betradarUnified": "sr:category:302"
+        },
+        "priority": 0,
+        "templateId": 75,
+        "iconCode": "RUS",
+        "matchCount": 2,
+        "inPlayMatchCount": 1,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 6,
+        "leagues": [
+          {
+            "id": 375,
+            "name": "Super League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1143"
+            },
+            "priority": 0,
+            "templateId": 75,
+            "matchCount": 2,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 6,
+            "categoryId": 987
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Gaelic Football",
+    "externalIds": {
+      "iconId": "gaelic-football",
+      "betradarUnified": "sr:sport:135"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 497,
+        "name": "Ireland",
+        "externalIds": {
+          "betradarUnified": "sr:category:1517"
+        },
+        "priority": 0,
+        "templateId": 0,
+        "iconCode": "IRL",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 135,
+        "leagues": [
+          {
+            "id": 2513,
+            "name": "GAA - All Ireland Football Championship",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:28553"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 135,
+            "categoryId": 497
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Gaelic Hurling",
+    "externalIds": {
+      "iconId": "gaelic-hurling",
+      "betradarUnified": "sr:sport:136"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 533,
+        "name": "Ireland",
+        "externalIds": {
+          "betradarUnified": "sr:category:1518"
+        },
+        "priority": 0,
+        "templateId": 0,
+        "iconCode": "IRL",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 136,
+        "leagues": [
+          {
+            "id": 2514,
+            "name": "GAA - All-Ireland Senior Championship",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:28693"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 136,
+            "categoryId": 533
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "name": "E-Soccer",
+    "externalIds": {
+      "iconId": "esport-fifa",
+      "betradarUnified": "sr:sport:137"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 15,
+    "inPlayMatchCount": 8,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 2470,
+        "name": "eAdriatic League",
+        "externalIds": {
+          "betradarUnified": "sr:category:2440"
+        },
+        "priority": 0,
+        "templateId": 274,
+        "matchCount": 7,
+        "inPlayMatchCount": 4,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 137,
+        "leagues": [
+          {
+            "id": 16679,
+            "name": "eAdriatic League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:39749"
+            },
+            "priority": 0,
+            "templateId": 274,
+            "matchCount": 7,
+            "inPlayMatchCount": 4,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 137,
+            "categoryId": 2470
+          }
+        ]
+      },
+      {
+        "id": 2241,
+        "name": "Gt Sports League",
+        "externalIds": {
+          "betradarUnified": "sr:category:2265"
+        },
+        "priority": 0,
+        "templateId": 274,
+        "matchCount": 8,
+        "inPlayMatchCount": 4,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 137,
+        "leagues": [
+          {
+            "id": 8054,
+            "name": "GT Leagues",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:33496"
+            },
+            "priority": 0,
+            "templateId": 274,
+            "matchCount": 8,
+            "inPlayMatchCount": 4,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 137,
+            "categoryId": 2241
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Golf",
+    "externalIds": {
+      "iconId": "golf",
+      "betradarUnified": "sr:sport:9",
+      "PerformFeed": "116"
+    },
+    "priority": 0,
+    "templateId": 43,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 4,
+    "inPlayTournamentCount": 4,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 655,
+        "name": "Men",
+        "externalIds": {
+          "betradarUnified": "sr:category:28"
+        },
+        "priority": 0,
+        "templateId": 43,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 4,
+        "inPlayTournamentCount": 4,
+        "boostCount": 0,
+        "sportId": 9,
+        "leagues": [
+          {
+            "id": 25066,
+            "name": "Ryder Cup 2027",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:177959"
+            },
+            "priority": 0,
+            "templateId": 43,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 9,
+            "categoryId": 655
+          },
+          {
+            "id": 24131,
+            "name": "US Open 2026",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:171614"
+            },
+            "priority": 0,
+            "templateId": 43,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 9,
+            "categoryId": 655
+          },
+          {
+            "id": 24401,
+            "name": "The Open Championship 2026",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:173283"
+            },
+            "priority": 0,
+            "templateId": 43,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 9,
+            "categoryId": 655
+          },
+          {
+            "id": 26760,
+            "name": "US Masters 2027",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:188782"
+            },
+            "priority": 0,
+            "templateId": 43,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 9,
+            "categoryId": 655
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Boxing",
+    "externalIds": {
+      "iconId": "boxing",
+      "RampFeed": "15",
+      "betradarUnified": "sr:sport:10",
+      "PerformFeed": "117"
+    },
+    "priority": 0,
+    "templateId": 26,
+    "matchCount": 37,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 301,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:27"
+        },
+        "priority": 1,
+        "templateId": 26,
+        "matchCount": 37,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 10,
+        "leagues": [
+          {
+            "id": 80,
+            "name": "International Matchups",
+            "externalIds": {
+              "RampFeed": "84566",
+              "betradarUnified": "sr:tournament:24327"
+            },
+            "priority": 0,
+            "templateId": 26,
+            "matchCount": 37,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 10,
+            "categoryId": 301
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Motorsport",
+    "externalIds": {
+      "iconId": "motorsport",
+      "betradarUnified": "sr:sport:11"
+    },
+    "priority": 0,
+    "templateId": 55,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 3,
+    "inPlayTournamentCount": 2,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 790,
+        "name": "Nascar",
+        "externalIds": {
+          "betradarUnified": "sr:category:150"
+        },
+        "priority": 0,
+        "templateId": 55,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 11,
+        "leagues": [
+          {
+            "id": 26164,
+            "name": "Nascar O Reilly Auto Parts Series 2026",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1363510"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 11,
+            "categoryId": 790
+          }
+        ]
+      },
+      {
+        "id": 788,
+        "name": "Formula 1",
+        "externalIds": {
+          "betradarUnified": "sr:category:36"
+        },
+        "priority": 1,
+        "templateId": 55,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 2,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 11,
+        "leagues": [
+          {
+            "id": 24099,
+            "name": "Formula 1 2026",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1285547"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 2,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 11,
+            "categoryId": 788
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Rugby",
+    "externalIds": {
+      "iconId": "rugby",
+      "RampFeed": "12",
+      "betradarUnified": "sr:sport:12",
+      "PerformFeed": "112"
+    },
+    "priority": 0,
+    "templateId": 59,
+    "matchCount": 17,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 9,
+    "inPlayTournamentCount": 9,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 695,
+        "name": "Rugby Union",
+        "externalIds": {
+          "betradarUnified": "sr:category:82"
+        },
+        "priority": 2,
+        "templateId": 59,
+        "matchCount": 8,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 5,
+        "inPlayTournamentCount": 5,
+        "boostCount": 0,
+        "sportId": 12,
+        "leagues": [
+          {
+            "id": 260,
+            "name": "Pro D2",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1147"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          },
+          {
+            "id": 255,
+            "name": "World Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:421"
+            },
+            "priority": 2,
+            "templateId": 59,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 4,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          },
+          {
+            "id": 1766,
+            "name": "Super Rugby",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:422"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          },
+          {
+            "id": 253,
+            "name": "United Rugby Championship",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:419"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          },
+          {
+            "id": 1170,
+            "name": "Six Nations",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:423"
+            },
+            "priority": 1,
+            "templateId": 59,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 2,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          },
+          {
+            "id": 254,
+            "name": "Top 14",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:420"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 3,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          },
+          {
+            "id": 256,
+            "name": "English Premiership",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:424"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 695
+          }
+        ]
+      },
+      {
+        "id": 694,
+        "name": "Rugby League",
+        "externalIds": {
+          "betradarUnified": "sr:category:83"
+        },
+        "priority": 1,
+        "templateId": 59,
+        "matchCount": 9,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 4,
+        "inPlayTournamentCount": 4,
+        "boostCount": 0,
+        "sportId": 12,
+        "leagues": [
+          {
+            "id": 2091,
+            "name": "State of Origin",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:791"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 694
+          },
+          {
+            "id": 1514,
+            "name": "NRL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:294"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 694
+          },
+          {
+            "id": 4443,
+            "name": "World Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:431"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 694
+          },
+          {
+            "id": 249,
+            "name": "Super League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:302"
+            },
+            "priority": 0,
+            "templateId": 59,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 12,
+            "categoryId": 694
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Aussie Rules",
+    "externalIds": {
+      "iconId": "aussie-rules",
+      "betradarUnified": "sr:sport:13",
+      "PerformFeed": "100"
+    },
+    "priority": 0,
+    "templateId": 17,
+    "matchCount": 8,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 693,
+        "name": "Australia",
+        "externalIds": {
+          "betradarUnified": "sr:category:87"
+        },
+        "priority": 1,
+        "templateId": 17,
+        "iconCode": "AUS",
+        "matchCount": 8,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 13,
+        "leagues": [
+          {
+            "id": 1472,
+            "name": "AFL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:656"
+            },
+            "priority": 0,
+            "templateId": 17,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 1,
+            "featuredPriority": 0,
+            "sportId": 13,
+            "categoryId": 693
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "American Football",
+    "externalIds": {
+      "iconId": "american-football",
+      "betradarUnified": "sr:sport:16"
+    },
+    "priority": 0,
+    "templateId": 10,
+    "matchCount": 39,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 2,
+    "inPlayTournamentCount": 2,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1377,
+        "name": "USA",
+        "externalIds": {
+          "betradarUnified": "sr:category:43"
+        },
+        "priority": 1,
+        "templateId": 10,
+        "iconCode": "USA",
+        "matchCount": 36,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 2,
+        "inPlayTournamentCount": 2,
+        "boostCount": 0,
+        "sportId": 16,
+        "leagues": [
+          {
+            "id": 5660,
+            "name": "NFL Preseason",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:233"
+            },
+            "priority": 0,
+            "templateId": 10,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 16,
+            "categoryId": 1377
+          },
+          {
+            "id": 2407,
+            "name": "NCAA Division I, FBS Post Season",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:27625"
+            },
+            "priority": 0,
+            "templateId": 10,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 16,
+            "categoryId": 1377
+          },
+          {
+            "id": 430,
+            "name": "NFL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:31"
+            },
+            "priority": 0,
+            "templateId": 10,
+            "matchCount": 33,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 1,
+            "featuredPriority": 0,
+            "sportId": 16,
+            "categoryId": 1377
+          },
+          {
+            "id": 19257,
+            "name": "UFL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:42133"
+            },
+            "priority": 0,
+            "templateId": 10,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 16,
+            "categoryId": 1377
+          }
+        ]
+      },
+      {
+        "id": 1378,
+        "name": "Canada",
+        "externalIds": {
+          "betradarUnified": "sr:category:93"
+        },
+        "priority": 0,
+        "templateId": 10,
+        "iconCode": "CAN",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 16,
+        "leagues": [
+          {
+            "id": 432,
+            "name": "CFL",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:790"
+            },
+            "priority": 0,
+            "templateId": 10,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 16,
+            "categoryId": 1378
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Cycling",
+    "externalIds": {
+      "iconId": "cycling",
+      "betradarUnified": "sr:sport:17"
+    },
+    "priority": 0,
+    "templateId": 30,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 3,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1431,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:96"
+        },
+        "priority": 0,
+        "templateId": 30,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 3,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 17,
+        "leagues": [
+          {
+            "id": 25710,
+            "name": "UCI ProTour",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1355260"
+            },
+            "priority": 0,
+            "templateId": 30,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 2,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 17,
+            "categoryId": 1431
+          },
+          {
+            "id": 23738,
+            "name": "UCI ProTour",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1280481"
+            },
+            "priority": 0,
+            "templateId": 30,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 17,
+            "categoryId": 1431
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Table Tennis",
+    "externalIds": {
+      "iconId": "table-tennis",
+      "imgUnified": "211124",
+      "RampFeed": "219",
+      "betradarUnified": "sr:sport:20",
+      "PerformFeed": "114"
+    },
+    "priority": 7,
+    "templateId": 34,
+    "matchCount": 55,
+    "inPlayMatchCount": 8,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1613,
+        "name": "Czech Republic",
+        "externalIds": {
+          "betradarUnified": "sr:category:1017"
+        },
+        "priority": 2,
+        "templateId": 34,
+        "iconCode": "CZE",
+        "matchCount": 3,
+        "inPlayMatchCount": 3,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 20,
+        "leagues": [
+          {
+            "id": 12395,
+            "name": "Czech Liga Pro",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:36349"
+            },
+            "priority": 0,
+            "templateId": 303,
+            "matchCount": 3,
+            "inPlayMatchCount": 3,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 5,
+            "featuredPriority": 0,
+            "sportId": 20,
+            "categoryId": 1613
+          }
+        ]
+      },
+      {
+        "id": 1612,
+        "name": "International",
+        "externalIds": {
+          "imgUnified": "2111294",
+          "betradarUnified": "sr:category:88"
+        },
+        "priority": 1,
+        "templateId": 34,
+        "matchCount": 52,
+        "inPlayMatchCount": 5,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 20,
+        "leagues": [
+          {
+            "id": 12447,
+            "name": "TT Elite Series",
+            "externalIds": {
+              "RampFeed": "55059",
+              "betradarUnified": "sr:tournament:36377"
+            },
+            "priority": 0,
+            "templateId": 114,
+            "matchCount": 42,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 20,
+            "categoryId": 1612
+          },
+          {
+            "id": 5196,
+            "name": "Tt Cup",
+            "externalIds": {
+              "RampFeed": "56159",
+              "betradarUnified": "sr:tournament:32129"
+            },
+            "priority": 0,
+            "templateId": 113,
+            "matchCount": 3,
+            "inPlayMatchCount": 3,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 4,
+            "featuredPriority": 0,
+            "sportId": 20,
+            "categoryId": 1612
+          },
+          {
+            "id": 568,
+            "name": "Challenger Series",
+            "externalIds": {
+              "RampFeed": "52945",
+              "betradarUnified": "sr:tournament:14107"
+            },
+            "priority": 0,
+            "templateId": 34,
+            "matchCount": 7,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 20,
+            "categoryId": 1612
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Cricket",
+    "externalIds": {
+      "iconId": "cricket",
+      "imgUnified": "211116",
+      "betradarUnified": "sr:sport:21",
+      "PerformFeed": "6"
+    },
+    "priority": 0,
+    "templateId": 27,
+    "matchCount": 7,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 11,
+    "inPlayTournamentCount": 11,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1049,
+        "name": "International",
+        "externalIds": {
+          "imgUnified": "2111210",
+          "betradarUnified": "sr:category:105"
+        },
+        "priority": 1,
+        "templateId": 27,
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 3,
+        "inPlayTournamentCount": 3,
+        "boostCount": 0,
+        "sportId": 21,
+        "leagues": [
+          {
+            "id": 10015,
+            "name": "T20 Series England Vs. India, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:34646"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1049
+          },
+          {
+            "id": 12176,
+            "name": "ODI Series Pakistan vs Australia",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:28331"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1049
+          },
+          {
+            "id": 4723,
+            "name": "Women's World T20",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:27212"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1049
+          },
+          {
+            "id": 4102,
+            "name": "World Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:2474"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1049
+          },
+          {
+            "id": 11200,
+            "name": "T20 World Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:35516"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1049
+          },
+          {
+            "id": 9370,
+            "name": "Test Series England Vs. New Zealand",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:34336"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1049
+          }
+        ]
+      },
+      {
+        "id": 1047,
+        "name": "West Indies",
+        "externalIds": {
+          "betradarUnified": "sr:category:975"
+        },
+        "priority": 0,
+        "templateId": 27,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 21,
+        "leagues": [
+          {
+            "id": 391,
+            "name": "Caribbean Premier League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:16628"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1047
+          }
+        ]
+      },
+      {
+        "id": 1053,
+        "name": "India",
+        "externalIds": {
+          "betradarUnified": "sr:category:497"
+        },
+        "priority": 0,
+        "templateId": 27,
+        "iconCode": "IND",
+        "matchCount": 4,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 21,
+        "leagues": [
+          {
+            "id": 23991,
+            "name": "Mumbai Premier League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:24133"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 4,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1053
+          }
+        ]
+      },
+      {
+        "id": 1065,
+        "name": "England",
+        "externalIds": {
+          "betradarUnified": "sr:category:89"
+        },
+        "priority": 0,
+        "templateId": 27,
+        "iconCode": "ENG",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 4,
+        "inPlayTournamentCount": 4,
+        "boostCount": 0,
+        "sportId": 21,
+        "leagues": [
+          {
+            "id": 8995,
+            "name": "County Championship",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:34088"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1065
+          },
+          {
+            "id": 6614,
+            "name": "T20 Vitality Blast",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:15574"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1065
+          },
+          {
+            "id": 4655,
+            "name": "The Hundred",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:31277"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1065
+          },
+          {
+            "id": 10242,
+            "name": "The Hundred, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:34382"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1065
+          }
+        ]
+      },
+      {
+        "id": 1048,
+        "name": "Australia",
+        "externalIds": {
+          "betradarUnified": "sr:category:491"
+        },
+        "priority": 2,
+        "templateId": 27,
+        "iconCode": "AUS",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 2,
+        "inPlayTournamentCount": 2,
+        "boostCount": 0,
+        "sportId": 21,
+        "leagues": [
+          {
+            "id": 394,
+            "name": "Big Bash League, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:21570"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1048
+          },
+          {
+            "id": 1890,
+            "name": "Big Bash League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:2478"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1048
+          }
+        ]
+      },
+      {
+        "id": 1059,
+        "name": "South Africa",
+        "externalIds": {
+          "imgUnified": "2111301",
+          "betradarUnified": "sr:category:744"
+        },
+        "priority": 0,
+        "templateId": 27,
+        "iconCode": "ZAF",
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 21,
+        "leagues": [
+          {
+            "id": 15427,
+            "name": "T20 League",
+            "externalIds": {
+              "imgUnified": "21115556",
+              "betradarUnified": "sr:tournament:38741"
+            },
+            "priority": 0,
+            "templateId": 27,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 21,
+            "categoryId": 1059
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Darts",
+    "externalIds": {
+      "iconId": "darts",
+      "betradarUnified": "sr:sport:22",
+      "PerformFeed": "21"
+    },
+    "priority": 0,
+    "templateId": 33,
+    "matchCount": 15,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 4,
+    "inPlayTournamentCount": 4,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 903,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:104"
+        },
+        "priority": 1,
+        "templateId": 33,
+        "matchCount": 15,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 4,
+        "inPlayTournamentCount": 4,
+        "boostCount": 0,
+        "sportId": 22,
+        "leagues": [
+          {
+            "id": 6159,
+            "name": "PDC Players Championship",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1556"
+            },
+            "priority": 0,
+            "templateId": 33,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 22,
+            "categoryId": 903
+          },
+          {
+            "id": 8803,
+            "name": "Modus Darts Online Live League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:33994"
+            },
+            "priority": 0,
+            "templateId": 33,
+            "matchCount": 15,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 22,
+            "categoryId": 903
+          },
+          {
+            "id": 7562,
+            "name": "World Cup of Darts",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1744"
+            },
+            "priority": 0,
+            "templateId": 33,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 22,
+            "categoryId": 903
+          },
+          {
+            "id": 1223,
+            "name": "PDC World Championship",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:616"
+            },
+            "priority": 0,
+            "templateId": 33,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 22,
+            "categoryId": 903
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Volleyball",
+    "externalIds": {
+      "iconId": "volleyball",
+      "imgUnified": "21117",
+      "betradarUnified": "sr:sport:23",
+      "PerformFeed": "17"
+    },
+    "priority": 5,
+    "templateId": 16,
+    "matchCount": 2,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1582,
+        "name": "Belarus",
+        "externalIds": {
+          "betradarUnified": "sr:category:750"
+        },
+        "priority": 0,
+        "templateId": 74,
+        "iconCode": "BLR",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 23,
+        "leagues": [
+          {
+            "id": 5256,
+            "name": "Pro League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:32175"
+            },
+            "priority": 2,
+            "templateId": 200,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 23,
+            "categoryId": 1582
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "name": "E-Basketball",
+    "externalIds": {
+      "iconId": "esport-nba2k",
+      "betradarUnified": "sr:sport:153"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 6,
+    "inPlayMatchCount": 2,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 2471,
+        "name": "NextGen eBasket",
+        "externalIds": {
+          "betradarUnified": "sr:category:2441"
+        },
+        "priority": 0,
+        "templateId": 273,
+        "matchCount": 6,
+        "inPlayMatchCount": 2,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 153,
+        "leagues": [
+          {
+            "id": 17287,
+            "name": "eBasket NBA league",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:40259"
+            },
+            "priority": 0,
+            "templateId": 273,
+            "matchCount": 6,
+            "inPlayMatchCount": 2,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 153,
+            "categoryId": 2471
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Waterpolo",
+    "externalIds": {
+      "iconId": "waterpolo",
+      "betradarUnified": "sr:sport:26",
+      "LSportsFeed": "7111388764",
+      "PerformFeed": "115"
+    },
+    "priority": 0,
+    "templateId": 32,
+    "matchCount": 5,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 2,
+    "inPlayTournamentCount": 2,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 930,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:164",
+          "LSportsFeed": "7111248_388764"
+        },
+        "priority": 1,
+        "templateId": 32,
+        "matchCount": 5,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 2,
+        "inPlayTournamentCount": 2,
+        "boostCount": 0,
+        "sportId": 26,
+        "leagues": [
+          {
+            "id": 1548,
+            "name": "LEN Champions League, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:30989"
+            },
+            "priority": 0,
+            "templateId": 32,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 26,
+            "categoryId": 930
+          },
+          {
+            "id": 302,
+            "name": "Champions League",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:1264"
+            },
+            "priority": 0,
+            "templateId": 32,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 2,
+            "featuredPriority": 0,
+            "sportId": 26,
+            "categoryId": 930
+          },
+          {
+            "id": 303,
+            "name": "LEN Euro Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:30292"
+            },
+            "priority": 0,
+            "templateId": 32,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 3,
+            "featuredPriority": 0,
+            "sportId": 26,
+            "categoryId": 930
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Basketball 3x3",
+    "externalIds": {
+      "iconId": "basketball-3x3",
+      "betradarUnified": "sr:sport:155"
+    },
+    "priority": 0,
+    "templateId": 93,
+    "matchCount": 15,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 821,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:1715"
+        },
+        "priority": 1,
+        "templateId": 93,
+        "matchCount": 15,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 155,
+        "leagues": [
+          {
+            "id": 13338,
+            "name": "World Cup, Women",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:29107"
+            },
+            "priority": 0,
+            "templateId": 93,
+            "matchCount": 7,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 155,
+            "categoryId": 821
+          },
+          {
+            "id": 13337,
+            "name": "World Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:29105"
+            },
+            "priority": 0,
+            "templateId": 93,
+            "matchCount": 8,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 155,
+            "categoryId": 821
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Futsal",
+    "externalIds": {
+      "iconId": "futsal",
+      "betradarUnified": "sr:sport:29",
+      "LSportsFeed": "7111687887",
+      "PerformFeed": "107"
+    },
+    "priority": 0,
+    "templateId": 42,
+    "matchCount": 6,
+    "inPlayMatchCount": 1,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1636,
+        "name": "Spain",
+        "externalIds": {
+          "betradarUnified": "sr:category:183"
+        },
+        "priority": 3,
+        "templateId": 42,
+        "iconCode": "ESP",
+        "matchCount": 3,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 29,
+        "leagues": [
+          {
+            "id": 582,
+            "name": "Primera Division",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:593"
+            },
+            "priority": 0,
+            "templateId": 42,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 29,
+            "categoryId": 1636
+          }
+        ]
+      },
+      {
+        "id": 1663,
+        "name": "Indonesia",
+        "externalIds": {
+          "betradarUnified": "sr:category:1784"
+        },
+        "priority": 0,
+        "templateId": 42,
+        "iconCode": "IDN",
+        "matchCount": 1,
+        "inPlayMatchCount": 1,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 29,
+        "leagues": [
+          {
+            "id": 20475,
+            "name": "Pro Futsal League, Women",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:77735"
+            },
+            "priority": 0,
+            "templateId": 42,
+            "matchCount": 1,
+            "inPlayMatchCount": 1,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 29,
+            "categoryId": 1663
+          }
+        ]
+      },
+      {
+        "id": 1640,
+        "name": "Russia",
+        "externalIds": {
+          "betradarUnified": "sr:category:269"
+        },
+        "priority": 0,
+        "templateId": 42,
+        "iconCode": "RUS",
+        "matchCount": 2,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 29,
+        "leagues": [
+          {
+            "id": 588,
+            "name": "Superliga",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:733"
+            },
+            "priority": 0,
+            "templateId": 42,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 29,
+            "categoryId": 1640
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Chess",
+    "externalIds": {
+      "iconId": "chess",
+      "betradarUnified": "sr:sport:33",
+      "LSportsFeed": "7111687897"
+    },
+    "priority": 0,
+    "templateId": 91,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 1,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 316,
+        "name": "International",
+        "externalIds": {
+          "betradarUnified": "sr:category:268"
+        },
+        "priority": 0,
+        "templateId": 91,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 1,
+        "boostCount": 0,
+        "sportId": 33,
+        "leagues": [
+          {
+            "id": 11539,
+            "name": "World Cup",
+            "externalIds": {
+              "betradarUnified": "sr:tournament:35771"
+            },
+            "priority": 0,
+            "templateId": 91,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 1,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 33,
+            "categoryId": 316
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "e-Sports",
+    "externalIds": {
+      "iconId": "esport",
+      "RampFeed": "362",
+      "betradarUnified": "sr:sport:107"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 12,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 2175,
+        "name": "e-Sports",
+        "externalIds": {
+          "RampFeed": "362"
+        },
+        "priority": 0,
+        "templateId": 0,
+        "matchCount": 12,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 107,
+        "leagues": [
+          {
+            "id": 13348,
+            "name": "LoL - LEC",
+            "externalIds": {
+              "RampFeed": "51918"
+            },
+            "priority": 0,
+            "templateId": 217,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 107,
+            "categoryId": 2175
+          },
+          {
+            "id": 13663,
+            "name": "CS:GO - IEM Cologne",
+            "externalIds": {
+              "RampFeed": "44255"
+            },
+            "priority": 0,
+            "templateId": 217,
+            "matchCount": 6,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 107,
+            "categoryId": 2175
+          },
+          {
+            "id": 13249,
+            "name": "LoL - LPL",
+            "externalIds": {
+              "RampFeed": "44695"
+            },
+            "priority": 0,
+            "templateId": 217,
+            "matchCount": 3,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 107,
+            "categoryId": 2175
+          },
+          {
+            "id": 13823,
+            "name": "Dota 2 - Riyadh Masters",
+            "externalIds": {
+              "RampFeed": "45383"
+            },
+            "priority": 0,
+            "templateId": 217,
+            "matchCount": 2,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 107,
+            "categoryId": 2175
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Biathlon",
+    "externalIds": {
+      "iconId": "biathlon",
+      "betradarUnified": "sr:sport:44"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 6,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 443,
+        "name": "Biathlon Women",
+        "externalIds": {
+          "betradarUnified": "sr:category:142"
+        },
+        "priority": 0,
+        "templateId": 0,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 3,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 44,
+        "leagues": [
+          {
+            "id": 26470,
+            "name": "Sprint",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1367786"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 44,
+            "categoryId": 443
+          },
+          {
+            "id": 26475,
+            "name": "Biathlon 2026/27",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1367782"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 44,
+            "categoryId": 443
+          },
+          {
+            "id": 26473,
+            "name": "Relay",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1367792"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 44,
+            "categoryId": 443
+          }
+        ]
+      },
+      {
+        "id": 442,
+        "name": "Biathlon Men",
+        "externalIds": {
+          "betradarUnified": "sr:category:141"
+        },
+        "priority": 0,
+        "templateId": 0,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 3,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 44,
+        "leagues": [
+          {
+            "id": 26465,
+            "name": "Sprint",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1367716"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 44,
+            "categoryId": 442
+          },
+          {
+            "id": 26468,
+            "name": "Relay",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1367718"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 44,
+            "categoryId": 442
+          },
+          {
+            "id": 26469,
+            "name": "Biathlon 2026/27",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1367708"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 44,
+            "categoryId": 442
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Cross-Country",
+    "externalIds": {
+      "iconId": "cross-country",
+      "betradarUnified": "sr:sport:46"
+    },
+    "priority": 0,
+    "templateId": 255,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 3,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 1343,
+        "name": "Cross-country Women",
+        "externalIds": {
+          "betradarUnified": "sr:category:144"
+        },
+        "priority": 0,
+        "templateId": 255,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 46,
+        "leagues": [
+          {
+            "id": 26701,
+            "name": "Sprint",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1370220"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 46,
+            "categoryId": 1343
+          }
+        ]
+      },
+      {
+        "id": 1342,
+        "name": "Cross-country Men",
+        "externalIds": {
+          "betradarUnified": "sr:category:143"
+        },
+        "priority": 0,
+        "templateId": 255,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 2,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 46,
+        "leagues": [
+          {
+            "id": 25864,
+            "name": "Cross Country 2026/27",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1359800"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 2,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 46,
+            "categoryId": 1342
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Ski Jumping",
+    "externalIds": {
+      "iconId": "ski-jumping",
+      "betradarUnified": "sr:sport:48"
+    },
+    "priority": 0,
+    "templateId": 0,
+    "matchCount": 0,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 1,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 287,
+        "name": "Ski Jumping",
+        "externalIds": {
+          "betradarUnified": "sr:category:140"
+        },
+        "priority": 0,
+        "templateId": 0,
+        "matchCount": 0,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 1,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 48,
+        "leagues": [
+          {
+            "id": 26722,
+            "name": "Overall",
+            "externalIds": {
+              "betradarUnified": "sr:stage:1370580"
+            },
+            "priority": 0,
+            "templateId": 0,
+            "matchCount": 0,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 1,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 48,
+            "categoryId": 287
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "MMA",
+    "externalIds": {
+      "iconId": "mma",
+      "RampFeed": "172",
+      "betradarUnified": "sr:sport:117"
+    },
+    "priority": 6,
+    "templateId": 282,
+    "matchCount": 31,
+    "inPlayMatchCount": 0,
+    "tournamentCount": 0,
+    "inPlayTournamentCount": 0,
+    "boostCount": 0,
+    "categories": [
+      {
+        "id": 919,
+        "name": "KSW",
+        "externalIds": {
+          "betradarUnified": "sr:category:1375"
+        },
+        "priority": 0,
+        "templateId": 53,
+        "matchCount": 1,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 117,
+        "leagues": [
+          {
+            "id": 27045,
+            "name": "KSW 119",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:190952"
+            },
+            "priority": 0,
+            "templateId": 53,
+            "matchCount": 1,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 117,
+            "categoryId": 919
+          }
+        ]
+      },
+      {
+        "id": 910,
+        "name": "MMA",
+        "externalIds": {
+          "RampFeed": "172",
+          "betradarUnified": "sr:category:1089"
+        },
+        "priority": 3,
+        "templateId": 282,
+        "matchCount": 19,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 117,
+        "leagues": [
+          {
+            "id": 16526,
+            "name": "UFC ",
+            "externalIds": {
+              "RampFeed": "15929",
+              "betradarUnified": "sr:tournament:45827"
+            },
+            "priority": 1,
+            "templateId": 282,
+            "matchCount": 19,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 3,
+            "featuredPriority": 0,
+            "sportId": 117,
+            "categoryId": 910
+          }
+        ]
+      },
+      {
+        "id": 1795,
+        "name": "Oktagon",
+        "externalIds": {
+          "betradarUnified": "sr:category:2003"
+        },
+        "priority": 0,
+        "templateId": 282,
+        "matchCount": 11,
+        "inPlayMatchCount": 0,
+        "tournamentCount": 0,
+        "inPlayTournamentCount": 0,
+        "boostCount": 0,
+        "sportId": 117,
+        "leagues": [
+          {
+            "id": 27102,
+            "name": "Oktagon 89",
+            "externalIds": {
+              "betradarUnified": "sr:simple_tournament:190406"
+            },
+            "priority": 0,
+            "templateId": 53,
+            "matchCount": 11,
+            "inPlayMatchCount": 0,
+            "tournamentCount": 0,
+            "inPlayTournamentCount": 0,
+            "boostCount": 0,
+            "featured": false,
+            "sportPriority": 0,
+            "featuredPriority": 0,
+            "sportId": 117,
+            "categoryId": 1795
+          }
+        ]
+      }
+    ]
+  }
+]

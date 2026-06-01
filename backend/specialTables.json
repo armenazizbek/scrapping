@@ -1,0 +1,5631 @@
+{
+  "request": "factorsCatalog/specialTables",
+  "result": "specialTables",
+  "lang": "en",
+  "version": 1629735708,
+  "specialTables": [
+    {
+      "id": "79",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Cybersport-stats CS",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Frags|Total",
+          "type": "param",
+          "f": 16770
+        },
+        {
+          "caption": "Frags|O",
+          "type": "value",
+          "f": 16770
+        },
+        {
+          "caption": "Frags|U",
+          "type": "value",
+          "f": 16771
+        },
+        {
+          "caption": "Headshots|Total",
+          "type": "param",
+          "f": 16773
+        },
+        {
+          "caption": "Headshots|O",
+          "type": "value",
+          "f": 16773
+        },
+        {
+          "caption": "Headshots|U",
+          "type": "value",
+          "f": 16774
+        },
+        {
+          "caption": "Assists|Total",
+          "type": "param",
+          "f": 16776
+        },
+        {
+          "caption": "Assists|O",
+          "type": "value",
+          "f": 16776
+        },
+        {
+          "caption": "Assists|U",
+          "type": "value",
+          "f": 16777
+        },
+        {
+          "caption": "Deaths|Total",
+          "type": "param",
+          "f": 16779
+        },
+        {
+          "caption": "Deaths|O",
+          "type": "value",
+          "f": 16779
+        },
+        {
+          "caption": "Deaths|U",
+          "type": "value",
+          "f": 16780
+        },
+        {
+          "caption": "Open Kills|Total",
+          "type": "param",
+          "f": 16782
+        },
+        {
+          "caption": "Open Kills|O",
+          "type": "value",
+          "f": 16782
+        },
+        {
+          "caption": "Open Kills|U",
+          "type": "value",
+          "f": 16783
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Player bets",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "To score|yes",
+          "type": "value",
+          "f": 1396,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To score|no",
+          "type": "value",
+          "f": 1397
+        },
+        {
+          "caption": "1st goal|yes",
+          "type": "value",
+          "f": 1373,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1st goal|no",
+          "type": "value",
+          "f": 1374
+        },
+        {
+          "caption": "Last goal|yes",
+          "type": "value",
+          "f": 1393,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Last goal|no",
+          "type": "value",
+          "f": 1394
+        },
+        {
+          "caption": "Y/card|yes",
+          "type": "value",
+          "f": 1399,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Y/card|no",
+          "type": "value",
+          "f": 1400
+        },
+        {
+          "caption": "Assists|Total",
+          "type": "param",
+          "f": 4672
+        },
+        {
+          "caption": "Assists|O",
+          "type": "value",
+          "f": 4672
+        },
+        {
+          "caption": "Assists|U",
+          "type": "value",
+          "f": 4673
+        },
+        {
+          "caption": "Goals|Total",
+          "type": "param",
+          "f": 1429
+        },
+        {
+          "caption": "Goals|O",
+          "type": "value",
+          "f": 1429
+        },
+        {
+          "caption": "Goals|U",
+          "type": "value",
+          "f": 1430
+        },
+        {
+          "caption": "Shots on goal|Total",
+          "type": "param",
+          "f": 1402
+        },
+        {
+          "caption": "Shots on goal|O",
+          "type": "value",
+          "f": 1402
+        },
+        {
+          "caption": "Shots on goal|U",
+          "type": "value",
+          "f": 1403
+        },
+        {
+          "caption": "Shots|Total",
+          "type": "param",
+          "f": 1408
+        },
+        {
+          "caption": "Shots|O",
+          "type": "value",
+          "f": 1408
+        },
+        {
+          "caption": "Shots|U",
+          "type": "value",
+          "f": 1409
+        },
+        {
+          "caption": "Offsides|Total",
+          "type": "param",
+          "f": 1405
+        },
+        {
+          "caption": "Offsides|O",
+          "type": "value",
+          "f": 1405
+        },
+        {
+          "caption": "Offsides|U",
+          "type": "value",
+          "f": 1406
+        },
+        {
+          "caption": "Fouls suffered|Total",
+          "type": "param",
+          "f": 1411
+        },
+        {
+          "caption": "Fouls suffered|O",
+          "type": "value",
+          "f": 1411
+        },
+        {
+          "caption": "Fouls suffered|U",
+          "type": "value",
+          "f": 1412
+        },
+        {
+          "caption": "Fouls|Total",
+          "type": "param",
+          "f": 1079
+        },
+        {
+          "caption": "Fouls|O",
+          "type": "value",
+          "f": 1079
+        },
+        {
+          "caption": "Fouls|U",
+          "type": "value",
+          "f": 1080
+        },
+        {
+          "caption": "Y/cards|Total",
+          "type": "param",
+          "f": 1414
+        },
+        {
+          "caption": "Y/cards|O",
+          "type": "value",
+          "f": 1414
+        },
+        {
+          "caption": "Y/cards|U",
+          "type": "value",
+          "f": 1415
+        },
+        {
+          "caption": "Substitutions|Total",
+          "type": "param",
+          "f": 1417
+        },
+        {
+          "caption": "Substitutions|O",
+          "type": "value",
+          "f": 1417
+        },
+        {
+          "caption": "Substitutions|U",
+          "type": "value",
+          "f": 1418
+        },
+        {
+          "caption": "Goals+yellow cards|Total",
+          "type": "param",
+          "f": 4675
+        },
+        {
+          "caption": "Goals+yellow cards|O",
+          "type": "value",
+          "f": 4675
+        },
+        {
+          "caption": "Goals+yellow cards|U",
+          "type": "value",
+          "f": 4676
+        },
+        {
+          "caption": "Goals+assists|Total",
+          "type": "param",
+          "f": 4678
+        },
+        {
+          "caption": "Goals+assists|O",
+          "type": "value",
+          "f": 4678
+        },
+        {
+          "caption": "Goals+assists|U",
+          "type": "value",
+          "f": 4679
+        },
+        {
+          "caption": "Post+bar|Total",
+          "type": "param",
+          "f": 4681
+        },
+        {
+          "caption": "Post+bar|O",
+          "type": "value",
+          "f": 4681
+        },
+        {
+          "caption": "Post+bar|U",
+          "type": "value",
+          "f": 4682
+        },
+        {
+          "caption": "Red card|Yes",
+          "type": "value",
+          "f": 16789
+        },
+        {
+          "caption": "Red card|No",
+          "type": "value",
+          "f": 16790
+        }
+      ]
+    },
+    {
+      "id": "83",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "lineEventKinds": [
+        "3"
+      ],
+      "columns": [
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 10509
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 10509
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 10510
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "UCL Outrights. Group phase",
+      "lineEventKinds": [
+        "1",
+        "3"
+      ],
+      "columns": [
+        {
+          "caption": "league phase placement|1-3|yes",
+          "type": "value",
+          "f": 16107,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|1-3|no",
+          "type": "value",
+          "f": 16108
+        },
+        {
+          "caption": "league phase placement|1-8|yes",
+          "type": "value",
+          "f": 16098,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|1-8|no",
+          "type": "value",
+          "f": 16099
+        },
+        {
+          "caption": "league phase placement|9-24|yes",
+          "type": "value",
+          "f": 16101,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|9-24|no",
+          "type": "value",
+          "f": 16102
+        },
+        {
+          "caption": "league phase placement|25-36|yes",
+          "type": "value",
+          "f": 16104,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|25-36|no",
+          "type": "value",
+          "f": 16105
+        },
+        {
+          "caption": "league phase placement|1|yes",
+          "type": "value",
+          "f": 16050,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|1|no",
+          "type": "value",
+          "f": 16051
+        },
+        {
+          "caption": "league phase placement|2|yes",
+          "type": "value",
+          "f": 16053,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|2|no",
+          "type": "value",
+          "f": 16054
+        },
+        {
+          "caption": "league phase placement|3|yes",
+          "type": "value",
+          "f": 16056,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|3|no",
+          "type": "value",
+          "f": 16057
+        },
+        {
+          "caption": "league phase placement|4|yes",
+          "type": "value",
+          "f": 16059,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|4|no",
+          "type": "value",
+          "f": 16060
+        },
+        {
+          "caption": "league phase placement|5|yes",
+          "type": "value",
+          "f": 16062,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|5|no",
+          "type": "value",
+          "f": 16063
+        },
+        {
+          "caption": "league phase placement|6|yes",
+          "type": "value",
+          "f": 16065,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|6|no",
+          "type": "value",
+          "f": 16066
+        },
+        {
+          "caption": "league phase placement|7|yes",
+          "type": "value",
+          "f": 16068,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "league phase placement|7|no",
+          "type": "value",
+          "f": 16069
+        },
+        {
+          "caption": "league phase placement|8|yes",
+          "type": "value",
+          "f": 16071
+        },
+        {
+          "caption": "league phase placement|8|no",
+          "type": "value",
+          "f": 16072
+        },
+        {
+          "caption": "qualify from group|yes",
+          "type": "value",
+          "f": 16077,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "qualify from group|no",
+          "type": "value",
+          "f": 16078
+        },
+        {
+          "caption": "reach 1/8|yes",
+          "type": "value",
+          "f": 16080,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/8|no",
+          "type": "value",
+          "f": 16081
+        },
+        {
+          "caption": "reach 1/4|yes",
+          "type": "value",
+          "f": 16083,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/4|no",
+          "type": "value",
+          "f": 16084
+        },
+        {
+          "caption": "reach 1/2|yes",
+          "type": "value",
+          "f": 16086,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/2|no",
+          "type": "value",
+          "f": 16087
+        },
+        {
+          "caption": "reach final|yes",
+          "type": "value",
+          "f": 16089,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach final|no",
+          "type": "value",
+          "f": 16090
+        },
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 16095,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 16096
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group 1"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group 2"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group 3"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group 4"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group 5"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group 6"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group 7"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group 8"
+        }
+      ]
+    },
+    {
+      "id": "82",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Hockey-stats outrights",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Points|Total",
+          "type": "param",
+          "f": 15622
+        },
+        {
+          "caption": "Points|O",
+          "type": "value",
+          "f": 15622
+        },
+        {
+          "caption": "Points|U",
+          "type": "value",
+          "f": 15623
+        },
+        {
+          "caption": "Goals|Total",
+          "type": "param",
+          "f": 15625
+        },
+        {
+          "caption": "Goals|O",
+          "type": "value",
+          "f": 15625
+        },
+        {
+          "caption": "Goals|U",
+          "type": "value",
+          "f": 15626
+        },
+        {
+          "caption": "Penalty mins|Total",
+          "type": "param",
+          "f": 15634
+        },
+        {
+          "caption": "Penalty mins|O",
+          "type": "value",
+          "f": 15634
+        },
+        {
+          "caption": "Penalty mins|U",
+          "type": "value",
+          "f": 15635
+        },
+        {
+          "caption": "Shots on goal|Total",
+          "type": "param",
+          "f": 15628
+        },
+        {
+          "caption": "Shots on goal|O",
+          "type": "value",
+          "f": 15628
+        },
+        {
+          "caption": "Shots on goal|U",
+          "type": "value",
+          "f": 15629
+        },
+        {
+          "caption": "Face offs|Total",
+          "type": "param",
+          "f": 15631
+        },
+        {
+          "caption": "Face offs|O",
+          "type": "value",
+          "f": 15631
+        },
+        {
+          "caption": "Face offs|U",
+          "type": "value",
+          "f": 15632
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Batter",
+      "caption": "Baseball-stats batters",
+      "tableEventKind": "300",
+      "lineEventKinds": [
+        "300100"
+      ],
+      "columns": [
+        {
+          "caption": "Strikeouts|Total",
+          "type": "param",
+          "f": 16888
+        },
+        {
+          "caption": "Strikeouts|O",
+          "type": "value",
+          "f": 16888
+        },
+        {
+          "caption": "Strikeouts|U",
+          "type": "value",
+          "f": 16889
+        },
+        {
+          "caption": "Hits+Runs+RBI|Total",
+          "type": "param",
+          "f": 16891
+        },
+        {
+          "caption": "Hits+Runs+RBI|O",
+          "type": "value",
+          "f": 16891
+        },
+        {
+          "caption": "Hits+Runs+RBI|U",
+          "type": "value",
+          "f": 16892
+        },
+        {
+          "caption": "Runs|Total",
+          "type": "param",
+          "f": 16894
+        },
+        {
+          "caption": "Runs|O",
+          "type": "value",
+          "f": 16894
+        },
+        {
+          "caption": "Runs|U",
+          "type": "value",
+          "f": 16895
+        },
+        {
+          "caption": "Walks|Total",
+          "type": "param",
+          "f": 16897
+        },
+        {
+          "caption": "Walks|O",
+          "type": "value",
+          "f": 16897
+        },
+        {
+          "caption": "Walks|U",
+          "type": "value",
+          "f": 16898
+        },
+        {
+          "caption": "Homeruns|Total",
+          "type": "param",
+          "f": 16900
+        },
+        {
+          "caption": "Homeruns|O",
+          "type": "value",
+          "f": 16900
+        },
+        {
+          "caption": "Homeruns|U",
+          "type": "value",
+          "f": 16901
+        },
+        {
+          "caption": "Hits|Total",
+          "type": "param",
+          "f": 16903
+        },
+        {
+          "caption": "Hits|O",
+          "type": "value",
+          "f": 16903
+        },
+        {
+          "caption": "Hits|U",
+          "type": "value",
+          "f": 16904
+        },
+        {
+          "caption": "Singles|Total",
+          "type": "param",
+          "f": 16906
+        },
+        {
+          "caption": "Singles|O",
+          "type": "value",
+          "f": 16906
+        },
+        {
+          "caption": "Singles|U",
+          "type": "value",
+          "f": 16907
+        },
+        {
+          "caption": "Doubles|Total",
+          "type": "param",
+          "f": 16909
+        },
+        {
+          "caption": "Doubles|O",
+          "type": "value",
+          "f": 16909
+        },
+        {
+          "caption": "Doubles|U",
+          "type": "value",
+          "f": 16910
+        },
+        {
+          "caption": "Triples|Total",
+          "type": "param",
+          "f": 16912
+        },
+        {
+          "caption": "Triples|O",
+          "type": "value",
+          "f": 16912
+        },
+        {
+          "caption": "Triples|U",
+          "type": "value",
+          "f": 16913
+        },
+        {
+          "caption": "RBI|Total",
+          "type": "param",
+          "f": 16915
+        },
+        {
+          "caption": "RBI|O",
+          "type": "value",
+          "f": 16915
+        },
+        {
+          "caption": "RBI|U",
+          "type": "value",
+          "f": 16916
+        },
+        {
+          "caption": "Stolen Bases|Total",
+          "type": "param",
+          "f": 16918
+        },
+        {
+          "caption": "Stolen Bases|O",
+          "type": "value",
+          "f": 16918
+        },
+        {
+          "caption": "Stolen Bases|U",
+          "type": "value",
+          "f": 16919
+        },
+        {
+          "caption": "Total Bases|Total",
+          "type": "param",
+          "f": 16921
+        },
+        {
+          "caption": "Total Bases|O",
+          "type": "value",
+          "f": 16921
+        },
+        {
+          "caption": "Total Bases|U",
+          "type": "value",
+          "f": 16922
+        }
+      ]
+    },
+    {
+      "id": "81",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Pitcher",
+      "caption": "Baseball-stats pitchers",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Strikeouts Thrown|Total",
+          "type": "param",
+          "f": 16869
+        },
+        {
+          "caption": "Strikeouts Thrown|O",
+          "type": "value",
+          "f": 16869
+        },
+        {
+          "caption": "Strikeouts Thrown|U",
+          "type": "value",
+          "f": 16870
+        },
+        {
+          "caption": "Outs Recorded|Total",
+          "type": "param",
+          "f": 16872
+        },
+        {
+          "caption": "Outs Recorded|O",
+          "type": "value",
+          "f": 16872
+        },
+        {
+          "caption": "Outs Recorded|U",
+          "type": "value",
+          "f": 16873
+        },
+        {
+          "caption": "Hits Allowed|Total",
+          "type": "param",
+          "f": 16875
+        },
+        {
+          "caption": "Hits Allowed|O",
+          "type": "value",
+          "f": 16875
+        },
+        {
+          "caption": "Hits Allowed|U",
+          "type": "value",
+          "f": 16876
+        },
+        {
+          "caption": "Walks Allowed|Total",
+          "type": "param",
+          "f": 16878
+        },
+        {
+          "caption": "Walks Allowed|O",
+          "type": "value",
+          "f": 16878
+        },
+        {
+          "caption": "Walks Allowed|U",
+          "type": "value",
+          "f": 16879
+        },
+        {
+          "caption": "ERA|Total",
+          "type": "param",
+          "f": 16881
+        },
+        {
+          "caption": "ERA|O",
+          "type": "value",
+          "f": 16881
+        },
+        {
+          "caption": "ERA|U",
+          "type": "value",
+          "f": 16882
+        },
+        {
+          "caption": "Pitcher to record a win|Yes",
+          "type": "value",
+          "f": 16884
+        },
+        {
+          "caption": "Pitcher to record a win|No",
+          "type": "value",
+          "f": 16885
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "American football-quarterback stats",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Passing yards|Total",
+          "type": "param",
+          "f": 14678
+        },
+        {
+          "caption": "Passing yards|O",
+          "type": "value",
+          "f": 14678
+        },
+        {
+          "caption": "Passing yards|U",
+          "type": "value",
+          "f": 14679
+        },
+        {
+          "caption": "Passing touchdowns|Total",
+          "type": "param",
+          "f": 14705
+        },
+        {
+          "caption": "Passing touchdowns|O",
+          "type": "value",
+          "f": 14705
+        },
+        {
+          "caption": "Passing touchdowns|U",
+          "type": "value",
+          "f": 14706
+        },
+        {
+          "caption": "Interceptions|Total",
+          "type": "param",
+          "f": 14662
+        },
+        {
+          "caption": "Interceptions|O",
+          "type": "value",
+          "f": 14662
+        },
+        {
+          "caption": "Interceptions|U",
+          "type": "value",
+          "f": 14663
+        },
+        {
+          "caption": "Passing attempts|Total",
+          "type": "param",
+          "f": 14656
+        },
+        {
+          "caption": "Passing attempts|O",
+          "type": "value",
+          "f": 14656
+        },
+        {
+          "caption": "Passing attempts|U",
+          "type": "value",
+          "f": 14657
+        },
+        {
+          "caption": "Passing completions|Total",
+          "type": "param",
+          "f": 14659
+        },
+        {
+          "caption": "Passing completions|O",
+          "type": "value",
+          "f": 14659
+        },
+        {
+          "caption": "Passing completions|U",
+          "type": "value",
+          "f": 14660
+        },
+        {
+          "caption": "Longest pass|Total",
+          "type": "param",
+          "f": 16984
+        },
+        {
+          "caption": "Longest pass|O",
+          "type": "value",
+          "f": 16984
+        },
+        {
+          "caption": "Longest pass|U",
+          "type": "value",
+          "f": 16985
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Anytime goalscorer scorecast",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "1:0",
+          "type": "value",
+          "f": 5033
+        },
+        {
+          "caption": "2:0",
+          "type": "value",
+          "f": 5039
+        },
+        {
+          "caption": "2:1",
+          "type": "value",
+          "f": 5040
+        },
+        {
+          "caption": "3:0",
+          "type": "value",
+          "f": 5045
+        },
+        {
+          "caption": "3:1",
+          "type": "value",
+          "f": 5046
+        },
+        {
+          "caption": "3:2",
+          "type": "value",
+          "f": 5047
+        },
+        {
+          "caption": "1:1",
+          "type": "value",
+          "f": 5034
+        },
+        {
+          "caption": "2:2",
+          "type": "value",
+          "f": 5041
+        },
+        {
+          "caption": "3:3",
+          "type": "value",
+          "f": 5048
+        },
+        {
+          "caption": "0:1",
+          "type": "value",
+          "f": 5028
+        },
+        {
+          "caption": "0:2",
+          "type": "value",
+          "f": 5029
+        },
+        {
+          "caption": "1:2",
+          "type": "value",
+          "f": 5035
+        },
+        {
+          "caption": "0:3",
+          "type": "value",
+          "f": 5030
+        },
+        {
+          "caption": "1:3",
+          "type": "value",
+          "f": 5036
+        },
+        {
+          "caption": "2:3",
+          "type": "value",
+          "f": 5042
+        },
+        {
+          "caption": "other",
+          "type": "value",
+          "f": 5063
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Anytime goalscorer wincast",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Home win",
+          "type": "value",
+          "f": 4982
+        },
+        {
+          "caption": "Draw",
+          "type": "value",
+          "f": 4983
+        },
+        {
+          "caption": "Away win",
+          "type": "value",
+          "f": 4984
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 4985
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 4986
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 4987
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "1st goalscorer wincast",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Home win",
+          "type": "value",
+          "f": 4974
+        },
+        {
+          "caption": "Draw",
+          "type": "value",
+          "f": 4975
+        },
+        {
+          "caption": "Away win",
+          "type": "value",
+          "f": 4976
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 4977
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 4978
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 4979
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "1st goalscorer scorecast",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "1:0",
+          "type": "value",
+          "f": 1436
+        },
+        {
+          "caption": "2:0",
+          "type": "value",
+          "f": 1437
+        },
+        {
+          "caption": "2:1",
+          "type": "value",
+          "f": 1438
+        },
+        {
+          "caption": "3:0",
+          "type": "value",
+          "f": 1439
+        },
+        {
+          "caption": "3:1",
+          "type": "value",
+          "f": 1440
+        },
+        {
+          "caption": "3:2",
+          "type": "value",
+          "f": 1441
+        },
+        {
+          "caption": "1:1",
+          "type": "value",
+          "f": 1445
+        },
+        {
+          "caption": "2:2",
+          "type": "value",
+          "f": 1446
+        },
+        {
+          "caption": "3:3",
+          "type": "value",
+          "f": 1447
+        },
+        {
+          "caption": "0:1",
+          "type": "value",
+          "f": 1448
+        },
+        {
+          "caption": "0:2",
+          "type": "value",
+          "f": 1449
+        },
+        {
+          "caption": "1:2",
+          "type": "value",
+          "f": 1450
+        },
+        {
+          "caption": "0:3",
+          "type": "value",
+          "f": 1452
+        },
+        {
+          "caption": "1:3",
+          "type": "value",
+          "f": 1453
+        },
+        {
+          "caption": "2:3",
+          "type": "value",
+          "f": 1454
+        },
+        {
+          "caption": "other",
+          "type": "value",
+          "f": 1451
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Outrights (winter sports)",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 685,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 1860
+        },
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 3648,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 3649
+        },
+        {
+          "caption": "1-2 place|yes",
+          "type": "value",
+          "f": 3645,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-2 place|no",
+          "type": "value",
+          "f": 3646
+        },
+        {
+          "caption": "reach final|yes",
+          "type": "value",
+          "f": 676,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach final|no",
+          "type": "value",
+          "f": 1862
+        },
+        {
+          "caption": "1-3 place|yes",
+          "type": "value",
+          "f": 3651,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-3 place|no",
+          "type": "value",
+          "f": 3652
+        },
+        {
+          "caption": "reach 1/2|yes",
+          "type": "value",
+          "f": 1071,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/2|no",
+          "type": "value",
+          "f": 1864
+        },
+        {
+          "caption": "reach 1/4|yes",
+          "type": "value",
+          "f": 678,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/4|no",
+          "type": "value",
+          "f": 1866
+        },
+        {
+          "caption": "1-4 place|yes",
+          "type": "value",
+          "f": 3654,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-4 place|no",
+          "type": "value",
+          "f": 3655
+        },
+        {
+          "caption": "1-5 place|yes",
+          "type": "value",
+          "f": 3657,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-5 place|no",
+          "type": "value",
+          "f": 3658
+        },
+        {
+          "caption": "reach 1/8|yes",
+          "type": "value",
+          "f": 909,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/8|no",
+          "type": "value",
+          "f": 1868
+        },
+        {
+          "caption": "1-6 place|yes",
+          "type": "value",
+          "f": 3660
+        },
+        {
+          "caption": "1-6 place|no",
+          "type": "value",
+          "f": 3661
+        },
+        {
+          "caption": "qualify from group|yes",
+          "type": "value",
+          "f": 1298,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "qualify from group|no",
+          "type": "value",
+          "f": 1870
+        },
+        {
+          "caption": "1-8 place|yes",
+          "type": "value",
+          "f": 3663,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-8 place|no",
+          "type": "value",
+          "f": 3664
+        },
+        {
+          "caption": "1-10 place|yes",
+          "type": "value",
+          "f": 3666,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-10 place|no",
+          "type": "value",
+          "f": 3667
+        },
+        {
+          "caption": "1-15 place|yes",
+          "type": "value",
+          "f": 4102,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-15 place|no",
+          "type": "value",
+          "f": 4103
+        },
+        {
+          "caption": "1-30 place|yes",
+          "type": "value",
+          "f": 4105,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-30 place|no",
+          "type": "value",
+          "f": 4106
+        },
+        {
+          "caption": "Classified|yes",
+          "type": "value",
+          "f": 4108,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Classified|no",
+          "type": "value",
+          "f": 4109
+        },
+        {
+          "caption": "Finished|yes",
+          "type": "value",
+          "f": 3669,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Finished|no",
+          "type": "value",
+          "f": 3670
+        },
+        {
+          "caption": "Fastest lap|yes",
+          "type": "value",
+          "f": 3672,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Fastest lap|no",
+          "type": "value",
+          "f": 3673
+        },
+        {
+          "caption": "Place in group|1st|yes",
+          "type": "value",
+          "f": 3632,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|1st|no",
+          "type": "value",
+          "f": 3633
+        },
+        {
+          "caption": "Place in group|2nd|yes",
+          "type": "value",
+          "f": 3635,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|2nd|no",
+          "type": "value",
+          "f": 3636
+        },
+        {
+          "caption": "Place in group|3rd|yes",
+          "type": "value",
+          "f": 3638,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|3rd|no",
+          "type": "value",
+          "f": 3639
+        },
+        {
+          "caption": "Place in group|4th|yes",
+          "type": "value",
+          "f": 3641,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|4th|no",
+          "type": "value",
+          "f": 3642
+        }
+      ],
+      "groupByRegExp": [
+        {
+          "regExp": "^(Group .)"
+        }
+      ]
+    },
+    {
+      "id": "68",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Stats",
+      "caption": "Outcomes. Medals stats",
+      "lineEventKinds": [
+        "3",
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Medal table|yes",
+          "type": "value",
+          "f": 15950
+        },
+        {
+          "caption": "Medal table|no",
+          "type": "value",
+          "f": 15951
+        },
+        {
+          "caption": "Golden medals|Total",
+          "type": "param",
+          "f": 15953
+        },
+        {
+          "caption": "Golden medals|O",
+          "type": "value",
+          "f": 15953
+        },
+        {
+          "caption": "Golden medals|U",
+          "type": "value",
+          "f": 15954
+        },
+        {
+          "caption": "Medals|Total",
+          "type": "param",
+          "f": 15956
+        },
+        {
+          "caption": "Medals|O",
+          "type": "value",
+          "f": 15956
+        },
+        {
+          "caption": "Medals|U",
+          "type": "value",
+          "f": 15957
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group A"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group B"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group C"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group D"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group E"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group F"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group G"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group H"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Outrights",
+      "lineEventKinds": [
+        "3",
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 685,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 1860
+        },
+        {
+          "caption": "To reach the final|yes",
+          "type": "value",
+          "f": 676,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To reach the final|no",
+          "type": "value",
+          "f": 1862
+        },
+        {
+          "caption": "3rd place|yes",
+          "type": "value",
+          "f": 10941,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "3rd place|no",
+          "type": "value",
+          "f": 10942
+        },
+        {
+          "caption": "to make playoffs|yes",
+          "type": "value",
+          "f": 16323,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "to make playoffs|no",
+          "type": "value",
+          "f": 16324
+        },
+        {
+          "caption": "To reach the 1/2|yes",
+          "type": "value",
+          "f": 1071,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To reach the 1/2|no",
+          "type": "value",
+          "f": 1864
+        },
+        {
+          "caption": "To reach the 1/4|yes",
+          "type": "value",
+          "f": 678,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To reach the 1/4|no",
+          "type": "value",
+          "f": 1866
+        },
+        {
+          "caption": "To reach the 1/8|yes",
+          "type": "value",
+          "f": 909,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To reach the 1/8|no",
+          "type": "value",
+          "f": 1868
+        },
+        {
+          "caption": "To lose in the final|yes",
+          "type": "value",
+          "f": 14986,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the final|no",
+          "type": "value",
+          "f": 14987
+        },
+        {
+          "caption": "To lose in the semifinal|yes",
+          "type": "value",
+          "f": 14989,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the semifinal|no",
+          "type": "value",
+          "f": 14990
+        },
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 3648
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 3649
+        },
+        {
+          "caption": "1-2 place|yes",
+          "type": "value",
+          "f": 3645
+        },
+        {
+          "caption": "1-2 place|no",
+          "type": "value",
+          "f": 3646
+        },
+        {
+          "caption": "1-3 place|yes",
+          "type": "value",
+          "f": 3651
+        },
+        {
+          "caption": "1-3 place|no",
+          "type": "value",
+          "f": 3652
+        },
+        {
+          "caption": "1-4 place|yes",
+          "type": "value",
+          "f": 3654
+        },
+        {
+          "caption": "1-4 place|no",
+          "type": "value",
+          "f": 3655
+        },
+        {
+          "caption": "1-5 place|yes",
+          "type": "value",
+          "f": 3657
+        },
+        {
+          "caption": "1-5 place|no",
+          "type": "value",
+          "f": 3658
+        },
+        {
+          "caption": "1-6 place|yes",
+          "type": "value",
+          "f": 3660
+        },
+        {
+          "caption": "1-6 place|no",
+          "type": "value",
+          "f": 3661
+        },
+        {
+          "caption": "qualify from group|yes",
+          "type": "value",
+          "f": 1298
+        },
+        {
+          "caption": "qualify from group|no",
+          "type": "value",
+          "f": 1870
+        },
+        {
+          "caption": "1-8 place|yes",
+          "type": "value",
+          "f": 3663
+        },
+        {
+          "caption": "1-8 place|no",
+          "type": "value",
+          "f": 3664
+        },
+        {
+          "caption": "1-10 place|yes",
+          "type": "value",
+          "f": 3666
+        },
+        {
+          "caption": "1-10 place|no",
+          "type": "value",
+          "f": 3667
+        },
+        {
+          "caption": "1-15 place|yes",
+          "type": "value",
+          "f": 4102
+        },
+        {
+          "caption": "1-15 place|no",
+          "type": "value",
+          "f": 4103
+        },
+        {
+          "caption": "15-16 place|yes",
+          "type": "value",
+          "f": 12797
+        },
+        {
+          "caption": "15-16 place|no",
+          "type": "value",
+          "f": 12798
+        },
+        {
+          "caption": "17-18  place|yes",
+          "type": "value",
+          "f": 12800
+        },
+        {
+          "caption": "17-18  place|no",
+          "type": "value",
+          "f": 12801
+        },
+        {
+          "caption": "16-18 place|yes",
+          "type": "value",
+          "f": 12320
+        },
+        {
+          "caption": "16-18  place|no",
+          "type": "value",
+          "f": 12321
+        },
+        {
+          "caption": "18-20 place|yes",
+          "type": "value",
+          "f": 12323
+        },
+        {
+          "caption": "18-20 place|no",
+          "type": "value",
+          "f": 12324
+        },
+        {
+          "caption": "Classified|yes",
+          "type": "value",
+          "f": 4108
+        },
+        {
+          "caption": "Classified|no",
+          "type": "value",
+          "f": 4109
+        },
+        {
+          "caption": "Finished|yes",
+          "type": "value",
+          "f": 3669
+        },
+        {
+          "caption": "Finished|no",
+          "type": "value",
+          "f": 3670
+        },
+        {
+          "caption": "Fastest lap|yes",
+          "type": "value",
+          "f": 3672,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Fastest lap|no",
+          "type": "value",
+          "f": 3673
+        },
+        {
+          "caption": "Place in group|1st|yes",
+          "type": "value",
+          "f": 3632,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|1st|no",
+          "type": "value",
+          "f": 3633
+        },
+        {
+          "caption": "Place in group|2nd|yes",
+          "type": "value",
+          "f": 3635,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|2nd|no",
+          "type": "value",
+          "f": 3636
+        },
+        {
+          "caption": "Place in group|3rd|yes",
+          "type": "value",
+          "f": 3638,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|3rd|no",
+          "type": "value",
+          "f": 3639
+        },
+        {
+          "caption": "Place in group|4th|yes",
+          "type": "value",
+          "f": 3641,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Place in group|4th|no",
+          "type": "value",
+          "f": 3642
+        }
+      ],
+      "groupByRegExp": [
+        {
+          "regExp": "^(Group .)"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Group place",
+      "lineEventKinds": [
+        "3",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512"
+      ],
+      "columns": [
+        {
+          "caption": "place in group|1|yes",
+          "type": "value",
+          "f": 1310,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|1|no",
+          "type": "value",
+          "f": 1319
+        },
+        {
+          "caption": "place in group|1-2|yes",
+          "type": "value",
+          "f": 15424
+        },
+        {
+          "caption": "place in group|1-2|no",
+          "type": "value",
+          "f": 15425
+        },
+        {
+          "caption": "place in group|1-3|yes",
+          "type": "value",
+          "f": 16478
+        },
+        {
+          "caption": "place in group|1-3|no",
+          "type": "value",
+          "f": 16479
+        },
+        {
+          "caption": "place in group|1-4|yes",
+          "type": "value",
+          "f": 16481
+        },
+        {
+          "caption": "place in group|1-4|no",
+          "type": "value",
+          "f": 16482
+        },
+        {
+          "caption": "place in group|2|yes",
+          "type": "value",
+          "f": 1311,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|2|no",
+          "type": "value",
+          "f": 1321
+        },
+        {
+          "caption": "place in group|3|yes",
+          "type": "value",
+          "f": 1312,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|3|no",
+          "type": "value",
+          "f": 1323
+        },
+        {
+          "caption": "place in group|4|yes",
+          "type": "value",
+          "f": 1313,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|4|no",
+          "type": "value",
+          "f": 1325
+        },
+        {
+          "caption": "place in group|5|yes",
+          "type": "value",
+          "f": 14877,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|5|no",
+          "type": "value",
+          "f": 14878
+        },
+        {
+          "caption": "place in group|6|yes",
+          "type": "value",
+          "f": 14880,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|6|no",
+          "type": "value",
+          "f": 14881
+        },
+        {
+          "caption": "place in group|7|yes",
+          "type": "value",
+          "f": 14883,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|7|no",
+          "type": "value",
+          "f": 14884
+        },
+        {
+          "caption": "place in group|8|yes",
+          "type": "value",
+          "f": 14886,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|8|no",
+          "type": "value",
+          "f": 14887
+        },
+        {
+          "caption": "qualify from group|yes",
+          "type": "value",
+          "f": 1316,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "qualify from group|no",
+          "type": "value",
+          "f": 1317
+        },
+        {
+          "caption": "reach 1/8|yes",
+          "type": "value",
+          "f": 1327,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/8|no",
+          "type": "value",
+          "f": 1328
+        },
+        {
+          "caption": "reach 1/4|yes",
+          "type": "value",
+          "f": 1330,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/4|no",
+          "type": "value",
+          "f": 1331
+        },
+        {
+          "caption": "reach 1/2|yes",
+          "type": "value",
+          "f": 1333,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/2|no",
+          "type": "value",
+          "f": 1334
+        },
+        {
+          "caption": "reach final|yes",
+          "type": "value",
+          "f": 1336,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach final|no",
+          "type": "value",
+          "f": 1337
+        },
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 16122,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 16123
+        },
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 1339,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 1340
+        },
+        {
+          "caption": "Goals Scored|Total",
+          "type": "param",
+          "f": 15002,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Goals Scored|O",
+          "type": "value",
+          "f": 15002
+        },
+        {
+          "caption": "Goals Scored|U",
+          "type": "value",
+          "f": 15003
+        },
+        {
+          "caption": "Goals Conceded|Total",
+          "type": "param",
+          "f": 15005,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Goals Conceded|O",
+          "type": "value",
+          "f": 15005
+        },
+        {
+          "caption": "Goals Conceded|U",
+          "type": "value",
+          "f": 15006
+        },
+        {
+          "caption": "Points|Total",
+          "type": "param",
+          "f": 15008,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Points|O",
+          "type": "value",
+          "f": 15008
+        },
+        {
+          "caption": "Points|U",
+          "type": "value",
+          "f": 15009
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group A"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group B"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group C"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group D"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group E"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group F"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group G"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group H"
+        },
+        {
+          "eventKind": 509,
+          "caption": "Group I"
+        },
+        {
+          "eventKind": 510,
+          "caption": "Group J"
+        },
+        {
+          "eventKind": 511,
+          "caption": "Group K"
+        },
+        {
+          "eventKind": 512,
+          "caption": "Group L"
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Player",
+      "caption": "American football-stats",
+      "tableEventKind": "300",
+      "lineEventKinds": [
+        "300100"
+      ],
+      "columns": [
+        {
+          "caption": "Touchdowns|Total",
+          "type": "param",
+          "f": 14666
+        },
+        {
+          "caption": "Touchdowns|O",
+          "type": "value",
+          "f": 14666
+        },
+        {
+          "caption": "Touchdowns|U",
+          "type": "value",
+          "f": 14667
+        },
+        {
+          "caption": "Field goals|Total",
+          "type": "param",
+          "f": 14669
+        },
+        {
+          "caption": "Field goals|O",
+          "type": "value",
+          "f": 14669
+        },
+        {
+          "caption": "Field goals|U",
+          "type": "value",
+          "f": 14670
+        },
+        {
+          "caption": "Receiving yards|Total",
+          "type": "param",
+          "f": 14684
+        },
+        {
+          "caption": "Receiving yards|O",
+          "type": "value",
+          "f": 14684
+        },
+        {
+          "caption": "Receiving yards|U",
+          "type": "value",
+          "f": 14685
+        },
+        {
+          "caption": "Receptions|Total",
+          "type": "param",
+          "f": 16947
+        },
+        {
+          "caption": "Receptions|O",
+          "type": "value",
+          "f": 16947
+        },
+        {
+          "caption": "Receptions|U",
+          "type": "value",
+          "f": 16948
+        },
+        {
+          "caption": "Longest Reception|Total",
+          "type": "param",
+          "f": 16950
+        },
+        {
+          "caption": "Longest Reception|O",
+          "type": "value",
+          "f": 16950
+        },
+        {
+          "caption": "Longest Reception|U",
+          "type": "value",
+          "f": 16951
+        },
+        {
+          "caption": "Rushing yards|Total",
+          "type": "param",
+          "f": 14681
+        },
+        {
+          "caption": "Rushing yards|O",
+          "type": "value",
+          "f": 14681
+        },
+        {
+          "caption": "Rushing yards|U",
+          "type": "value",
+          "f": 14682
+        },
+        {
+          "caption": "Rush attemp|Total",
+          "type": "param",
+          "f": 16953
+        },
+        {
+          "caption": "Rush attempt|O",
+          "type": "value",
+          "f": 16953
+        },
+        {
+          "caption": "Rush attempt|U",
+          "type": "value",
+          "f": 16954
+        },
+        {
+          "caption": "Longest rush yards|Total",
+          "type": "param",
+          "f": 16956
+        },
+        {
+          "caption": "Longest rush yards|O",
+          "type": "value",
+          "f": 16956
+        },
+        {
+          "caption": "Longest rush yards|U",
+          "type": "value",
+          "f": 16957
+        },
+        {
+          "caption": "Plays|Total",
+          "type": "param",
+          "f": 14672
+        },
+        {
+          "caption": "Plays|O",
+          "type": "value",
+          "f": 14672
+        },
+        {
+          "caption": "Plays|U",
+          "type": "value",
+          "f": 14673
+        },
+        {
+          "caption": "Yards per play|Total",
+          "type": "param",
+          "f": 14675
+        },
+        {
+          "caption": "Yards per play|O",
+          "type": "value",
+          "f": 14675
+        },
+        {
+          "caption": "Yards per play|U",
+          "type": "value",
+          "f": 14676
+        },
+        {
+          "caption": "3rd down conversion|Total",
+          "type": "param",
+          "f": 14687
+        },
+        {
+          "caption": "3rd down conversion|O",
+          "type": "value",
+          "f": 14687
+        },
+        {
+          "caption": "3rd down conversion|U",
+          "type": "value",
+          "f": 14688
+        },
+        {
+          "caption": "Penalties|Total",
+          "type": "param",
+          "f": 14690
+        },
+        {
+          "caption": "Penalties|O",
+          "type": "value",
+          "f": 14690
+        },
+        {
+          "caption": "Penalties|U",
+          "type": "value",
+          "f": 14691
+        },
+        {
+          "caption": "Fumbles|Total",
+          "type": "param",
+          "f": 14693
+        },
+        {
+          "caption": "Fumbles|O",
+          "type": "value",
+          "f": 14693
+        },
+        {
+          "caption": "Fumbles|U",
+          "type": "value",
+          "f": 14694
+        },
+        {
+          "caption": "Defense sacks|Total",
+          "type": "param",
+          "f": 14696
+        },
+        {
+          "caption": "Defense sacks|O",
+          "type": "value",
+          "f": 14696
+        },
+        {
+          "caption": "Defense sacks|U",
+          "type": "value",
+          "f": 14697
+        },
+        {
+          "caption": "Tackles|Total",
+          "type": "param",
+          "f": 14699
+        },
+        {
+          "caption": "Tackles|O",
+          "type": "value",
+          "f": 14699
+        },
+        {
+          "caption": "Tackles|U",
+          "type": "value",
+          "f": 14700
+        },
+        {
+          "caption": "Passes defended|Total",
+          "type": "param",
+          "f": 14702
+        },
+        {
+          "caption": "Passes defended|O",
+          "type": "value",
+          "f": 14702
+        },
+        {
+          "caption": "Passes defended|U",
+          "type": "value",
+          "f": 14703
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "tableEventKind": "300",
+      "lineEventKinds": [
+        "300100"
+      ],
+      "columns": [
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 10849
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 10849
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 10850
+        }
+      ]
+    },
+    {
+      "id": "85",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 17039
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 17039
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 17040
+        }
+      ]
+    },
+    {
+      "id": "86",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "yes",
+          "type": "value",
+          "f": 17042
+        },
+        {
+          "caption": "no",
+          "type": "value",
+          "f": 17043
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No teams",
+      "tableEventKind": "1",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ]
+    },
+    {
+      "id": "61",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Football-stats outrights",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "1-st goal|yes",
+          "type": "value",
+          "f": 15569,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1-st goal|no",
+          "type": "value",
+          "f": 15570
+        },
+        {
+          "caption": "Last goal|yes",
+          "type": "value",
+          "f": 15572,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Last goal|no",
+          "type": "value",
+          "f": 15573
+        },
+        {
+          "caption": "Score goal|yes",
+          "type": "value",
+          "f": 15575,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Score goal|no",
+          "type": "value",
+          "f": 15576
+        },
+        {
+          "caption": "Y/card|yes",
+          "type": "value",
+          "f": 15578,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Y/card|no",
+          "type": "value",
+          "f": 15579
+        },
+        {
+          "caption": "Goals|Total",
+          "type": "param",
+          "f": 15582
+        },
+        {
+          "caption": "Goals|O",
+          "type": "value",
+          "f": 15582
+        },
+        {
+          "caption": "Goals|U",
+          "type": "value",
+          "f": 15583
+        },
+        {
+          "caption": "Fouls|Total",
+          "type": "param",
+          "f": 15585
+        },
+        {
+          "caption": "Fouls|O",
+          "type": "value",
+          "f": 15585
+        },
+        {
+          "caption": "Fouls|U",
+          "type": "value",
+          "f": 15586
+        },
+        {
+          "caption": "Shots on goal|Total",
+          "type": "param",
+          "f": 15588
+        },
+        {
+          "caption": "Shots on goal|O",
+          "type": "value",
+          "f": 15588
+        },
+        {
+          "caption": "Shots on goal|U",
+          "type": "value",
+          "f": 15589
+        },
+        {
+          "caption": "Offsides|Total",
+          "type": "param",
+          "f": 15591
+        },
+        {
+          "caption": "Offsides|O",
+          "type": "value",
+          "f": 15591
+        },
+        {
+          "caption": "Offsides|U",
+          "type": "value",
+          "f": 15592
+        },
+        {
+          "caption": "Shots|Total",
+          "type": "param",
+          "f": 15594
+        },
+        {
+          "caption": "Shots|O",
+          "type": "value",
+          "f": 15594
+        },
+        {
+          "caption": "Shots|U",
+          "type": "value",
+          "f": 15595
+        },
+        {
+          "caption": "Fouls suffered|Total",
+          "type": "param",
+          "f": 15597
+        },
+        {
+          "caption": "Fouls suffered|O",
+          "type": "value",
+          "f": 15597
+        },
+        {
+          "caption": "Fouls suffered|U",
+          "type": "value",
+          "f": 15598
+        },
+        {
+          "caption": "Y/cards|Total",
+          "type": "param",
+          "f": 15600
+        },
+        {
+          "caption": "Y/cards|O",
+          "type": "value",
+          "f": 15600
+        },
+        {
+          "caption": "Y/cards|U",
+          "type": "value",
+          "f": 15601
+        },
+        {
+          "caption": "Substitutions|Total",
+          "type": "param",
+          "f": 15603
+        },
+        {
+          "caption": "Substitutions|O",
+          "type": "value",
+          "f": 15603
+        },
+        {
+          "caption": "Substitutions|U",
+          "type": "value",
+          "f": 15604
+        },
+        {
+          "caption": "Assists|Total",
+          "type": "param",
+          "f": 15606
+        },
+        {
+          "caption": "Assists|O",
+          "type": "value",
+          "f": 15606
+        },
+        {
+          "caption": "Assists|U",
+          "type": "value",
+          "f": 15607
+        },
+        {
+          "caption": "Goals+yellow cards|Total",
+          "type": "param",
+          "f": 15609
+        },
+        {
+          "caption": "Goals+yellow cards|O",
+          "type": "value",
+          "f": 15609
+        },
+        {
+          "caption": "Goals+yellow cards|U",
+          "type": "value",
+          "f": 15610
+        },
+        {
+          "caption": "Goals+assists|Total",
+          "type": "param",
+          "f": 15612
+        },
+        {
+          "caption": "Goals+assists|O",
+          "type": "value",
+          "f": 15612
+        },
+        {
+          "caption": "Goals+assists|U",
+          "type": "value",
+          "f": 15613
+        },
+        {
+          "caption": "Post+bar|Total",
+          "type": "param",
+          "f": 15615
+        },
+        {
+          "caption": "Post+bar|O",
+          "type": "value",
+          "f": 15615
+        },
+        {
+          "caption": "Post+bar|U",
+          "type": "value",
+          "f": 15616
+        },
+        {
+          "caption": "Red card|Total",
+          "type": "param",
+          "f": 15618
+        },
+        {
+          "caption": "Red card|O",
+          "type": "value",
+          "f": 15618
+        },
+        {
+          "caption": "Red card|U",
+          "type": "value",
+          "f": 15619
+        }
+      ]
+    },
+    {
+      "id": "69",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Tennis-stats",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Aces|Total",
+          "type": "param",
+          "f": 10508
+        },
+        {
+          "caption": "Aces|O",
+          "type": "value",
+          "f": 10509
+        },
+        {
+          "caption": "Aaces|U",
+          "type": "value",
+          "f": 10510
+        },
+        {
+          "caption": "Double faults|Total",
+          "type": "param",
+          "f": 10848
+        },
+        {
+          "caption": "Double faults|O",
+          "type": "value",
+          "f": 10849
+        },
+        {
+          "caption": "Double faults|U",
+          "type": "value",
+          "f": 10850
+        },
+        {
+          "caption": "Breaks|Total",
+          "type": "param",
+          "f": 10851
+        },
+        {
+          "caption": "Breaks|O",
+          "type": "value",
+          "f": 10852
+        },
+        {
+          "caption": "Breaks|U",
+          "type": "value",
+          "f": 10853
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Stats",
+      "caption": "Outcomes. Stats in the group stage",
+      "lineEventKinds": [
+        "3",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508"
+      ],
+      "columns": [
+        {
+          "caption": "Goals scored|Total",
+          "type": "param",
+          "f": 15002
+        },
+        {
+          "caption": "Goals scored|O",
+          "type": "value",
+          "f": 15002
+        },
+        {
+          "caption": "Goals scored|U",
+          "type": "value",
+          "f": 15003
+        },
+        {
+          "caption": "Goals conceded|Total",
+          "type": "param",
+          "f": 15005
+        },
+        {
+          "caption": "Goals conceded|O",
+          "type": "value",
+          "f": 15005
+        },
+        {
+          "caption": "Goals conceded|U",
+          "type": "value",
+          "f": 15006
+        },
+        {
+          "caption": "Points|Total",
+          "type": "param",
+          "f": 15008
+        },
+        {
+          "caption": "Points|O",
+          "type": "value",
+          "f": 15008
+        },
+        {
+          "caption": "Points|U",
+          "type": "value",
+          "f": 15009
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group A"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group B"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group C"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group D"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group E"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group F"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group G"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group H"
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Best player",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Best player|yes",
+          "type": "value",
+          "f": 15305
+        },
+        {
+          "caption": "Best player|no",
+          "type": "value",
+          "f": 15306
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Best goalkeeper",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Best goalkeeper|yes",
+          "type": "value",
+          "f": 15308
+        },
+        {
+          "caption": "Best goalkeeper|no",
+          "type": "value",
+          "f": 15309
+        }
+      ]
+    },
+    {
+      "id": "87",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Goals",
+      "lineEventKinds": [
+        "901600"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 15428
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 15429
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 15430
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 15432
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 15433
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 15434
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15436
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 15436
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15437
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 15437
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 15442
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15442
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15443
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 15533
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15533
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15534
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 15536
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15536
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15537
+        }
+      ]
+    },
+    {
+      "id": "88",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "Head to head",
+      "caption": "Players comparison",
+      "lineEventKinds": [
+        "1",
+        "3"
+      ],
+      "columns": [
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 17231
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 17232
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Points ",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "910200"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 17235
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 17236
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 17237
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 17239
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 17240
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 17241
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 17243
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 17243
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 17244
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 17244
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 17249
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 17249
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 17250
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 17256
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 17256
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 17257
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 17259
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 17259
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 17260
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Best assistent",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Top assistant|yes",
+          "type": "value",
+          "f": 15311
+        },
+        {
+          "caption": "Top assistant|no",
+          "type": "value",
+          "f": 15312
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Best young player",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Best young player|yes",
+          "type": "value",
+          "f": 15314
+        },
+        {
+          "caption": "Best young player|no",
+          "type": "value",
+          "f": 15315
+        }
+      ]
+    },
+    {
+      "id": "70",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Tennis. Tournament outright. Stage of Elimination",
+      "lineEventKinds": [
+        "3",
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "To lose in the final|yes",
+          "type": "value",
+          "f": 14986,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the final|no",
+          "type": "value",
+          "f": 14987
+        },
+        {
+          "caption": "To lose in the semifinal|yes",
+          "type": "value",
+          "f": 14989,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the semifinal|no",
+          "type": "value",
+          "f": 14990
+        },
+        {
+          "caption": "To lose in the quarterfinal|yes",
+          "type": "value",
+          "f": 14992,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the quarterfinal|no",
+          "type": "value",
+          "f": 14993
+        },
+        {
+          "caption": "To lose in the 1/8 finals|yes",
+          "type": "value",
+          "f": 14995,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the 1/8 finals|no",
+          "type": "value",
+          "f": 14996
+        },
+        {
+          "caption": "To lose in the 1/16 finals|yes",
+          "type": "value",
+          "f": 16043,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the 1/16 finals|no",
+          "type": "value",
+          "f": 16044
+        },
+        {
+          "caption": "To lose in the 1/32 finals|yes",
+          "type": "value",
+          "f": 16046,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the 1/32 finals|no",
+          "type": "value",
+          "f": 16047
+        }
+      ],
+      "groupByRegExp": [
+        {
+          "regExp": "^(Group .)"
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "The author of best goal",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Author of the Best Goal|yes",
+          "type": "value",
+          "f": 15317
+        },
+        {
+          "caption": "Author of the Best Goal|no",
+          "type": "value",
+          "f": 15318
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 17039
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 17039
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 17040
+        },
+        {
+          "caption": "yes",
+          "type": "value",
+          "f": 17042
+        },
+        {
+          "caption": "no",
+          "type": "value",
+          "f": 17043
+        }
+      ]
+    },
+    {
+      "id": "62",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Goals",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "901600"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 15428
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 15429
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 15430
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 15432
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 15433
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 15434
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15436
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 15436
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15437
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 15437
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 15442
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15442
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15443
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 15533
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15533
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15534
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 15536
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15536
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15537
+        }
+      ]
+    },
+    {
+      "id": "63",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Assists",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "50100245"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 15512
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 15513
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 15514
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 15516
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 15517
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 15518
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15520
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 15520
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15521
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 15521
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 15526
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15526
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15527
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 15561
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15561
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15562
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 15564
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15564
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15565
+        }
+      ]
+    },
+    {
+      "id": "64",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Yellow cards",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "900200"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 15449
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 15450
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 15451
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 15453
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 15454
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 15455
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15457
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 15457
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15458
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 15458
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 15463
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15463
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15464
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 15540
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15540
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15541
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 15543
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15543
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15544
+        }
+      ]
+    },
+    {
+      "id": "65",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Shots on target",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "900400"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 15491
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 15492
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 15493
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 15495
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 15496
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 15497
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15499
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 15499
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15500
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 15500
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 15505
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15505
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15506
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 15554
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15554
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15555
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 15557
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15557
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15558
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Offsides",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "900500"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 15470
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 15471
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 15472
+        },
+        {
+          "caption": "1X",
+          "type": "value",
+          "f": 15474
+        },
+        {
+          "caption": "12",
+          "type": "value",
+          "f": 15475
+        },
+        {
+          "caption": "X2",
+          "type": "value",
+          "f": 15476
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15478
+        },
+        {
+          "caption": "1",
+          "type": "value",
+          "f": 15478
+        },
+        {
+          "caption": "Hcap",
+          "type": "param",
+          "f": 15479
+        },
+        {
+          "caption": "2",
+          "type": "value",
+          "f": 15479
+        },
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 15484
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15484
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15485
+        },
+        {
+          "caption": "IT1",
+          "type": "param",
+          "f": 15547
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15547
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15548
+        },
+        {
+          "caption": "IT2",
+          "type": "param",
+          "f": 15550
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 15550
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 15551
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Basketball-stats",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Points|Total",
+          "type": "param",
+          "f": 1432
+        },
+        {
+          "caption": "Points|O",
+          "type": "value",
+          "f": 1432
+        },
+        {
+          "caption": "Points|U",
+          "type": "value",
+          "f": 1433
+        },
+        {
+          "caption": "1-points made|Total",
+          "type": "param",
+          "f": 1574
+        },
+        {
+          "caption": "1-points made|O",
+          "type": "value",
+          "f": 1574
+        },
+        {
+          "caption": "1-points made|U",
+          "type": "value",
+          "f": 1575
+        },
+        {
+          "caption": "2-points made|Total",
+          "type": "param",
+          "f": 1512
+        },
+        {
+          "caption": "2-points made|O",
+          "type": "value",
+          "f": 1512
+        },
+        {
+          "caption": "2-points made|U",
+          "type": "value",
+          "f": 1513
+        },
+        {
+          "caption": "3-points made|Total",
+          "type": "param",
+          "f": 1515
+        },
+        {
+          "caption": "3-points made|O",
+          "type": "value",
+          "f": 1515
+        },
+        {
+          "caption": "3-points made|U",
+          "type": "value",
+          "f": 1516
+        },
+        {
+          "caption": "Rebounds|Total",
+          "type": "param",
+          "f": 1466
+        },
+        {
+          "caption": "Rebounds|O",
+          "type": "value",
+          "f": 1466
+        },
+        {
+          "caption": "Rebounds|U",
+          "type": "value",
+          "f": 1467
+        },
+        {
+          "caption": "Assists|Total",
+          "type": "param",
+          "f": 1474
+        },
+        {
+          "caption": "Assists|O",
+          "type": "value",
+          "f": 1474
+        },
+        {
+          "caption": "Assists|U",
+          "type": "value",
+          "f": 1475
+        },
+        {
+          "caption": "Steals|Total",
+          "type": "param",
+          "f": 1518
+        },
+        {
+          "caption": "Steals|O",
+          "type": "value",
+          "f": 1518
+        },
+        {
+          "caption": "Steals|U",
+          "type": "value",
+          "f": 1519
+        },
+        {
+          "caption": "Turnovers|Total",
+          "type": "param",
+          "f": 1521
+        },
+        {
+          "caption": "Turnovers|O",
+          "type": "value",
+          "f": 1521
+        },
+        {
+          "caption": "Turnovers|U",
+          "type": "value",
+          "f": 1522
+        },
+        {
+          "caption": "Blockshots|Total",
+          "type": "param",
+          "f": 1469
+        },
+        {
+          "caption": "Blockshots|O",
+          "type": "value",
+          "f": 1469
+        },
+        {
+          "caption": "Blockshots|U",
+          "type": "value",
+          "f": 1471
+        },
+        {
+          "caption": "Fouls|Total",
+          "type": "param",
+          "f": 1524
+        },
+        {
+          "caption": "Fouls|O",
+          "type": "value",
+          "f": 1524
+        },
+        {
+          "caption": "Fouls|U",
+          "type": "value",
+          "f": 1525
+        },
+        {
+          "caption": "% 1-points|Total",
+          "type": "param",
+          "f": 1583
+        },
+        {
+          "caption": "% 1-points|O",
+          "type": "value",
+          "f": 1583
+        },
+        {
+          "caption": "% 1-points|U",
+          "type": "value",
+          "f": 1584
+        },
+        {
+          "caption": "% 2-points|Total",
+          "type": "param",
+          "f": 1577
+        },
+        {
+          "caption": "% 2-points|O",
+          "type": "value",
+          "f": 1577
+        },
+        {
+          "caption": "% 2-points|U",
+          "type": "value",
+          "f": 1578
+        },
+        {
+          "caption": "% 3-points|Total",
+          "type": "param",
+          "f": 1580
+        },
+        {
+          "caption": "% 3-points|O",
+          "type": "value",
+          "f": 1580
+        },
+        {
+          "caption": "% 3-points|U",
+          "type": "value",
+          "f": 1581
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Hockey-stats",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Points|Total",
+          "type": "param",
+          "f": 1420
+        },
+        {
+          "caption": "Points|O",
+          "type": "value",
+          "f": 1420
+        },
+        {
+          "caption": "Points|U",
+          "type": "value",
+          "f": 1421
+        },
+        {
+          "caption": "Goals|Total",
+          "type": "param",
+          "f": 1423
+        },
+        {
+          "caption": "Goals|O",
+          "type": "value",
+          "f": 1423
+        },
+        {
+          "caption": "Goals|U",
+          "type": "value",
+          "f": 1424
+        },
+        {
+          "caption": "Penalty mins|Total",
+          "type": "param",
+          "f": 1509
+        },
+        {
+          "caption": "Penalty mins|O",
+          "type": "value",
+          "f": 1509
+        },
+        {
+          "caption": "Penalty mins|U",
+          "type": "value",
+          "f": 1510
+        },
+        {
+          "caption": "Shots on goal|Total",
+          "type": "param",
+          "f": 1426
+        },
+        {
+          "caption": "Shots on goal|O",
+          "type": "value",
+          "f": 1426
+        },
+        {
+          "caption": "Shots on goal|U",
+          "type": "value",
+          "f": 1427
+        },
+        {
+          "caption": "Face offs|Total",
+          "type": "param",
+          "f": 1506
+        },
+        {
+          "caption": "Face offs|O",
+          "type": "value",
+          "f": 1506
+        },
+        {
+          "caption": "Face offs|U",
+          "type": "value",
+          "f": 1507
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Short outrights",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Winner",
+          "type": "value",
+          "f": 865
+        },
+        {
+          "caption": "1-2 place",
+          "type": "value",
+          "f": 866
+        },
+        {
+          "caption": "1-3 place",
+          "type": "value",
+          "f": 867
+        },
+        {
+          "caption": "1-6 place",
+          "type": "value",
+          "f": 868
+        },
+        {
+          "caption": "not in 1-3 place",
+          "type": "value",
+          "f": 869
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "What event will occur with player first",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "score goal",
+          "type": "value",
+          "f": 1587
+        },
+        {
+          "caption": "substututed",
+          "type": "value",
+          "f": 1588
+        },
+        {
+          "caption": "yellow or red card",
+          "type": "value",
+          "f": 1589
+        },
+        {
+          "caption": "miss penalty",
+          "type": "value",
+          "f": 1590
+        },
+        {
+          "caption": "concede goal",
+          "type": "value",
+          "f": 1591
+        },
+        {
+          "caption": "save penalty",
+          "type": "value",
+          "f": 1592
+        },
+        {
+          "caption": "player fill game whitout those events",
+          "type": "value",
+          "f": 1586
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No teams",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "lineEventKinds": [
+        "3",
+        "500",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512"
+      ],
+      "columns": [
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 10509
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 10509
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 10510
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group A"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group B"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group C"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group D"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group E"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group F"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group G"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group H"
+        },
+        {
+          "eventKind": 509,
+          "caption": "Group I"
+        },
+        {
+          "eventKind": 510,
+          "caption": "Group J"
+        },
+        {
+          "eventKind": 511,
+          "caption": "Group K"
+        },
+        {
+          "eventKind": 512,
+          "caption": "Group L"
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "Сomparison",
+      "caption": "Kills",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "50100249"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 16134
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 16135
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 16136
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "gridType": "forEvents",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "Сomparison",
+      "caption": "Kills",
+      "tableEventKind": "200",
+      "lineEventKinds": [
+        "50100249"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 16126
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 16127
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Comparison",
+      "lineEventKinds": [
+        "1",
+        "3"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 16143
+        },
+        {
+          "caption": "X",
+          "type": "value",
+          "f": 16144
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 16145
+        }
+      ]
+    },
+    {
+      "id": "75",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "2players",
+      "eventColumnCaption": "stats",
+      "caption": "Comparison",
+      "lineEventKinds": [
+        "1",
+        "3",
+        "500",
+        "501",
+        "503",
+        "502",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512"
+      ],
+      "columns": [
+        {
+          "caption": "W1",
+          "type": "value",
+          "f": 16130
+        },
+        {
+          "caption": "W2",
+          "type": "value",
+          "f": 16131
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group A"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group B"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group C"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group D"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group E"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group F"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group G"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group H"
+        },
+        {
+          "eventKind": 509,
+          "caption": "Group I"
+        },
+        {
+          "eventKind": 510,
+          "caption": "Group J"
+        },
+        {
+          "eventKind": 511,
+          "caption": "Group K"
+        },
+        {
+          "eventKind": 512,
+          "caption": "Group L"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Short outrights racing",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Winner",
+          "type": "value",
+          "f": 871
+        },
+        {
+          "caption": "1-3",
+          "type": "value",
+          "f": 872
+        },
+        {
+          "caption": "1-6",
+          "type": "value",
+          "f": 873
+        },
+        {
+          "caption": "finished",
+          "type": "value",
+          "f": 874
+        },
+        {
+          "caption": "not finished",
+          "type": "value",
+          "f": 875
+        },
+        {
+          "caption": "fastest lap",
+          "type": "value",
+          "f": 876
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Football Player",
+      "caption": "Best Goalscorer - for football (new)",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Best Goalscorer|yes",
+          "type": "value",
+          "f": 14076
+        },
+        {
+          "caption": "Best Goalscorer|no",
+          "type": "value",
+          "f": 14077
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Cricket-stats",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Runs|Total",
+          "type": "param",
+          "f": 14365
+        },
+        {
+          "caption": "Runs|O",
+          "type": "value",
+          "f": 14365
+        },
+        {
+          "caption": "Runs|U",
+          "type": "value",
+          "f": 14366
+        },
+        {
+          "caption": "Sixes|Total",
+          "type": "param",
+          "f": 14371
+        },
+        {
+          "caption": "Sixes|O",
+          "type": "value",
+          "f": 14371
+        },
+        {
+          "caption": "Sixes|U",
+          "type": "value",
+          "f": 14372
+        },
+        {
+          "caption": "Fours|Total",
+          "type": "param",
+          "f": 14898
+        },
+        {
+          "caption": "Fours|O",
+          "type": "value",
+          "f": 14898
+        },
+        {
+          "caption": "Fours|U",
+          "type": "value",
+          "f": 14899
+        },
+        {
+          "caption": "Wickets|Total",
+          "type": "param",
+          "f": 14368
+        },
+        {
+          "caption": "Wickets|O",
+          "type": "value",
+          "f": 14368
+        },
+        {
+          "caption": "Wickets|U",
+          "type": "value",
+          "f": 14369
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Best Goalscorer",
+      "lineEventKinds": [
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "Best Goalscorer|yes",
+          "type": "value",
+          "f": 14076
+        },
+        {
+          "caption": "Best Goalscorer|no",
+          "type": "value",
+          "f": 14077
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Outcomes. Elimination stage",
+      "lineEventKinds": [
+        "3",
+        "1"
+      ],
+      "columns": [
+        {
+          "caption": "To lose in the final|yes",
+          "type": "value",
+          "f": 14986,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the final|no",
+          "type": "value",
+          "f": 14987
+        },
+        {
+          "caption": "To be eliminated in the group stage|yes",
+          "type": "value",
+          "f": 14998,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To be eliminated in the group stage|no",
+          "type": "value",
+          "f": 14999
+        },
+        {
+          "caption": "To lose in the semifinal|yes",
+          "type": "value",
+          "f": 14989,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the semifinal|no",
+          "type": "value",
+          "f": 14990
+        },
+        {
+          "caption": "To lose in the quarterfinal|yes",
+          "type": "value",
+          "f": 14992,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the quarterfinal|no",
+          "type": "value",
+          "f": 14993
+        },
+        {
+          "caption": "To lose in the 1/8 finals|yes",
+          "type": "value",
+          "f": 14995,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the 1/8 finals|no",
+          "type": "value",
+          "f": 14996
+        },
+        {
+          "caption": "To lose in the 1/16 finals|yes",
+          "type": "value",
+          "f": 16043,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the 1/16 finals|no",
+          "type": "value",
+          "f": 16044
+        },
+        {
+          "caption": "To lose in the 1/32 finals|yes",
+          "type": "value",
+          "f": 16046,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To lose in the 1/32 finals|no",
+          "type": "value",
+          "f": 16047
+        }
+      ],
+      "groupByRegExp": [
+        {
+          "regExp": "^(Group .)"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player / Team",
+      "caption": "Group place",
+      "lineEventKinds": [
+        "3",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508"
+      ],
+      "columns": [
+        {
+          "caption": "place in group|1|yes",
+          "type": "value",
+          "f": 1310,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|1|no",
+          "type": "value",
+          "f": 1319
+        },
+        {
+          "caption": "place in group|2|yes",
+          "type": "value",
+          "f": 1311,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|2|no",
+          "type": "value",
+          "f": 1321
+        },
+        {
+          "caption": "place in group|3|yes",
+          "type": "value",
+          "f": 1312,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|3|no",
+          "type": "value",
+          "f": 1323
+        },
+        {
+          "caption": "place in group|4|yes",
+          "type": "value",
+          "f": 1313,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "place in group|4|no",
+          "type": "value",
+          "f": 1325
+        },
+        {
+          "caption": "qualify from group|yes",
+          "type": "value",
+          "f": 1316,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "qualify from group|no",
+          "type": "value",
+          "f": 1317
+        },
+        {
+          "caption": "reach 1/8|yes",
+          "type": "value",
+          "f": 1327,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/8|no",
+          "type": "value",
+          "f": 1328
+        },
+        {
+          "caption": "reach 1/4|yes",
+          "type": "value",
+          "f": 1330,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/4|no",
+          "type": "value",
+          "f": 1331
+        },
+        {
+          "caption": "reach 1/2|yes",
+          "type": "value",
+          "f": 1333,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach 1/2|no",
+          "type": "value",
+          "f": 1334
+        },
+        {
+          "caption": "reach final|yes",
+          "type": "value",
+          "f": 1336,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "reach final|no",
+          "type": "value",
+          "f": 1337
+        },
+        {
+          "caption": "winner|yes",
+          "type": "value",
+          "f": 1339,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "winner|no",
+          "type": "value",
+          "f": 1340
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group 1"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group 2"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group 3"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group 4"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group 5"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group 6"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group 7"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group 8"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No",
+      "tableEventKind": "300100",
+      "lineEventKinds": [
+        "300101"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No",
+      "tableEventKind": "300100",
+      "lineEventKinds": [
+        "300101"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No",
+      "tableEventKind": "300100",
+      "lineEventKinds": [
+        "300400"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ]
+    },
+    {
+      "id": "77",
+      "gridType": "forEvents",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "stats",
+      "caption": "Statistic",
+      "tableEventKind": "300100",
+      "lineEventKinds": [
+        "300400"
+      ],
+      "columns": [
+        {
+          "caption": "Total",
+          "type": "param",
+          "f": 10849
+        },
+        {
+          "caption": "O",
+          "type": "value",
+          "f": 10849
+        },
+        {
+          "caption": "U",
+          "type": "value",
+          "f": 10850
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Player bets",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "To score a goal|yes",
+          "type": "value",
+          "f": 1396,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "To score a goal|no",
+          "type": "value",
+          "f": 1397
+        },
+        {
+          "caption": "1st goal|yes",
+          "type": "value",
+          "f": 1373,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "1st goal|no",
+          "type": "value",
+          "f": 1374
+        },
+        {
+          "caption": "Last goal|yes",
+          "type": "value",
+          "f": 1393,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Last goal|no",
+          "type": "value",
+          "f": 1394
+        },
+        {
+          "caption": "Y/card|yes",
+          "type": "value",
+          "f": 1399,
+          "doNotShowIfAlone": true
+        },
+        {
+          "caption": "Y/card|no",
+          "type": "value",
+          "f": 1400
+        }
+      ]
+    },
+    {
+      "id": "78",
+      "gridType": "forEvents",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Player",
+      "caption": "Cybersport-stats",
+      "tableEventKind": "90",
+      "lineEventKinds": [
+        "91"
+      ],
+      "columns": [
+        {
+          "caption": "Frags|Total",
+          "type": "param",
+          "f": 16757
+        },
+        {
+          "caption": "Frags|O",
+          "type": "value",
+          "f": 16757
+        },
+        {
+          "caption": "Frags|U",
+          "type": "value",
+          "f": 16758
+        },
+        {
+          "caption": "Deaths|Total",
+          "type": "param",
+          "f": 16760
+        },
+        {
+          "caption": "Deaths|O",
+          "type": "value",
+          "f": 16760
+        },
+        {
+          "caption": "Deaths|U",
+          "type": "value",
+          "f": 16761
+        },
+        {
+          "caption": "Assists|Total",
+          "type": "param",
+          "f": 16763
+        },
+        {
+          "caption": "Assists|O",
+          "type": "value",
+          "f": 16763
+        },
+        {
+          "caption": "Assists|U",
+          "type": "value",
+          "f": 16764
+        },
+        {
+          "caption": "Net Worth|Total",
+          "type": "param",
+          "f": 16766
+        },
+        {
+          "caption": "Net Worth|O",
+          "type": "value",
+          "f": 16766
+        },
+        {
+          "caption": "Net Worth|U",
+          "type": "value",
+          "f": 16767
+        }
+      ]
+    },
+    {
+      "id": "91",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "1player",
+      "eventColumnCaption": "Football Player",
+      "caption": "Best Team Goalscorer ",
+      "lineEventKinds": [
+        "1",
+        "3",
+        "500",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512"
+      ],
+      "columns": [
+        {
+          "caption": "Best Goalscorer|yes",
+          "type": "value",
+          "f": 14076
+        },
+        {
+          "caption": "Best Goalscorer|no",
+          "type": "value",
+          "f": 14077
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Argentina"
+        },
+        {
+          "eventKind": 502,
+          "caption": "France"
+        },
+        {
+          "eventKind": 503,
+          "caption": "England"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Germany"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Brazil"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Spain"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Portugal"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Belgium"
+        },
+        {
+          "eventKind": 509,
+          "caption": "Netherlands"
+        },
+        {
+          "eventKind": 510,
+          "caption": "Norway"
+        }
+      ]
+    },
+    {
+      "id": "92",
+      "gridType": "forCompetitions",
+      "lineCaptionType": "text",
+      "eventColumnCaption": "Event",
+      "caption": "Yes/No",
+      "lineEventKinds": [
+        "501",
+        "502",
+        "500",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "508",
+        "509",
+        "510",
+        "511",
+        "512",
+        "3"
+      ],
+      "columns": [
+        {
+          "caption": "Yes",
+          "type": "value",
+          "f": 6835
+        },
+        {
+          "caption": "No",
+          "type": "value",
+          "f": 6836
+        }
+      ],
+      "groupByEventKind": [
+        {
+          "eventKind": 501,
+          "caption": "Group A"
+        },
+        {
+          "eventKind": 502,
+          "caption": "Group B"
+        },
+        {
+          "eventKind": 503,
+          "caption": "Group C"
+        },
+        {
+          "eventKind": 504,
+          "caption": "Group D"
+        },
+        {
+          "eventKind": 505,
+          "caption": "Group E"
+        },
+        {
+          "eventKind": 506,
+          "caption": "Group F"
+        },
+        {
+          "eventKind": 507,
+          "caption": "Group G"
+        },
+        {
+          "eventKind": 508,
+          "caption": "Group H"
+        },
+        {
+          "eventKind": 509,
+          "caption": "Group I"
+        },
+        {
+          "eventKind": 510,
+          "caption": "Group J"
+        },
+        {
+          "eventKind": 511,
+          "caption": "Group K"
+        },
+        {
+          "eventKind": 512,
+          "caption": "Group L"
+        }
+      ]
+    }
+  ]
+}

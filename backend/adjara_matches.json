@@ -1,0 +1,1344 @@
+[
+  {
+    "id": 6227190,
+    "providerTimestamp": 1780301329000,
+    "sportsbookTimestamp": 1780301329000,
+    "name": "Juventud De Las Piedras (RES) v Montevideo Wanderers (RES)",
+    "defaultName": "Juventud De Las Piedras (RES) v Montevideo Wanderers (RES)",
+    "startDate": "2026-06-01T12:30:00.000+0000",
+    "status": 1,
+    "providerStatus": "not_started",
+    "eventType": "Match",
+    "sportId": 1,
+    "sportName": "Football",
+    "categoryId": 500000058,
+    "categoryName": "Uruguay",
+    "leagueId": 903,
+    "leagueName": "Uruguayan Reserves",
+    "competitors": [
+      {
+        "id": 10461,
+        "name": "Juventud De Las Piedras (Res)",
+        "externalIds": {
+          "RampFeed": "49_Juventud De Las Piedras (Res)",
+          "betradarUnified": "1111203619"
+        }
+      },
+      {
+        "id": 10460,
+        "name": "Montevideo Wanderers (Res)",
+        "externalIds": {
+          "RampFeed": "49_Montevideo Wanderers (Res)",
+          "betradarUnified": "1111203625"
+        }
+      }
+    ],
+    "odds": [
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "0.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548151225,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 1,
+            "oddValue": 1.01,
+            "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+            "updateDate": "1780289782000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151226,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 11,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "1.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548151492,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.2,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151489,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 4,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "2.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548151332,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.65,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151329,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 2.1,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "3.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548151277,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 2.75,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151276,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.4,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "4.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548151570,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 5.5,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151571,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.11,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "5.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548151552,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 8,
+            "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+            "updateDate": "1780289782000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151576,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.04,
+            "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+            "updateDate": "1780289782000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "name": "3 Way",
+        "outcomes": [
+          {
+            "id": 1548151101,
+            "outcome": "{$competitor1}",
+            "outcomeId": "1001",
+            "status": 0,
+            "oddValue": 2.25,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151100,
+            "outcome": "X",
+            "outcomeId": "1002",
+            "status": 0,
+            "oddValue": 3.6,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151099,
+            "outcome": "{$competitor2}",
+            "outcomeId": "1003",
+            "status": 0,
+            "oddValue": 2.75,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Double chance",
+        "outcomes": [
+          {
+            "id": 1548151167,
+            "outcome": "{$competitor1}X",
+            "outcomeId": "10001",
+            "status": 0,
+            "oddValue": 1.4,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151164,
+            "outcome": "{$competitor1}{$competitor2}",
+            "outcomeId": "10002",
+            "status": 0,
+            "oddValue": 1.25,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151166,
+            "outcome": "X{$competitor2}",
+            "outcomeId": "10003",
+            "status": 0,
+            "oddValue": 1.55,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Both teams to score",
+        "outcomes": [
+          {
+            "id": 1548151233,
+            "outcome": "yes",
+            "outcomeId": "27001",
+            "status": 0,
+            "oddValue": 1.57,
+            "providerTimestamp": "2026-06-01T08:08:48.000+0000",
+            "updateDate": "1780301329000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548151235,
+            "outcome": "no",
+            "outcomeId": "27002",
+            "status": 0,
+            "oddValue": 2.25,
+            "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+            "updateDate": "1780288910000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      }
+    ],
+    "externalIds": {
+      "RampProvider": null,
+      "RampFeed": "15851577",
+      "BetradarCtrl": "191417847",
+      "betradarUnified": "sr:match:71772916",
+      "betradar": "sr:match:71772916"
+    },
+    "additionalData": {
+      "subscription": {
+        "data": {
+          "id": "85ddb841047738e7abe7e360480e94fc",
+          "templateId": 1
+        }
+      }
+    },
+    "oddsCount": 424,
+    "resultedOddsCount": 0,
+    "totalOddsCount": 508,
+    "enrichment": {
+      "betBuilder": [
+        "active"
+      ]
+    },
+    "marketsCount": 31,
+    "enabled": true,
+    "antepost": false
+  },
+  {
+    "id": 6225064,
+    "providerTimestamp": 1780301876000,
+    "sportsbookTimestamp": 1780301877000,
+    "name": "Nacional de Montevideo (RES) v Albion (RES)",
+    "defaultName": "Nacional de Montevideo (RES) v Albion (RES)",
+    "startDate": "2026-06-01T13:00:00.000+0000",
+    "status": 1,
+    "providerStatus": "not_started",
+    "eventType": "Match",
+    "sportId": 1,
+    "sportName": "Football",
+    "categoryId": 500000058,
+    "categoryName": "Uruguay",
+    "leagueId": 903,
+    "leagueName": "Uruguayan Reserves",
+    "competitors": [
+      {
+        "id": 10456,
+        "name": "Nacional De Montevideo (Res)",
+        "externalIds": {
+          "RampFeed": "49_Nacional De Montevideo (Res)"
+        }
+      },
+      {
+        "id": 11113,
+        "name": "Albion (Res)",
+        "externalIds": {
+          "RampFeed": "49_Albion (Res)",
+          "betradarUnified": "1111823730"
+        }
+      }
+    ],
+    "odds": [
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "0.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547680648,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.01,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680649,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 11,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "1.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547680875,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.2,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680873,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 4,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "2.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547680746,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.73,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680744,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 2,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "3.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547680699,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 2.88,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680698,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.36,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "4.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547680963,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 5.5,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680964,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.11,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "5.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547680949,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 9,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680973,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.02,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "name": "3 Way",
+        "outcomes": [
+          {
+            "id": 1547680531,
+            "outcome": "{$competitor1}",
+            "outcomeId": "1001",
+            "status": 0,
+            "oddValue": 1.55,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680530,
+            "outcome": "X",
+            "outcomeId": "1002",
+            "status": 0,
+            "oddValue": 4,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680529,
+            "outcome": "{$competitor2}",
+            "outcomeId": "1003",
+            "status": 0,
+            "oddValue": 5.3,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Double chance",
+        "outcomes": [
+          {
+            "id": 1547680594,
+            "outcome": "{$competitor1}X",
+            "outcomeId": "10001",
+            "status": 0,
+            "oddValue": 1.12,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680587,
+            "outcome": "{$competitor1}{$competitor2}",
+            "outcomeId": "10002",
+            "status": 0,
+            "oddValue": 1.2,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680591,
+            "outcome": "X{$competitor2}",
+            "outcomeId": "10003",
+            "status": 0,
+            "oddValue": 2.3,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Both teams to score",
+        "outcomes": [
+          {
+            "id": 1547680655,
+            "outcome": "yes",
+            "outcomeId": "27001",
+            "status": 0,
+            "oddValue": 1.75,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547680658,
+            "outcome": "no",
+            "outcomeId": "27002",
+            "status": 0,
+            "oddValue": 1.95,
+            "providerTimestamp": "2026-06-01T08:17:56.000+0000",
+            "updateDate": "1780301876000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      }
+    ],
+    "externalIds": {
+      "RampProvider": null,
+      "RampFeed": "15848662",
+      "BetradarCtrl": "191417848",
+      "betradarUnified": "sr:match:71772918",
+      "betradar": "sr:match:71772918"
+    },
+    "additionalData": {
+      "subscription": {
+        "data": {
+          "id": "85ddb841047738e7abe7e360480e94fc",
+          "templateId": 1
+        }
+      }
+    },
+    "oddsCount": 425,
+    "resultedOddsCount": 0,
+    "totalOddsCount": 508,
+    "enrichment": {
+      "betBuilder": [
+        "active"
+      ],
+      "animation": [
+        "betradarTracker"
+      ]
+    },
+    "marketsCount": 31,
+    "enabled": true,
+    "antepost": false
+  },
+  {
+    "id": 6225062,
+    "providerTimestamp": 1780301412000,
+    "sportsbookTimestamp": 1780301412000,
+    "name": "Racing Club Montevideo (RES) v La Luz FC (RES)",
+    "defaultName": "Racing Club Montevideo (RES) v La Luz FC (RES)",
+    "startDate": "2026-06-01T18:00:00.000+0000",
+    "status": 1,
+    "providerStatus": "not_started",
+    "eventType": "Match",
+    "sportId": 1,
+    "sportName": "Football",
+    "categoryId": 500000058,
+    "categoryName": "Uruguay",
+    "leagueId": 903,
+    "leagueName": "Uruguayan Reserves",
+    "competitors": [
+      {
+        "id": 13648,
+        "name": "Racing Club Montevideo (Res)",
+        "externalIds": {
+          "RampFeed": "49_Racing Club Montevideo (Res)",
+          "betradarUnified": "1111203633"
+        }
+      },
+      {
+        "id": 170621,
+        "name": "La Luz FC (Res)",
+        "externalIds": {
+          "RampFeed": "49_La Luz FC (Res)",
+          "betradarUnified": "1111990947"
+        }
+      }
+    ],
+    "odds": [
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "0.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547677874,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.01,
+            "providerTimestamp": "2026-05-31T19:33:51.000+0000",
+            "updateDate": "1780256032000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677875,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 11,
+            "providerTimestamp": "2026-05-31T19:33:51.000+0000",
+            "updateDate": "1780256032000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "1.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547678101,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.22,
+            "providerTimestamp": "2026-06-01T07:42:53.000+0000",
+            "updateDate": "1780299774000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547678100,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 3.8,
+            "providerTimestamp": "2026-06-01T07:42:53.000+0000",
+            "updateDate": "1780299774000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "2.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547677974,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.8,
+            "providerTimestamp": "2026-06-01T07:42:53.000+0000",
+            "updateDate": "1780299774000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677973,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.91,
+            "providerTimestamp": "2026-06-01T07:42:53.000+0000",
+            "updateDate": "1780299774000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "3.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547677925,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 3,
+            "providerTimestamp": "2026-05-31T22:17:31.000+0000",
+            "updateDate": "1780265852000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677923,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.33,
+            "providerTimestamp": "2026-05-31T22:17:31.000+0000",
+            "updateDate": "1780265852000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "4.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547678221,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 6.5,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547678222,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.08,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "5.5"
+        },
+        "outcomes": [
+          {
+            "id": 1547678200,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 10,
+            "providerTimestamp": "2026-05-31T19:36:56.000+0000",
+            "updateDate": "1780256217000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547678228,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.01,
+            "providerTimestamp": "2026-05-31T19:36:56.000+0000",
+            "updateDate": "1780256217000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "name": "3 Way",
+        "outcomes": [
+          {
+            "id": 1547677711,
+            "outcome": "{$competitor1}",
+            "outcomeId": "1001",
+            "status": 0,
+            "oddValue": 1.6,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677710,
+            "outcome": "X",
+            "outcomeId": "1002",
+            "status": 0,
+            "oddValue": 3.7,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677709,
+            "outcome": "{$competitor2}",
+            "outcomeId": "1003",
+            "status": 0,
+            "oddValue": 5,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Double chance",
+        "outcomes": [
+          {
+            "id": 1547677832,
+            "outcome": "{$competitor1}X",
+            "outcomeId": "10001",
+            "status": 0,
+            "oddValue": 1.14,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677830,
+            "outcome": "{$competitor1}{$competitor2}",
+            "outcomeId": "10002",
+            "status": 0,
+            "oddValue": 1.2,
+            "providerTimestamp": "2026-05-31T19:33:51.000+0000",
+            "updateDate": "1780256032000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677831,
+            "outcome": "X{$competitor2}",
+            "outcomeId": "10003",
+            "status": 0,
+            "oddValue": 2.15,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Both teams to score",
+        "outcomes": [
+          {
+            "id": 1547677882,
+            "outcome": "yes",
+            "outcomeId": "27001",
+            "status": 0,
+            "oddValue": 1.75,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1547677885,
+            "outcome": "no",
+            "outcomeId": "27002",
+            "status": 0,
+            "oddValue": 1.95,
+            "providerTimestamp": "2026-06-01T08:10:11.000+0000",
+            "updateDate": "1780301412000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      }
+    ],
+    "externalIds": {
+      "RampProvider": null,
+      "RampFeed": "15848658",
+      "BetradarCtrl": "191417849",
+      "betradarUnified": "sr:match:71772920",
+      "betradar": "sr:match:71772920"
+    },
+    "additionalData": {
+      "subscription": {
+        "data": {
+          "id": "85ddb841047738e7abe7e360480e94fc",
+          "templateId": 1
+        }
+      }
+    },
+    "oddsCount": 425,
+    "resultedOddsCount": 0,
+    "totalOddsCount": 508,
+    "enrichment": {
+      "betBuilder": [
+        "active"
+      ],
+      "animation": [
+        "betradarTracker"
+      ]
+    },
+    "marketsCount": 31,
+    "enabled": true,
+    "antepost": false
+  },
+  {
+    "id": 6227189,
+    "providerTimestamp": 1780301310000,
+    "sportsbookTimestamp": 1780301310000,
+    "name": "Atl River Plate (RES) v Colon de Santa Fe (RES)",
+    "defaultName": "Atl River Plate (RES) v Colon de Santa Fe (RES)",
+    "startDate": "2026-06-01T18:00:00.000+0000",
+    "status": 1,
+    "providerStatus": "not_started",
+    "eventType": "Match",
+    "sportId": 1,
+    "sportName": "Football",
+    "categoryId": 500000058,
+    "categoryName": "Uruguay",
+    "leagueId": 903,
+    "leagueName": "Uruguayan Reserves",
+    "competitors": [
+      {
+        "id": 78485,
+        "name": "Atl River Plate (Res)",
+        "externalIds": {
+          "RampFeed": "49_Atl River Plate (Res)",
+          "betradarUnified": "1111295180"
+        }
+      },
+      {
+        "id": 79431,
+        "name": "Colon de Santa Fe (Res)",
+        "externalIds": {
+          "RampFeed": "49_Colon de Santa Fe (Res)",
+          "LSportsFeed": "711154034271"
+        }
+      }
+    ],
+    "odds": [
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "0.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548150213,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.02,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150214,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 10,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "1.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548150464,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.25,
+            "providerTimestamp": "2026-06-01T02:06:43.000+0000",
+            "updateDate": "1780290356000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150463,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 3.6,
+            "providerTimestamp": "2026-06-01T02:06:43.000+0000",
+            "updateDate": "1780290356000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "2.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548150316,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 1.91,
+            "providerTimestamp": "2026-06-01T06:25:27.000+0000",
+            "updateDate": "1780297206000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150314,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.85,
+            "providerTimestamp": "2026-06-01T02:06:43.000+0000",
+            "updateDate": "1780290355000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "3.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548150267,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 3.3,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150266,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.29,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "4.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548150561,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 7,
+            "providerTimestamp": "2026-06-01T06:25:27.000+0000",
+            "updateDate": "1780297206000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150562,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 0,
+            "oddValue": 1.07,
+            "providerTimestamp": "2026-06-01T06:25:27.000+0000",
+            "updateDate": "1780297206000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Total goals",
+        "specifiers": {
+          "total": "5.5"
+        },
+        "outcomes": [
+          {
+            "id": 1548150544,
+            "outcome": "over {total}",
+            "outcomeId": "17001",
+            "status": 0,
+            "oddValue": 11,
+            "providerTimestamp": "2026-06-01T06:25:27.000+0000",
+            "updateDate": "1780297206000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150576,
+            "outcome": "under {total}",
+            "outcomeId": "17002",
+            "status": 1,
+            "oddValue": 1.005,
+            "providerTimestamp": "2026-06-01T06:25:27.000+0000",
+            "updateDate": "1780297206000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "name": "3 Way",
+        "outcomes": [
+          {
+            "id": 1548149863,
+            "outcome": "{$competitor1}",
+            "outcomeId": "1001",
+            "status": 0,
+            "oddValue": 2.45,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548149862,
+            "outcome": "X",
+            "outcomeId": "1002",
+            "status": 0,
+            "oddValue": 3.4,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548149861,
+            "outcome": "{$competitor2}",
+            "outcomeId": "1003",
+            "status": 0,
+            "oddValue": 2.65,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Double chance",
+        "outcomes": [
+          {
+            "id": 1548150176,
+            "outcome": "{$competitor1}X",
+            "outcomeId": "10001",
+            "status": 0,
+            "oddValue": 1.4,
+            "providerTimestamp": "2026-06-01T06:20:00.000+0000",
+            "updateDate": "1780297199000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150174,
+            "outcome": "{$competitor1}{$competitor2}",
+            "outcomeId": "10002",
+            "status": 0,
+            "oddValue": 1.25,
+            "providerTimestamp": "2026-05-31T19:23:54.000+0000",
+            "updateDate": "1780255436000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150175,
+            "outcome": "X{$competitor2}",
+            "outcomeId": "10003",
+            "status": 0,
+            "oddValue": 1.45,
+            "providerTimestamp": "2026-06-01T06:22:10.000+0000",
+            "updateDate": "1780297202000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "name": "Both teams to score",
+        "outcomes": [
+          {
+            "id": 1548150218,
+            "outcome": "yes",
+            "outcomeId": "27001",
+            "status": 0,
+            "oddValue": 1.65,
+            "providerTimestamp": "2026-05-31T21:22:38.000+0000",
+            "updateDate": "1780262559000",
+            "marketAvailableForBetting": true
+          },
+          {
+            "id": 1548150220,
+            "outcome": "no",
+            "outcomeId": "27002",
+            "status": 0,
+            "oddValue": 2.1,
+            "providerTimestamp": "2026-05-31T21:22:38.000+0000",
+            "updateDate": "1780262559000",
+            "marketAvailableForBetting": true
+          }
+        ]
+      }
+    ],
+    "externalIds": {
+      "RampProvider": null,
+      "RampFeed": "15851576"
+    },
+    "additionalData": {
+      "subscription": {
+        "data": {
+          "id": "85ddb841047738e7abe7e360480e94fc",
+          "templateId": 1
+        }
+      }
+    },
+    "oddsCount": 385,
+    "resultedOddsCount": 0,
+    "totalOddsCount": 457,
+    "enrichment": {
+      "betBuilder": [
+        "active"
+      ]
+    },
+    "marketsCount": 23,
+    "enabled": true,
+    "antepost": false
+  }
+]

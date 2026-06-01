@@ -1,0 +1,5167 @@
+{
+  "uid": null,
+  "id": null,
+  "treeIdPath": null,
+  "label": "Sports",
+  "url": null,
+  "sport": null,
+  "region": null,
+  "childs": [
+    {
+      "uid": "11",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Football",
+      "url": "/en/betting/Football+-+11",
+      "sport": "Football",
+      "region": null,
+      "childs": [
+        {
+          "uid": "4410142",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Internationals",
+          "url": "/en/betting/Football/Internationals+-+4410142",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "15014291",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup. 2026",
+              "url": "/en/betting/Football/Internationals/FIFA+World+Cup/2026+-+15014291",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "28899909",
+              "id": null,
+              "treeIdPath": null,
+              "label": "AFF U-19 Championship. 2026. Indonesia",
+              "url": "/en/betting/Football/Internationals/AFF+U-19+Championship/2026/Indonesia+-+28899909",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "4409575",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Clubs. International",
+          "url": "/en/betting/Football/Clubs.+International+-+4409575",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "225734",
+              "id": null,
+              "treeIdPath": null,
+              "label": "UEFA Super Cup",
+              "url": "/en/betting/Football/Clubs.+International/UEFA+Super+Cup+-+225734",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "21445",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Copa Libertadores",
+              "url": "/en/betting/Football/Clubs.+International/Copa+Libertadores+-+21445",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "119373",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Belarus",
+          "url": "/en/betting/Football/Belarus+-+119373",
+          "sport": null,
+          "region": "Belarus",
+          "childs": [
+            {
+              "uid": "528699",
+              "id": null,
+              "treeIdPath": null,
+              "label": "1st League",
+              "url": "/en/betting/Football/Belarus/1st+League+-+528699",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "8727",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Spain",
+          "url": "/en/betting/Football/Spain+-+8727",
+          "sport": null,
+          "region": "Spain",
+          "childs": [
+            {
+              "uid": "48300",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Segunda Division",
+              "url": "/en/betting/Football/Spain/Segunda+Division+-+48300",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "21517",
+          "id": null,
+          "treeIdPath": null,
+          "label": "England",
+          "url": "/en/betting/Football/England+-+21517",
+          "sport": null,
+          "region": "England",
+          "childs": [
+            {
+              "uid": "31946",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Community Shield",
+              "url": "/en/betting/Football/England/Community+Shield+-+31946",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "21520",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Premier League",
+              "url": "/en/betting/Football/England/Premier+League+-+21520",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "22430",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Germany",
+          "url": "/en/betting/Football/Germany+-+22430",
+          "sport": null,
+          "region": "Germany",
+          "childs": [
+            {
+              "uid": "232595",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Super Cup",
+              "url": "/en/betting/Football/Germany/Super+Cup+-+232595",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "465073",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Regionalliga",
+              "url": "/en/betting/Football/Germany/Regionalliga+-+465073",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "10898",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Russia",
+          "url": "/en/betting/Football/Russia+-+10898",
+          "sport": null,
+          "region": "Russia",
+          "childs": [
+            {
+              "uid": "99381",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Super Cup",
+              "url": "/en/betting/Football/Russia/Super+Cup+-+99381",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "243127",
+              "id": null,
+              "treeIdPath": null,
+              "label": "2nd League",
+              "url": "/en/betting/Football/Russia/2nd+League+-+243127",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "27312",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Football/Russia/Cup+-+27312",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "22433",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Premier League",
+              "url": "/en/betting/Football/Russia/Premier+League+-+22433",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "8454475",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Football/Outright+-+8454475",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "15014264",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup. 2026",
+              "url": "/en/betting/Football/Outright/FIFA+World+Cup/2026+-+15014264",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1507",
+              "id": null,
+              "treeIdPath": null,
+              "label": "England",
+              "url": "/en/betting/Football/Outright/England+-+1507",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "70509",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Russia",
+              "url": "/en/betting/Football/Outright/Russia+-+70509",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "758290",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Norway",
+              "url": "/en/betting/Football/Outright/Norway+-+758290",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "758280",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Sweden",
+              "url": "/en/betting/Football/Outright/Sweden+-+758280",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1113065",
+              "id": null,
+              "treeIdPath": null,
+              "label": "USA",
+              "url": "/en/betting/Football/Outright/USA+-+1113065",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "539810",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Friendlies",
+          "url": "/en/betting/Football/Friendlies+-+539810",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "2253703",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Internationals",
+              "url": "/en/betting/Football/Friendlies/Internationals+-+2253703",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1050970",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Friendly Tournaments",
+          "url": "/en/betting/Football/Friendly+Tournaments+-+1050970",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "8135029",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Clubs U-19. Trofeo Dossena. Crema, Italy",
+              "url": "/en/betting/Football/Friendly+Tournaments/Clubs+U-19/Trofeo+Dossena/Crema%2C+Italy+-+8135029",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "16157700",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Mixed. France",
+              "url": "/en/betting/Football/Friendly+Tournaments/Mixed/France+-+16157700",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "28921475",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Mixed. Turkey",
+              "url": "/en/betting/Football/Friendly+Tournaments/Mixed/Turkey+-+28921475",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "544937",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Algeria",
+          "url": "/en/betting/Football/Algeria+-+544937",
+          "sport": null,
+          "region": "Algeria",
+          "childs": [
+            {
+              "uid": "549283",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ligue 1",
+              "url": "/en/betting/Football/Algeria/Ligue+1+-+549283",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "10802",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Argentina",
+          "url": "/en/betting/Football/Argentina+-+10802",
+          "sport": null,
+          "region": "Argentina",
+          "childs": [
+            {
+              "uid": "549777",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Football/Argentina/Cup+-+549777",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "8398773",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera Nacional",
+              "url": "/en/betting/Football/Argentina/Primera+Nacional+-+8398773",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "878723",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera B Metropolitana",
+              "url": "/en/betting/Football/Argentina/Primera+B+Metropolitana+-+878723",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "2547074",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera C Metropolitana",
+              "url": "/en/betting/Football/Argentina/Primera+C+Metropolitana+-+2547074",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "3269070",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera B Metropolitana Reserve Division",
+              "url": "/en/betting/Football/Argentina/Primera+B+Metropolitana+Reserve+Division+-+3269070",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "18083756",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Torneo Promocional Amateur",
+              "url": "/en/betting/Football/Argentina/Torneo+Promocional+Amateur+-+18083756",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "189154",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Australia",
+          "url": "/en/betting/Football/Australia+-+189154",
+          "sport": null,
+          "region": "Australia",
+          "childs": [
+            {
+              "uid": "3041760",
+              "id": null,
+              "treeIdPath": null,
+              "label": "National Premier League",
+              "url": "/en/betting/Football/Australia/National+Premier+League+-+3041760",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "13654757",
+              "id": null,
+              "treeIdPath": null,
+              "label": "New South Wales. League Two",
+              "url": "/en/betting/Football/Australia/New+South+Wales/League+Two+-+13654757",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "6435305",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Queensland. Premier League",
+              "url": "/en/betting/Football/Australia/Queensland/Premier+League+-+6435305",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "11485953",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Queensland. Premier League U-23",
+              "url": "/en/betting/Football/Australia/Queensland/Premier+League+U-23+-+11485953",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "17965838",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Victoria. Premier League 1",
+              "url": "/en/betting/Football/Australia/Victoria/Premier+League+1+-+17965838",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "339247",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Bolivia",
+          "url": "/en/betting/Football/Bolivia+-+339247",
+          "sport": null,
+          "region": "Bolivia",
+          "childs": [
+            {
+              "uid": "339248",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Division Profesional",
+              "url": "/en/betting/Football/Bolivia/Division+Profesional+-+339248",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "21519",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Brazil",
+          "url": "/en/betting/Football/Brazil+-+21519",
+          "sport": null,
+          "region": "Brazil",
+          "childs": [
+            {
+              "uid": "211229",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Serie A",
+              "url": "/en/betting/Football/Brazil/Serie+A+-+211229",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "108467",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Football/Brazil/Cup+-+108467",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "386546",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Serie B",
+              "url": "/en/betting/Football/Brazil/Serie+B+-+386546",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "2090839",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Serie C",
+              "url": "/en/betting/Football/Brazil/Serie+C+-+2090839",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "839423",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Serie D",
+              "url": "/en/betting/Football/Brazil/Serie+D+-+839423",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "104342",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Carioca",
+              "url": "/en/betting/Football/Brazil/Carioca+-+104342",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "3167682",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Catarinense U-20",
+              "url": "/en/betting/Football/Brazil/Catarinense+U-20+-+3167682",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1149417",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Gaucho U-20",
+              "url": "/en/betting/Football/Brazil/Gaucho+U-20+-+1149417",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "913767",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Mineiro U-20",
+              "url": "/en/betting/Football/Brazil/Mineiro+U-20+-+913767",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1054731",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Nordeste Cup",
+              "url": "/en/betting/Football/Brazil/Nordeste+Cup+-+1054731",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "897423",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Octavio Pinto Guimaraes Tournament U-20",
+              "url": "/en/betting/Football/Brazil/Octavio+Pinto+Guimaraes+Tournament+U-20+-+897423",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "315072",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Chile",
+          "url": "/en/betting/Football/Chile+-+315072",
+          "sport": null,
+          "region": "Chile",
+          "childs": [
+            {
+              "uid": "341825",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera Division",
+              "url": "/en/betting/Football/Chile/Primera+Division+-+341825",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "747278",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera B",
+              "url": "/en/betting/Football/Chile/Primera+B+-+747278",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "312052",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Colombia",
+          "url": "/en/betting/Football/Colombia+-+312052",
+          "sport": null,
+          "region": "Colombia",
+          "childs": [
+            {
+              "uid": "312055",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera A",
+              "url": "/en/betting/Football/Colombia/Primera+A+-+312055",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "341056",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Ecuador",
+          "url": "/en/betting/Football/Ecuador+-+341056",
+          "sport": null,
+          "region": "Ecuador",
+          "childs": [
+            {
+              "uid": "341061",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Serie A",
+              "url": "/en/betting/Football/Ecuador/Serie+A+-+341061",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "350529",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Egypt",
+          "url": "/en/betting/Football/Egypt+-+350529",
+          "sport": null,
+          "region": "Egypt",
+          "childs": [
+            {
+              "uid": "12967978",
+              "id": null,
+              "treeIdPath": null,
+              "label": "League Cup",
+              "url": "/en/betting/Football/Egypt/League+Cup+-+12967978",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "69698",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Estonia",
+          "url": "/en/betting/Football/Estonia+-+69698",
+          "sport": null,
+          "region": "Estonia",
+          "childs": [
+            {
+              "uid": "504169",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Esiliiga",
+              "url": "/en/betting/Football/Estonia/Esiliiga+-+504169",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1795947",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Esiliiga B",
+              "url": "/en/betting/Football/Estonia/Esiliiga+B+-+1795947",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "49325",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Finland",
+          "url": "/en/betting/Football/Finland+-+49325",
+          "sport": null,
+          "region": "Finland",
+          "childs": [
+            {
+              "uid": "18506225",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ykkosliiga",
+              "url": "/en/betting/Football/Finland/Ykkosliiga+-+18506225",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "386268",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ykkonen",
+              "url": "/en/betting/Football/Finland/Ykkonen+-+386268",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1705722",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Gambia",
+          "url": "/en/betting/Football/Gambia+-+1705722",
+          "sport": null,
+          "region": "Gambia",
+          "childs": [
+            {
+              "uid": "8017278",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Football/Gambia/Cup+-+8017278",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "226941",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Iceland",
+          "url": "/en/betting/Football/Iceland+-+226941",
+          "sport": null,
+          "region": "Iceland",
+          "childs": [
+            {
+              "uid": "412495",
+              "id": null,
+              "treeIdPath": null,
+              "label": "1st Division",
+              "url": "/en/betting/Football/Iceland/1st+Division+-+412495",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "438683",
+              "id": null,
+              "treeIdPath": null,
+              "label": "2nd Division",
+              "url": "/en/betting/Football/Iceland/2nd+Division+-+438683",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "753434",
+              "id": null,
+              "treeIdPath": null,
+              "label": "3rd Division",
+              "url": "/en/betting/Football/Iceland/3rd+Division+-+753434",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "442507",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Iraq",
+          "url": "/en/betting/Football/Iraq+-+442507",
+          "sport": null,
+          "region": "Iraq",
+          "childs": [
+            {
+              "uid": "442510",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Stars League",
+              "url": "/en/betting/Football/Iraq/Stars+League+-+442510",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "47468",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Japan",
+          "url": "/en/betting/Football/Japan+-+47468",
+          "sport": null,
+          "region": "Japan",
+          "childs": [
+            {
+              "uid": "441958",
+              "id": null,
+              "treeIdPath": null,
+              "label": "J League. Division 1",
+              "url": "/en/betting/Football/Japan/J.League/Division+1+-+441958",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "26856079",
+              "id": null,
+              "treeIdPath": null,
+              "label": "J League. Division 2 & 3",
+              "url": "/en/betting/Football/Japan/J.League/Division+2+%26+3+-+26856079",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "849048",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Kenya",
+          "url": "/en/betting/Football/Kenya+-+849048",
+          "sport": null,
+          "region": "Kenya",
+          "childs": [
+            {
+              "uid": "6539272",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Super League",
+              "url": "/en/betting/Football/Kenya/Super+League+-+6539272",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "355049",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Korea Republic",
+          "url": "/en/betting/Football/Korea+Republic+-+355049",
+          "sport": null,
+          "region": "Korea Republic",
+          "childs": [
+            {
+              "uid": "6459527",
+              "id": null,
+              "treeIdPath": null,
+              "label": "K League 2",
+              "url": "/en/betting/Football/Korea+Republic/K+League+2+-+6459527",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "479890",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Latvia",
+          "url": "/en/betting/Football/Latvia+-+479890",
+          "sport": null,
+          "region": "Latvia",
+          "childs": [
+            {
+              "uid": "668973",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Football/Latvia/Cup+-+668973",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "988053",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Luxembourg",
+          "url": "/en/betting/Football/Luxembourg+-+988053",
+          "sport": null,
+          "region": "Luxembourg",
+          "childs": [
+            {
+              "uid": "988054",
+              "id": null,
+              "treeIdPath": null,
+              "label": "National Division",
+              "url": "/en/betting/Football/Luxembourg/National+Division+-+988054",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "4202555",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Mali",
+          "url": "/en/betting/Football/Mali+-+4202555",
+          "sport": null,
+          "region": "Mali",
+          "childs": [
+            {
+              "uid": "4202557",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ligue 1",
+              "url": "/en/betting/Football/Mali/Ligue+1+-+4202557",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "505493",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Morocco",
+          "url": "/en/betting/Football/Morocco+-+505493",
+          "sport": null,
+          "region": "Morocco",
+          "childs": [
+            {
+              "uid": "505494",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Botola. 1st Division",
+              "url": "/en/betting/Football/Morocco/Botola/1st+Division+-+505494",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "3280900",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Nigeria",
+          "url": "/en/betting/Football/Nigeria+-+3280900",
+          "sport": null,
+          "region": "Nigeria",
+          "childs": [
+            {
+              "uid": "7307217",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Football/Nigeria/Cup+-+7307217",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "22826",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Norway",
+          "url": "/en/betting/Football/Norway+-+22826",
+          "sport": null,
+          "region": "Norway",
+          "childs": [
+            {
+              "uid": "372689",
+              "id": null,
+              "treeIdPath": null,
+              "label": "1st Division",
+              "url": "/en/betting/Football/Norway/1st+Division+-+372689",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1202448",
+              "id": null,
+              "treeIdPath": null,
+              "label": "3rd Division",
+              "url": "/en/betting/Football/Norway/3rd+Division+-+1202448",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "339272",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Paraguay",
+          "url": "/en/betting/Football/Paraguay+-+339272",
+          "sport": null,
+          "region": "Paraguay",
+          "childs": [
+            {
+              "uid": "504647",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera B",
+              "url": "/en/betting/Football/Paraguay/Primera+B+-+504647",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1927971",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Division Intermedia",
+              "url": "/en/betting/Football/Paraguay/Division+Intermedia+-+1927971",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "184176",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Peru",
+          "url": "/en/betting/Football/Peru+-+184176",
+          "sport": null,
+          "region": "Peru",
+          "childs": [
+            {
+              "uid": "517427",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Liga 2",
+              "url": "/en/betting/Football/Peru/Liga+2+-+517427",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "47115",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Poland",
+          "url": "/en/betting/Football/Poland+-+47115",
+          "sport": null,
+          "region": "Poland",
+          "childs": [
+            {
+              "uid": "724433",
+              "id": null,
+              "treeIdPath": null,
+              "label": "II Liga",
+              "url": "/en/betting/Football/Poland/II+Liga+-+724433",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "3271165",
+              "id": null,
+              "treeIdPath": null,
+              "label": "IV Liga",
+              "url": "/en/betting/Football/Poland/IV+Liga+-+3271165",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "21518",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Portugal",
+          "url": "/en/betting/Football/Portugal+-+21518",
+          "sport": null,
+          "region": "Portugal",
+          "childs": [
+            {
+              "uid": "8051031",
+              "id": null,
+              "treeIdPath": null,
+              "label": "U-23 Cup",
+              "url": "/en/betting/Football/Portugal/U-23+Cup+-+8051031",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "46713",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Republic of Ireland",
+          "url": "/en/betting/Football/Republic+of+Ireland+-+46713",
+          "sport": null,
+          "region": "Republic of Ireland",
+          "childs": [
+            {
+              "uid": "46714",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Premier Division",
+              "url": "/en/betting/Football/Republic+of+Ireland/Premier+Division+-+46714",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "223111",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Romania",
+          "url": "/en/betting/Football/Romania+-+223111",
+          "sport": null,
+          "region": "Romania",
+          "childs": [
+            {
+              "uid": "223112",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Liga I",
+              "url": "/en/betting/Football/Romania/Liga+I+-+223112",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "15026132",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Sierra Leone",
+          "url": "/en/betting/Football/Sierra+Leone+-+15026132",
+          "sport": null,
+          "region": "Sierra Leone",
+          "childs": [
+            {
+              "uid": "15026147",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Premier League",
+              "url": "/en/betting/Football/Sierra+Leone/Premier+League+-+15026147",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "22726",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Sweden",
+          "url": "/en/betting/Football/Sweden+-+22726",
+          "sport": null,
+          "region": "Sweden",
+          "childs": [
+            {
+              "uid": "722704",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Division 1",
+              "url": "/en/betting/Football/Sweden/Division+1+-+722704",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "3132664",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Tanzania",
+          "url": "/en/betting/Football/Tanzania+-+3132664",
+          "sport": null,
+          "region": "Tanzania",
+          "childs": [
+            {
+              "uid": "11112379",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Zanzibar Premier League",
+              "url": "/en/betting/Football/Tanzania/Zanzibar+Premier+League+-+11112379",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "46008",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Ukraine",
+          "url": "/en/betting/Football/Ukraine+-+46008",
+          "sport": null,
+          "region": "Ukraine",
+          "childs": [
+            {
+              "uid": "257567",
+              "id": null,
+              "treeIdPath": null,
+              "label": "1st League",
+              "url": "/en/betting/Football/Ukraine/1st+League+-+257567",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "341139",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Uruguay",
+          "url": "/en/betting/Football/Uruguay+-+341139",
+          "sport": null,
+          "region": "Uruguay",
+          "childs": [
+            {
+              "uid": "341140",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera Division",
+              "url": "/en/betting/Football/Uruguay/Primera+Division+-+341140",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "499365",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera Division Reserve",
+              "url": "/en/betting/Football/Uruguay/Primera+Division+Reserve+-+499365",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "12053",
+          "id": null,
+          "treeIdPath": null,
+          "label": "USA",
+          "url": "/en/betting/Football/USA+-+12053",
+          "sport": null,
+          "region": "USA",
+          "childs": [
+            {
+              "uid": "3046698",
+              "id": null,
+              "treeIdPath": null,
+              "label": "USL",
+              "url": "/en/betting/Football/USA/USL+-+3046698",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "5583122",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Zimbabwe",
+          "url": "/en/betting/Football/Zimbabwe+-+5583122",
+          "sport": null,
+          "region": "Zimbabwe",
+          "childs": [
+            {
+              "uid": "5583124",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Premier League",
+              "url": "/en/betting/Football/Zimbabwe/Premier+League+-+5583124",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "236881",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Women",
+          "url": "/en/betting/Football/Women+-+236881",
+          "sport": null,
+          "region": "Women",
+          "childs": [
+            {
+              "uid": "6794583",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Australia. Northern New South Wales. Premier League",
+              "url": "/en/betting/Football/Women/Australia/Northern+New+South+Wales/Premier+League+-+6794583",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "5387369",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Brazil. Serie A2",
+              "url": "/en/betting/Football/Women/Brazil/Serie+A2.+Women+-+5387369",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "13843079",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Brazil. Serie A3",
+              "url": "/en/betting/Football/Women/Brazil/Serie+A3.+Women+-+13843079",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "7966214",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cameroon. National Championship",
+              "url": "/en/betting/Football/Women/Cameroon/National+Championship.+Women+-+7966214",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "5165136",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Colombia. Liga Aguila",
+              "url": "/en/betting/Football/Women/Colombia/Liga+Aguila.+Women+-+5165136",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "8893733",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Peru. Nacional Championship",
+              "url": "/en/betting/Football/Women/Peru/Nacional+Championship.+Women+-+8893733",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "11189782",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Russia. Super Cup",
+              "url": "/en/betting/Football/Women/Russia/Super+Cup.+Women+-+11189782",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1929501",
+              "id": null,
+              "treeIdPath": null,
+              "label": "USA. WPSL",
+              "url": "/en/betting/Football/Women/USA/WPSL.+Women+-+1929501",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "347681",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Friendlies. Internationals",
+              "url": "/en/betting/Football/Women/Friendlies/Internationals.+Women+-+347681",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "537",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Ice Hockey",
+      "url": "/en/betting/Ice+Hockey+-+537",
+      "sport": "Ice Hockey",
+      "region": null,
+      "childs": [
+        {
+          "uid": "52309",
+          "id": null,
+          "treeIdPath": null,
+          "label": "KHL",
+          "url": "/en/betting/Ice+Hockey/KHL+-+52309",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "1917",
+          "id": null,
+          "treeIdPath": null,
+          "label": "NHL",
+          "url": "/en/betting/Ice+Hockey/NHL+-+1917",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "386851",
+          "id": null,
+          "treeIdPath": null,
+          "label": "AHL",
+          "url": "/en/betting/Ice+Hockey/AHL+-+386851",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "1314136",
+          "id": null,
+          "treeIdPath": null,
+          "label": "USA",
+          "url": "/en/betting/Ice+Hockey/USA+-+1314136",
+          "sport": null,
+          "region": "USA",
+          "childs": [
+            {
+              "uid": "1314137",
+              "id": null,
+              "treeIdPath": null,
+              "label": "ECHL",
+              "url": "/en/betting/Ice+Hockey/USA/ECHL+-+1314137",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "412827",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Ice+Hockey/Outright+-+412827",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "60426",
+              "id": null,
+              "treeIdPath": null,
+              "label": "KHL",
+              "url": "/en/betting/Ice+Hockey/Outright/KHL+-+60426",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "2398",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Tennis",
+      "url": "/en/betting/Tennis+-+2398",
+      "sport": "Tennis",
+      "region": null,
+      "childs": [
+        {
+          "uid": "402555",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Tennis/Outright+-+402555",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "329445",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Roland Garros",
+          "url": "/en/betting/Tennis/French+Open.+Roland+Garros+-+329445",
+          "sport": null,
+          "region": "Roland Garros",
+          "childs": [
+            {
+              "uid": "386235",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men",
+              "url": "/en/betting/Tennis/French+Open.+Roland+Garros/Men+-+386235",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "386236",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Women",
+              "url": "/en/betting/Tennis/French+Open.+Roland+Garros/Women+-+386236",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "386237",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Mixed Doubles",
+              "url": "/en/betting/Tennis/French+Open.+Roland+Garros/Mixed+Doubles+-+386237",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "582871",
+          "id": null,
+          "treeIdPath": null,
+          "label": "ATP Challenger Tour",
+          "url": "/en/betting/Tennis/ATP+Challenger+Tour+-+582871",
+          "sport": null,
+          "region": "ATP",
+          "childs": [
+            {
+              "uid": "23034005",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Birmingham, England",
+              "url": "/en/betting/Tennis/ATP+Challenger+Tour/Birmingham%2C+England+-+23034005",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "28696059",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Centurion, South Africa",
+              "url": "/en/betting/Tennis/ATP+Challenger+Tour/Centurion%2C+South+Africa+-+28696059",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "605885",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Heilbronn, Germany",
+              "url": "/en/betting/Tennis/ATP+Challenger+Tour/Heilbronn%2C+Germany+-+605885",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "3258547",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Perugia, Italy",
+              "url": "/en/betting/Tennis/ATP+Challenger+Tour/Perugia%2C+Italy+-+3258547",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "749760",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Prostejov, Czech Republic",
+              "url": "/en/betting/Tennis/ATP+Challenger+Tour/Prostejov%2C+Czech+Republic+-+749760",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "16126708",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Tyler, USA",
+              "url": "/en/betting/Tennis/ATP+Challenger+Tour/Tyler%2C+USA+-+16126708",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "10781833",
+          "id": null,
+          "treeIdPath": null,
+          "label": "WTA 125",
+          "url": "/en/betting/Tennis/WTA+125+-+10781833",
+          "sport": null,
+          "region": "WTA",
+          "childs": [
+            {
+              "uid": "23033380",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Birmingham, England",
+              "url": "/en/betting/Tennis/WTA+125/Birmingham%2C+England+-+23033380",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "28840315",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Foggia, Italy",
+              "url": "/en/betting/Tennis/WTA+125/Foggia%2C+Italy+-+28840315",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "370467",
+          "id": null,
+          "treeIdPath": null,
+          "label": "ITF",
+          "url": "/en/betting/Tennis/ITF+-+370467",
+          "sport": null,
+          "region": "ITF",
+          "childs": [
+            {
+              "uid": "6899807",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Bosnia and Herzegovina. Banja Luka. Women",
+              "url": "/en/betting/Tennis/ITF/Bosnia+and+Herzegovina/Banja+Luka/Women+-+6899807",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "721402",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Brazil. Brasilia. Women",
+              "url": "/en/betting/Tennis/ITF/Brazil/Brasilia/Women+-+721402",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "24390230",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Brazil. Cuiaba. Men",
+              "url": "/en/betting/Tennis/ITF/Brazil/Cuiaba/Men+-+24390230",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "18910671",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Italy. Caltanissetta. Men",
+              "url": "/en/betting/Tennis/ITF/Italy/Caltanissetta/Men+-+18910671",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "6843715",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Italy. Caserta. Women",
+              "url": "/en/betting/Tennis/ITF/Italy/Caserta/Women+-+6843715",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "7236888",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Portugal. Montemor-o-Novo. Women",
+              "url": "/en/betting/Tennis/ITF/Portugal/Montemor-o-Novo/Women+-+7236888",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "15776179",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Serbia. Kursumlijska Banja. Women",
+              "url": "/en/betting/Tennis/ITF/Serbia/Kursumlijska+Banja/Women+-+15776179",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "6915149",
+              "id": null,
+              "treeIdPath": null,
+              "label": "USA. Sumter. Women",
+              "url": "/en/betting/Tennis/ITF/USA/Sumter/Women+-+6915149",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "6",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Basketball",
+      "url": "/en/betting/Basketball+-+6",
+      "sport": "Basketball",
+      "region": null,
+      "childs": [
+        {
+          "uid": "69367",
+          "id": null,
+          "treeIdPath": null,
+          "label": "NBA",
+          "url": "/en/betting/Basketball/NBA+-+69367",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "73530",
+          "id": null,
+          "treeIdPath": null,
+          "label": "League VTB",
+          "url": "/en/betting/Basketball/League+VTB+-+73530",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "46034",
+          "id": null,
+          "treeIdPath": null,
+          "label": "WNBA",
+          "url": "/en/betting/Basketball/WNBA+-+46034",
+          "sport": null,
+          "region": "USA",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "571084",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Brazil",
+          "url": "/en/betting/Basketball/Brazil+-+571084",
+          "sport": null,
+          "region": "Brazil",
+          "childs": [
+            {
+              "uid": "571087",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. NBB",
+              "url": "/en/betting/Basketball/Brazil/Men/NBB+-+571087",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "511113",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Bulgaria",
+          "url": "/en/betting/Basketball/Bulgaria+-+511113",
+          "sport": null,
+          "region": "Bulgaria",
+          "childs": [
+            {
+              "uid": "511115",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. NBL",
+              "url": "/en/betting/Basketball/Bulgaria/Men/NBL+-+511115",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "382619",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Czech Republic",
+          "url": "/en/betting/Basketball/Czech+Republic+-+382619",
+          "sport": null,
+          "region": "Czech Republic",
+          "childs": [
+            {
+              "uid": "382620",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. NBL",
+              "url": "/en/betting/Basketball/Czech+Republic/Men/NBL+-+382620",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "64708",
+          "id": null,
+          "treeIdPath": null,
+          "label": "France",
+          "url": "/en/betting/Basketball/France+-+64708",
+          "sport": null,
+          "region": "France",
+          "childs": [
+            {
+              "uid": "7215146",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Elite Ligue",
+              "url": "/en/betting/Basketball/France/Men/Elite+Ligue+-+7215146",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "64976",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Germany",
+          "url": "/en/betting/Basketball/Germany+-+64976",
+          "sport": null,
+          "region": "Germany",
+          "childs": [
+            {
+              "uid": "111124",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Bundesliga",
+              "url": "/en/betting/Basketball/Germany/Men/Bundesliga+-+111124",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "382606",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Israel",
+          "url": "/en/betting/Basketball/Israel+-+382606",
+          "sport": null,
+          "region": "Israel",
+          "childs": [
+            {
+              "uid": "382607",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Super League",
+              "url": "/en/betting/Basketball/Israel/Men/Super+League+-+382607",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "69117",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Italy",
+          "url": "/en/betting/Basketball/Italy+-+69117",
+          "sport": null,
+          "region": "Italy",
+          "childs": [
+            {
+              "uid": "111115",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Serie A",
+              "url": "/en/betting/Basketball/Italy/Men/Serie+A+-+111115",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "382608",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Lithuania",
+          "url": "/en/betting/Basketball/Lithuania+-+382608",
+          "sport": null,
+          "region": "Lithuania",
+          "childs": [
+            {
+              "uid": "382609",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. LKL",
+              "url": "/en/betting/Basketball/Lithuania/Men/LKL+-+382609",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "382610",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Poland",
+          "url": "/en/betting/Basketball/Poland+-+382610",
+          "sport": null,
+          "region": "Poland",
+          "childs": [
+            {
+              "uid": "382611",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. PLK",
+              "url": "/en/betting/Basketball/Poland/Men/PLK+-+382611",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "514215",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Romania",
+          "url": "/en/betting/Basketball/Romania+-+514215",
+          "sport": null,
+          "region": "Romania",
+          "childs": [
+            {
+              "uid": "514217",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. National League",
+              "url": "/en/betting/Basketball/Romania/Men/National+League+-+514217",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "498981",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Slovenia",
+          "url": "/en/betting/Basketball/Slovenia+-+498981",
+          "sport": null,
+          "region": "Slovenia",
+          "childs": [
+            {
+              "uid": "513200",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. SKL",
+              "url": "/en/betting/Basketball/Slovenia/Men/SKL+-+513200",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "64949",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Spain",
+          "url": "/en/betting/Basketball/Spain+-+64949",
+          "sport": null,
+          "region": "Spain",
+          "childs": [
+            {
+              "uid": "111095",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Liga ACB",
+              "url": "/en/betting/Basketball/Spain/Men/Liga+ACB+-+111095",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "74491",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Turkey",
+          "url": "/en/betting/Basketball/Turkey+-+74491",
+          "sport": null,
+          "region": "Turkey",
+          "childs": [
+            {
+              "uid": "111123",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Super Lig",
+              "url": "/en/betting/Basketball/Turkey/Men/Super+Lig+-+111123",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "22712",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Volleyball",
+      "url": "/en/betting/Volleyball+-+22712",
+      "sport": "Volleyball",
+      "region": null,
+      "childs": [
+        {
+          "uid": "7390913",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Internationals",
+          "url": "/en/betting/Volleyball/Internationals+-+7390913",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "28930305",
+              "id": null,
+              "treeIdPath": null,
+              "label": "African Championship. Men. 2026. Uganda",
+              "url": "/en/betting/Volleyball/Internationals/African+Championship/Men/2026/Uganda+-+28930305",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "7399244",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Friendlies",
+          "url": "/en/betting/Volleyball/Friendlies+-+7399244",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "239328",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Internationals. Men",
+              "url": "/en/betting/Volleyball/Friendlies/Internationals/Men+-+239328",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "1895085",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Esports",
+      "url": "/en/betting/e-Sports+-+1895085",
+      "sport": "e-Sports",
+      "region": null,
+      "childs": [
+        {
+          "uid": "16373425",
+          "id": null,
+          "treeIdPath": null,
+          "label": "CS 2",
+          "url": "/en/betting/e-Sports/Counter-Strike+2+-+16373425",
+          "sport": null,
+          "region": "CS:GO",
+          "childs": [
+            {
+              "uid": "28628265",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Major. IEM. Cologne",
+              "url": "/en/betting/e-Sports/Counter-Strike+2/Major/IEM/Cologne+-+28628265",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "17886737",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Outright",
+              "url": "/en/betting/e-Sports/Counter-Strike+2/Outright+-+17886737",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1895089",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Dota 2",
+          "url": "/en/betting/e-Sports/Dota+2+-+1895089",
+          "sport": null,
+          "region": "Dota 2",
+          "childs": [
+            {
+              "uid": "20678290",
+              "id": null,
+              "treeIdPath": null,
+              "label": "BLAST Slam",
+              "url": "/en/betting/e-Sports/Dota+2/BLAST+Slam+-+20678290",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "23129989",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup",
+              "url": "/en/betting/e-Sports/Dota+2/World+Cup+-+23129989",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1901141",
+          "id": null,
+          "treeIdPath": null,
+          "label": "LoL",
+          "url": "/en/betting/e-Sports/LoL+-+1901141",
+          "sport": null,
+          "region": "LoL",
+          "childs": [
+            {
+              "uid": "7695570",
+              "id": null,
+              "treeIdPath": null,
+              "label": "European Championship",
+              "url": "/en/betting/e-Sports/LoL/European+Championship+-+7695570",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "6395883",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Campeonato Brasileiro",
+              "url": "/en/betting/e-Sports/LoL/Campeonato+Brasileiro+-+6395883",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "22074816",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Circuito Desafiante",
+              "url": "/en/betting/e-Sports/LoL/Circuito+Desafiante+-+22074816",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "21210500",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LCP",
+              "url": "/en/betting/e-Sports/LoL/LCP+-+21210500",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "3831421",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LCS NA Spring",
+              "url": "/en/betting/e-Sports/LoL/LCS+NA+Spring+-+3831421",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "4055574",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LJL",
+              "url": "/en/betting/e-Sports/LoL/LJL+-+4055574",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "21205162",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LPL",
+              "url": "/en/betting/e-Sports/LoL/LPL+-+21205162",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "15192111",
+              "id": null,
+              "treeIdPath": null,
+              "label": "North American Challengers League",
+              "url": "/en/betting/e-Sports/LoL/North+American+Challengers+League+-+15192111",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "22517060",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Mobile Legends",
+          "url": "/en/betting/e-Sports/Mobile+Legends+-+22517060",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "23273565",
+              "id": null,
+              "treeIdPath": null,
+              "label": "BB Rise of Legends",
+              "url": "/en/betting/e-Sports/Mobile+Legends/BB+Rise+of+Legends+-+23273565",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "22517697",
+              "id": null,
+              "treeIdPath": null,
+              "label": "MPL Indonesia",
+              "url": "/en/betting/e-Sports/Mobile+Legends/MPL+Indonesia+-+22517697",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "22519117",
+              "id": null,
+              "treeIdPath": null,
+              "label": "MPL Malaysia",
+              "url": "/en/betting/e-Sports/Mobile+Legends/MPL+Malaysia+-+22519117",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "9831978",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Valorant",
+          "url": "/en/betting/e-Sports/Valorant+-+9831978",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "11210689",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Masters",
+              "url": "/en/betting/e-Sports/Valorant/Masters+-+11210689",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "23583342",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Outright",
+              "url": "/en/betting/e-Sports/Valorant/Outright+-+23583342",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "4",
+      "id": null,
+      "treeIdPath": null,
+      "label": "American Football",
+      "url": "/en/betting/American+Football+-+4",
+      "sport": "American Football",
+      "region": null,
+      "childs": [
+        {
+          "uid": "65517",
+          "id": null,
+          "treeIdPath": null,
+          "label": "NFL",
+          "url": "/en/betting/American+Football/NFL+-+65517",
+          "sport": null,
+          "region": "USA",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "408005",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/American+Football/Outright+-+408005",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "237218",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Aussie Rules",
+      "url": "/en/betting/Aussie+Rules+-+237218",
+      "sport": "Aussie Rules",
+      "region": null,
+      "childs": [
+        {
+          "uid": "260898",
+          "id": null,
+          "treeIdPath": null,
+          "label": "AFL",
+          "url": "/en/betting/Aussie+Rules/AFL+-+260898",
+          "sport": null,
+          "region": "Australia",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "408003",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Aussie+Rules/Outright+-+408003",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "20123527",
+              "id": null,
+              "treeIdPath": null,
+              "label": "AFL. Men",
+              "url": "/en/betting/Aussie+Rules/Outright/AFL/Men+-+20123527",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "6041806",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Autosport",
+      "url": "/en/betting/Autosport+-+6041806",
+      "sport": "Autosport",
+      "region": null,
+      "childs": [
+        {
+          "uid": "106987",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Formula 1",
+          "url": "/en/betting/Autosport/Formula+1+-+106987",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "162205",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Monaco Grand Prix",
+              "url": "/en/betting/Autosport/Formula+1/Monaco+Grand+Prix+-+162205",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "16295065",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Formula 2",
+          "url": "/en/betting/Autosport/Formula+2+-+16295065",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "22935310",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Monaco Grand Prix",
+              "url": "/en/betting/Autosport/Formula+2/Monaco+Grand+Prix+-+22935310",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "6041811",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Autosport/Outright+-+6041811",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "19390541",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Formula 1",
+              "url": "/en/betting/Autosport/Outright/Formula+1+-+19390541",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19815829",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Formula 2",
+              "url": "/en/betting/Autosport/Outright/Formula+2+-+19815829",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19390537",
+              "id": null,
+              "treeIdPath": null,
+              "label": "NASCAR",
+              "url": "/en/betting/Autosport/Outright/NASCAR+-+19390537",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19390596",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Supercars Championship",
+              "url": "/en/betting/Autosport/Outright/Supercars+Championship+-+19390596",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "5",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Baseball",
+      "url": "/en/betting/Baseball+-+5",
+      "sport": "Baseball",
+      "region": null,
+      "childs": [
+        {
+          "uid": "21231",
+          "id": null,
+          "treeIdPath": null,
+          "label": "MLB",
+          "url": "/en/betting/Baseball/MLB+-+21231",
+          "sport": null,
+          "region": "USA",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "433354",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Korea Republic",
+          "url": "/en/betting/Baseball/Korea+Republic+-+433354",
+          "sport": null,
+          "region": "Korea Republic",
+          "childs": [
+            {
+              "uid": "433240",
+              "id": null,
+              "treeIdPath": null,
+              "label": "KBO League",
+              "url": "/en/betting/Baseball/Korea+Republic/KBO+League+-+433240",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "434419",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Japan",
+          "url": "/en/betting/Baseball/Japan+-+434419",
+          "sport": null,
+          "region": "Japan",
+          "childs": [
+            {
+              "uid": "434420",
+              "id": null,
+              "treeIdPath": null,
+              "label": "NPB",
+              "url": "/en/betting/Baseball/Japan/NPB+-+434420",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "773926",
+          "id": null,
+          "treeIdPath": null,
+          "label": "NCAA",
+          "url": "/en/betting/Baseball/NCAA+-+773926",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "408000",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Baseball/Outright+-+408000",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "8163497",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Basketball 3x3",
+      "url": "/en/betting/Basketball+3x3+-+8163497",
+      "sport": "Basketball 3X3",
+      "region": null,
+      "childs": [
+        {
+          "uid": "8163503",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Internationals",
+          "url": "/en/betting/Basketball+3x3/Internationals+-+8163503",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "28483289",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup. Men. 2026. Final Tournament. Poland",
+              "url": "/en/betting/Basketball+3x3/Internationals/World+Cup/Men/2026/Final+Tournament/Poland+-+28483289",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "28483299",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup. Women. 2026. Final Tournament. Poland",
+              "url": "/en/betting/Basketball+3x3/Internationals/World+Cup/Women/2026/Final+Tournament/Poland+-+28483299",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "11872095",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Basketball+3x3/Outright+-+11872095",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "7",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Boxing",
+      "url": "/en/betting/Boxing+-+7",
+      "sport": "Boxing",
+      "region": null,
+      "childs": [
+        {
+          "uid": "5809",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Bouts",
+          "url": "/en/betting/Boxing/Bouts+-+5809",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "140628",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Chess",
+      "url": "/en/betting/Chess+-+140628",
+      "sport": "Chess",
+      "region": null,
+      "childs": [
+        {
+          "uid": "1061054",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Super Tournament",
+          "url": "/en/betting/Chess/Super+Tournament+-+1061054",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "1886146",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Norway Chess",
+              "url": "/en/betting/Chess/Super+Tournament/Norway+Chess+-+1886146",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "583499",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Friendly Tournaments",
+          "url": "/en/betting/Chess/Friendly+Tournaments+-+583499",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "6964667",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Jermuk, Armenia",
+              "url": "/en/betting/Chess/Friendly+Tournaments/Jermuk%2C+Armenia+-+6964667",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "5499658",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Chess/Outright+-+5499658",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "28725567",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Championship Match. Men",
+              "url": "/en/betting/Chess/Outright/World+Championship+Match/Men+-+28725567",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "8",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Cricket",
+      "url": "/en/betting/Cricket+-+8",
+      "sport": "Cricket",
+      "region": null,
+      "childs": [
+        {
+          "uid": "87252",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Test Matches",
+          "url": "/en/betting/Cricket/Test+Matches+-+87252",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "3164896",
+          "id": null,
+          "treeIdPath": null,
+          "label": "ODI",
+          "url": "/en/betting/Cricket/ODI+-+3164896",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "3179557",
+              "id": null,
+              "treeIdPath": null,
+              "label": "2nd ODI",
+              "url": "/en/betting/Cricket/ODI/2nd+ODI+-+3179557",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "122518",
+          "id": null,
+          "treeIdPath": null,
+          "label": "India",
+          "url": "/en/betting/Cricket/India+-+122518",
+          "sport": null,
+          "region": "India",
+          "childs": [
+            {
+              "uid": "28896308",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Mumbai Premier League",
+              "url": "/en/betting/Cricket/India/Mumbai+Premier+League+-+28896308",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "3192578",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Women",
+          "url": "/en/betting/Cricket/Women+-+3192578",
+          "sport": null,
+          "region": "Women",
+          "childs": [
+            {
+              "uid": "3192598",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Twenty20. 3rd Twenty20",
+              "url": "/en/betting/Cricket/Women/Twenty20/3rd+Twenty20+-+3192598",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "6645050",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Twenty20. Triangular Series",
+              "url": "/en/betting/Cricket/Women/Twenty20/Triangular+Series+-+6645050",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "942",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Cricket/Outright+-+942",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "21488383",
+              "id": null,
+              "treeIdPath": null,
+              "label": "England. Men. County Championship",
+              "url": "/en/betting/Cricket/Outright/England/Men/County+Championship+-+21488383",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "26170562",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Twenty20. World Cup. Women",
+              "url": "/en/betting/Cricket/Outright/Twenty20/World+Cup/Women+-+26170562",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "2311",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Cycling",
+      "url": "/en/betting/Cycling+-+2311",
+      "sport": "Cycling",
+      "region": null,
+      "childs": [
+        {
+          "uid": "23543481",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Giro d'Italia. Women",
+          "url": "/en/betting/Cycling/Giro+d%27Italia.+Women+-+23543481",
+          "sport": null,
+          "region": "Italy",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "5986880",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Cycling/Outright+-+5986880",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "9",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Darts",
+      "url": "/en/betting/Darts+-+9",
+      "sport": "Darts",
+      "region": null,
+      "childs": [
+        {
+          "uid": "327116",
+          "id": null,
+          "treeIdPath": null,
+          "label": "PDC World Championship",
+          "url": "/en/betting/Darts/PDC+World+Championship+-+327116",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "9308924",
+          "id": null,
+          "treeIdPath": null,
+          "label": "MODUS Super Series",
+          "url": "/en/betting/Darts/MODUS+Super+Series+-+9308924",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "604873",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Team World Cup",
+          "url": "/en/betting/Darts/Team+World+Cup+-+604873",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "402557",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Darts/Outright+-+402557",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "21102739",
+              "id": null,
+              "treeIdPath": null,
+              "label": "PDC World Championship. Men",
+              "url": "/en/betting/Darts/Outright/PDC+World+Championship/Men+-+21102739",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "23151646",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Team World Cup",
+              "url": "/en/betting/Darts/Outright/Team+World+Cup+-+23151646",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "444782",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Futsal",
+      "url": "/en/betting/Futsal+-+444782",
+      "sport": "Futsal",
+      "region": null,
+      "childs": [
+        {
+          "uid": "1068128",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Croatia",
+          "url": "/en/betting/Futsal/Croatia+-+1068128",
+          "sport": null,
+          "region": "Croatia",
+          "childs": [
+            {
+              "uid": "17854019",
+              "id": null,
+              "treeIdPath": null,
+              "label": "HMNL",
+              "url": "/en/betting/Futsal/Croatia/HMNL+-+17854019",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "2965394",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Kazakhstan",
+          "url": "/en/betting/Futsal/Kazakhstan+-+2965394",
+          "sport": null,
+          "region": "Kazakhstan",
+          "childs": [
+            {
+              "uid": "2965400",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Championship",
+              "url": "/en/betting/Futsal/Kazakhstan/Championship+-+2965400",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1441818",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Poland",
+          "url": "/en/betting/Futsal/Poland+-+1441818",
+          "sport": null,
+          "region": "Poland",
+          "childs": [
+            {
+              "uid": "1441827",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ekstraklasa",
+              "url": "/en/betting/Futsal/Poland/Ekstraklasa+-+1441827",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "467143",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Russia",
+          "url": "/en/betting/Futsal/Russia+-+467143",
+          "sport": null,
+          "region": "Russia",
+          "childs": [
+            {
+              "uid": "467144",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Super League",
+              "url": "/en/betting/Futsal/Russia/Super+League+-+467144",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "995680",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Vysshaya League",
+              "url": "/en/betting/Futsal/Russia/Vysshaya+League+-+995680",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "559154",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Spain",
+          "url": "/en/betting/Futsal/Spain+-+559154",
+          "sport": null,
+          "region": "Spain",
+          "childs": [
+            {
+              "uid": "559158",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Primera Division",
+              "url": "/en/betting/Futsal/Spain/Primera+Division+-+559158",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "719282",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Women",
+          "url": "/en/betting/Futsal/Women+-+719282",
+          "sport": null,
+          "region": "Women",
+          "childs": [
+            {
+              "uid": "7651343",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Indonesia. Pro League",
+              "url": "/en/betting/Futsal/Women/Indonesia/Pro+League+-+7651343",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "10",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Golf",
+      "url": "/en/betting/Golf+-+10",
+      "sport": "Golf",
+      "region": null,
+      "childs": [
+        {
+          "uid": "402085",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Golf/Outright+-+402085",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "21538316",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. LIV Tour",
+              "url": "/en/betting/Golf/Outright/Men/LIV+Tour+-+21538316",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "21445730",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Women. LPGA Tour",
+              "url": "/en/betting/Golf/Outright/Women/LPGA+Tour+-+21445730",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "52914",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Handball",
+      "url": "/en/betting/Handball+-+52914",
+      "sport": "Handball",
+      "region": null,
+      "childs": [
+        {
+          "uid": "7390694",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Clubs. International",
+          "url": "/en/betting/Handball/Clubs.+International+-+7390694",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "386858",
+              "id": null,
+              "treeIdPath": null,
+              "label": "European Champions League. Men",
+              "url": "/en/betting/Handball/Clubs.+International/European+Champions+League/Men+-+386858",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "386860",
+              "id": null,
+              "treeIdPath": null,
+              "label": "European Champions League. Women",
+              "url": "/en/betting/Handball/Clubs.+International/European+Champions+League/Women+-+386860",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "975289",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Croatia",
+          "url": "/en/betting/Handball/Croatia+-+975289",
+          "sport": null,
+          "region": "Croatia",
+          "childs": [
+            {
+              "uid": "975293",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Premier League",
+              "url": "/en/betting/Handball/Croatia/Men/Premier+League+-+975293",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "383449",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Denmark",
+          "url": "/en/betting/Handball/Denmark+-+383449",
+          "sport": null,
+          "region": "Denmark",
+          "childs": [
+            {
+              "uid": "459093",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Premier League",
+              "url": "/en/betting/Handball/Denmark/Men/Premier+League+-+459093",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "869516",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Women. Premier League",
+              "url": "/en/betting/Handball/Denmark/Women/Premier+League+-+869516",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "383457",
+          "id": null,
+          "treeIdPath": null,
+          "label": "France",
+          "url": "/en/betting/Handball/France+-+383457",
+          "sport": null,
+          "region": "France",
+          "childs": [
+            {
+              "uid": "383458",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Star League",
+              "url": "/en/betting/Handball/France/Men/Star+League+-+383458",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "53441",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Germany",
+          "url": "/en/betting/Handball/Germany+-+53441",
+          "sport": null,
+          "region": "Germany",
+          "childs": [
+            {
+              "uid": "53442",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Bundesliga",
+              "url": "/en/betting/Handball/Germany/Men/Bundesliga+-+53442",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "543608",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Hungary",
+          "url": "/en/betting/Handball/Hungary+-+543608",
+          "sport": null,
+          "region": "Hungary",
+          "childs": [
+            {
+              "uid": "543610",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. NB I",
+              "url": "/en/betting/Handball/Hungary/Men/NB+I+-+543610",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "668904",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Israel",
+          "url": "/en/betting/Handball/Israel+-+668904",
+          "sport": null,
+          "region": "Israel",
+          "childs": [
+            {
+              "uid": "1010297",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. 1st Division",
+              "url": "/en/betting/Handball/Israel/Men/1st+Division+-+1010297",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "383423",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Russia",
+          "url": "/en/betting/Handball/Russia+-+383423",
+          "sport": null,
+          "region": "Russia",
+          "childs": [
+            {
+              "uid": "383672",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Super League",
+              "url": "/en/betting/Handball/Russia/Men/Super+League+-+383672",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1003760",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Serbia",
+          "url": "/en/betting/Handball/Serbia+-+1003760",
+          "sport": null,
+          "region": "Serbia",
+          "childs": [
+            {
+              "uid": "1003762",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Men. Super League",
+              "url": "/en/betting/Handball/Serbia/Men/Super+League+-+1003762",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "5588527",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Handball/Outright+-+5588527",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "18249914",
+              "id": null,
+              "treeIdPath": null,
+              "label": "European Champions League. Men",
+              "url": "/en/betting/Handball/Outright/European+Champions+League/Men+-+18249914",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "18249913",
+              "id": null,
+              "treeIdPath": null,
+              "label": "European Champions League. Women",
+              "url": "/en/betting/Handball/Outright/European+Champions+League/Women+-+18249913",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "480946",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Lottery",
+      "url": "/en/betting/Lottery+-+480946",
+      "sport": "Lottery",
+      "region": null,
+      "childs": [
+        {
+          "uid": "9564388",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Belarus",
+          "url": "/en/betting/Lottery/Belarus+-+9564388",
+          "sport": null,
+          "region": "Belarus",
+          "childs": [
+            {
+              "uid": "9565444",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Sportloto. 5 From 36",
+              "url": "/en/betting/Lottery/Belarus/Sportloto/5+From+36+-+9565444",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "9565470",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Sportloto. 6 From 49",
+              "url": "/en/betting/Lottery/Belarus/Sportloto/6+From+49+-+9565470",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "1819696",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Australia",
+          "url": "/en/betting/Lottery/Australia+-+1819696",
+          "sport": null,
+          "region": "Australia",
+          "childs": [
+            {
+              "uid": "9564536",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Saturday LOTTO",
+              "url": "/en/betting/Lottery/Australia/Saturday+LOTTO+-+9564536",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "9564345",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Austria",
+          "url": "/en/betting/Lottery/Austria+-+9564345",
+          "sport": null,
+          "region": "Austria",
+          "childs": [
+            {
+              "uid": "9564364",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTTO",
+              "url": "/en/betting/Lottery/Austria/LOTTO+-+9564364",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "567695",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Belgium",
+          "url": "/en/betting/Lottery/Belgium+-+567695",
+          "sport": null,
+          "region": "Belgium",
+          "childs": [
+            {
+              "uid": "1605138",
+              "id": null,
+              "treeIdPath": null,
+              "label": "KENO",
+              "url": "/en/betting/Lottery/Belgium/KENO+-+1605138",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605139",
+              "id": null,
+              "treeIdPath": null,
+              "label": "PICK-3",
+              "url": "/en/betting/Lottery/Belgium/PICK-3+-+1605139",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "571438",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Canada",
+          "url": "/en/betting/Lottery/Canada+-+571438",
+          "sport": null,
+          "region": "Canada",
+          "childs": [
+            {
+              "uid": "1605367",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTTO. 649",
+              "url": "/en/betting/Lottery/Canada/LOTTO.+649+-+1605367",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605368",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTTO. BC 49",
+              "url": "/en/betting/Lottery/Canada/LOTTO.+BC+49+-+1605368",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1819701",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ontario. KENO",
+              "url": "/en/betting/Lottery/Canada/Ontario/KENO+-+1819701",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1819702",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ontario. PICK-3",
+              "url": "/en/betting/Lottery/Canada/Ontario/PICK-3+-+1819702",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "585906",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Europe",
+          "url": "/en/betting/Lottery/Europe+-+585906",
+          "sport": null,
+          "region": "Europe",
+          "childs": [
+            {
+              "uid": "1605371",
+              "id": null,
+              "treeIdPath": null,
+              "label": "EuroMillions",
+              "url": "/en/betting/Lottery/Europe/EuroMillions+-+1605371",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "568140",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Germany",
+          "url": "/en/betting/Lottery/Germany+-+568140",
+          "sport": null,
+          "region": "Germany",
+          "childs": [
+            {
+              "uid": "1605382",
+              "id": null,
+              "treeIdPath": null,
+              "label": "KENO",
+              "url": "/en/betting/Lottery/Germany/KENO+-+1605382",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605381",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTTO",
+              "url": "/en/betting/Lottery/Germany/LOTTO+-+1605381",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "568141",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Greece",
+          "url": "/en/betting/Lottery/Greece+-+568141",
+          "sport": null,
+          "region": "Greece",
+          "childs": [
+            {
+              "uid": "1605389",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTTO. OPAP",
+              "url": "/en/betting/Lottery/Greece/LOTTO.+OPAP+-+1605389",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "480957",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Russia",
+          "url": "/en/betting/Lottery/Russia+-+480957",
+          "sport": null,
+          "region": "Russia",
+          "childs": [
+            {
+              "uid": "11579109",
+              "id": null,
+              "treeIdPath": null,
+              "label": "All or nothing",
+              "url": "/en/betting/Lottery/Russia/All+or+nothing+-+11579109",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1819716",
+              "id": null,
+              "treeIdPath": null,
+              "label": "KENO",
+              "url": "/en/betting/Lottery/Russia/KENO+-+1819716",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "18441869",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Ohota",
+              "url": "/en/betting/Lottery/Russia/Ohota+-+18441869",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "16047983",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Proshche chem dvazhdy dva",
+              "url": "/en/betting/Lottery/Russia/Proshche+chem+dvazhdy+dva+-+16047983",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "18441868",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Rapido Drive",
+              "url": "/en/betting/Lottery/Russia/Rapido+Drive+-+18441868",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "2948228",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Rapido Pro",
+              "url": "/en/betting/Lottery/Russia/Rapido+Pro+-+2948228",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "8576387",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Rapido Start",
+              "url": "/en/betting/Lottery/Russia/Rapido+Start+-+8576387",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19056914",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Rapido Ultra",
+              "url": "/en/betting/Lottery/Russia/Rapido+Ultra+-+19056914",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "13405854",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Russian Lotto Express",
+              "url": "/en/betting/Lottery/Russia/Russian+Lotto+Express+-+13405854",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "10418397",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Sportloto. 5 From 36",
+              "url": "/en/betting/Lottery/Russia/Sportloto/5+From+36+-+10418397",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "10418396",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Sportloto. 6 From 45",
+              "url": "/en/betting/Lottery/Russia/Sportloto/6+From+45+-+10418396",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605404",
+              "id": null,
+              "treeIdPath": null,
+              "label": "TOP-3",
+              "url": "/en/betting/Lottery/Russia/TOP-3+-+1605404",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "17785471",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Zabava",
+              "url": "/en/betting/Lottery/Russia/Zabava+-+17785471",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "568144",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Spain",
+          "url": "/en/betting/Lottery/Spain+-+568144",
+          "sport": null,
+          "region": "Spain",
+          "childs": [
+            {
+              "uid": "1605406",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTTO. La Primitiva",
+              "url": "/en/betting/Lottery/Spain/LOTTO.+La+Primitiva+-+1605406",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "501162",
+          "id": null,
+          "treeIdPath": null,
+          "label": "UK",
+          "url": "/en/betting/Lottery/UK+-+501162",
+          "sport": null,
+          "region": "Great Britain",
+          "childs": [
+            {
+              "uid": "571437",
+              "id": null,
+              "treeIdPath": null,
+              "label": "49's",
+              "url": "/en/betting/Lottery/UK/49%27s+-+571437",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "480958",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Ukraine",
+          "url": "/en/betting/Lottery/Ukraine+-+480958",
+          "sport": null,
+          "region": "Ukraine",
+          "childs": [
+            {
+              "uid": "1605408",
+              "id": null,
+              "treeIdPath": null,
+              "label": "KENO",
+              "url": "/en/betting/Lottery/Ukraine/KENO+-+1605408",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605410",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTO MAXIMA",
+              "url": "/en/betting/Lottery/Ukraine/LOTO+MAXIMA+-+1605410",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605409",
+              "id": null,
+              "treeIdPath": null,
+              "label": "LOTO TRIYKA",
+              "url": "/en/betting/Lottery/Ukraine/LOTO+TRIYKA+-+1605409",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605411",
+              "id": null,
+              "treeIdPath": null,
+              "label": "SUPER LOTO",
+              "url": "/en/betting/Lottery/Ukraine/SUPER+LOTO+-+1605411",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "597752",
+          "id": null,
+          "treeIdPath": null,
+          "label": "USA",
+          "url": "/en/betting/Lottery/USA+-+597752",
+          "sport": null,
+          "region": "USA",
+          "childs": [
+            {
+              "uid": "1819719",
+              "id": null,
+              "treeIdPath": null,
+              "label": "California. Daily 3",
+              "url": "/en/betting/Lottery/USA/California/Daily+3+-+1819719",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1819720",
+              "id": null,
+              "treeIdPath": null,
+              "label": "California. Daily 4",
+              "url": "/en/betting/Lottery/USA/California/Daily+4+-+1819720",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1819725",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Florida. Fantasy 5",
+              "url": "/en/betting/Lottery/USA/Florida/Fantasy+5+-+1819725",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "7948947",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Florida. Pick 3",
+              "url": "/en/betting/Lottery/USA/Florida/Pick+3+-+7948947",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "7948951",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Florida. Pick 4",
+              "url": "/en/betting/Lottery/USA/Florida/Pick+4+-+7948951",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1605415",
+              "id": null,
+              "treeIdPath": null,
+              "label": "New York. NUMBERS",
+              "url": "/en/betting/Lottery/USA/New+York/NUMBERS+-+1605415",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "598670",
+              "id": null,
+              "treeIdPath": null,
+              "label": "New York. WIN4",
+              "url": "/en/betting/Lottery/USA/New+York/WIN4+-+598670",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "439050",
+      "id": null,
+      "treeIdPath": null,
+      "label": "MMA",
+      "url": "/en/betting/MMA+-+439050",
+      "sport": "MMA",
+      "region": null,
+      "childs": [
+        {
+          "uid": "1431364",
+          "id": null,
+          "treeIdPath": null,
+          "label": "UFC",
+          "url": "/en/betting/MMA/UFC+-+1431364",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "6041807",
+      "id": null,
+      "treeIdPath": null,
+      "label": "MotoSport",
+      "url": "/en/betting/MotoSport+-+6041807",
+      "sport": "MotoSport",
+      "region": null,
+      "childs": [
+        {
+          "uid": "6041812",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/MotoSport/Outright+-+6041812",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "28458860",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Speedway World Championship",
+              "url": "/en/betting/MotoSport/Outright/Speedway+World+Championship+-+28458860",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "947",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Rugby League",
+      "url": "/en/betting/Rugby+League+-+947",
+      "sport": "Rugby League",
+      "region": null,
+      "childs": [
+        {
+          "uid": "465219",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Australia",
+          "url": "/en/betting/Rugby+League/Australia+-+465219",
+          "sport": null,
+          "region": "Australia",
+          "childs": [
+            {
+              "uid": "93731",
+              "id": null,
+              "treeIdPath": null,
+              "label": "NRL",
+              "url": "/en/betting/Rugby+League/Australia/NRL+-+93731",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "171514",
+              "id": null,
+              "treeIdPath": null,
+              "label": "State Of Origin",
+              "url": "/en/betting/Rugby+League/Australia/State+Of+Origin+-+171514",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "465218",
+          "id": null,
+          "treeIdPath": null,
+          "label": "England",
+          "url": "/en/betting/Rugby+League/England+-+465218",
+          "sport": null,
+          "region": "England",
+          "childs": [
+            {
+              "uid": "2417599",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Super League",
+              "url": "/en/betting/Rugby+League/England/Super+League+-+2417599",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "402553",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Rugby+League/Outright+-+402553",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "19154002",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Australia. NRL",
+              "url": "/en/betting/Rugby+League/Outright/Australia/NRL+-+19154002",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19153934",
+              "id": null,
+              "treeIdPath": null,
+              "label": "England. Super League",
+              "url": "/en/betting/Rugby+League/Outright/England/Super+League+-+19153934",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "27153050",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup",
+              "url": "/en/betting/Rugby+League/Outright/World+Cup+-+27153050",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "1580",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Rugby Union",
+      "url": "/en/betting/Rugby+Union+-+1580",
+      "sport": "Rugby Union",
+      "region": null,
+      "childs": [
+        {
+          "uid": "7390219",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Internationals",
+          "url": "/en/betting/Rugby+Union/Internationals+-+7390219",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "175901",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Six Nations",
+              "url": "/en/betting/Rugby+Union/Internationals/Six+Nations+-+175901",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "94006",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Super Rugby",
+          "url": "/en/betting/Rugby+Union/Super+Rugby+-+94006",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "12310499",
+          "id": null,
+          "treeIdPath": null,
+          "label": "URC",
+          "url": "/en/betting/Rugby+Union/URC+-+12310499",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "464951",
+          "id": null,
+          "treeIdPath": null,
+          "label": "England",
+          "url": "/en/betting/Rugby+Union/England+-+464951",
+          "sport": null,
+          "region": "England",
+          "childs": [
+            {
+              "uid": "2045",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Premiership",
+              "url": "/en/betting/Rugby+Union/England/Premiership+-+2045",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "94008",
+          "id": null,
+          "treeIdPath": null,
+          "label": "France",
+          "url": "/en/betting/Rugby+Union/France+-+94008",
+          "sport": null,
+          "region": "France",
+          "childs": [
+            {
+              "uid": "464814",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Top 14",
+              "url": "/en/betting/Rugby+Union/France/Top+14+-+464814",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "1416439",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Pro D2",
+              "url": "/en/betting/Rugby+Union/France/Pro+D2+-+1416439",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "934116",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Russia",
+          "url": "/en/betting/Rugby+Union/Russia+-+934116",
+          "sport": null,
+          "region": "Russia",
+          "childs": [
+            {
+              "uid": "1234387",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Championship",
+              "url": "/en/betting/Rugby+Union/Russia/Championship+-+1234387",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "4400589",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Cup",
+              "url": "/en/betting/Rugby+Union/Russia/Cup+-+4400589",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "16207576",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Vysshaya League",
+              "url": "/en/betting/Rugby+Union/Russia/Vysshaya+League+-+16207576",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "402546",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Rugby+Union/Outright+-+402546",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "19390340",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Six Nations",
+              "url": "/en/betting/Rugby+Union/Outright/Six+Nations+-+19390340",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "8434687",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Cup",
+              "url": "/en/betting/Rugby+Union/Outright/World+Cup+-+8434687",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "23747021",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Russia. Championship",
+              "url": "/en/betting/Rugby+Union/Outright/Russia/Championship+-+23747021",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "28690838",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Russia. Cup",
+              "url": "/en/betting/Rugby+Union/Outright/Russia/Cup+-+28690838",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19390415",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Super Rugby",
+              "url": "/en/betting/Rugby+Union/Outright/Super+Rugby+-+19390415",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "19390409",
+              "id": null,
+              "treeIdPath": null,
+              "label": "URC",
+              "url": "/en/betting/Rugby+Union/Outright/URC+-+19390409",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "2185",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Snooker",
+      "url": "/en/betting/Snooker+-+2185",
+      "sport": "Snooker",
+      "region": null,
+      "childs": [
+        {
+          "uid": "402554",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Snooker/Outright+-+402554",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "18241754",
+              "id": null,
+              "treeIdPath": null,
+              "label": "World Championship",
+              "url": "/en/betting/Snooker/Outright/World+Championship+-+18241754",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "382549",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Table Tennis",
+      "url": "/en/betting/Table+Tennis+-+382549",
+      "sport": "Table Tennis",
+      "region": null,
+      "childs": [
+        {
+          "uid": "11136315",
+          "id": null,
+          "treeIdPath": null,
+          "label": "WTT Contender",
+          "url": "/en/betting/Table+Tennis/WTT+Contender+-+11136315",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "23126943",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Skopje, North Macedonia. Men",
+              "url": "/en/betting/Table+Tennis/WTT+Contender/Skopje%2C+North+Macedonia/Men+-+23126943",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "23126942",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Skopje, North Macedonia. Women",
+              "url": "/en/betting/Table+Tennis/WTT+Contender/Skopje%2C+North+Macedonia/Women+-+23126942",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "5731870",
+          "id": null,
+          "treeIdPath": null,
+          "label": "LP",
+          "url": "/en/betting/Table+Tennis/Liga+Pro+-+5731870",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "12936032",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Belarus. Men",
+              "url": "/en/betting/Table+Tennis/Liga+Pro/Belarus/Men+-+12936032",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "9472704",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Czech Republic. Men",
+              "url": "/en/betting/Table+Tennis/Liga+Pro/Czech+Republic/Men+-+9472704",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "5731874",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Russia. Men",
+              "url": "/en/betting/Table+Tennis/Liga+Pro/Russia/Men+-+5731874",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "8237228",
+          "id": null,
+          "treeIdPath": null,
+          "label": "SC",
+          "url": "/en/betting/Table+Tennis/Setka+Cup+-+8237228",
+          "sport": null,
+          "region": "World",
+          "childs": [],
+          "hasChilds": false
+        },
+        {
+          "uid": "8237229",
+          "id": null,
+          "treeIdPath": null,
+          "label": "TT Cup",
+          "url": "/en/betting/Table+Tennis/TT+Cup+-+8237229",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "13312785",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Czech Republic. Men",
+              "url": "/en/betting/Table+Tennis/TT+Cup/Czech+Republic/Men+-+13312785",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "14275751",
+          "id": null,
+          "treeIdPath": null,
+          "label": "TT Elite Series",
+          "url": "/en/betting/Table+Tennis/TT+Elite+Series+-+14275751",
+          "sport": null,
+          "region": "Poland",
+          "childs": [
+            {
+              "uid": "14275755",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Poland. Men",
+              "url": "/en/betting/Table+Tennis/TT+Elite+Series/Poland/Men+-+14275755",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    },
+    {
+      "uid": "382582",
+      "id": null,
+      "treeIdPath": null,
+      "label": "Water Polo",
+      "url": "/en/betting/Water+Polo+-+382582",
+      "sport": "Water Polo",
+      "region": null,
+      "childs": [
+        {
+          "uid": "7390636",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Clubs. International",
+          "url": "/en/betting/Water+Polo/Clubs.+International+-+7390636",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "536741",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Champions League. Men",
+              "url": "/en/betting/Water+Polo/Clubs.+International/Champions+League/Men+-+536741",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "14798573",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Champions League. Women",
+              "url": "/en/betting/Water+Polo/Clubs.+International/Champions+League/Women+-+14798573",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "720183",
+              "id": null,
+              "treeIdPath": null,
+              "label": "EuroCup. Men",
+              "url": "/en/betting/Water+Polo/Clubs.+International/EuroCup/Men+-+720183",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            },
+            {
+              "uid": "15135817",
+              "id": null,
+              "treeIdPath": null,
+              "label": "EuroCup. Women",
+              "url": "/en/betting/Water+Polo/Clubs.+International/EuroCup/Women+-+15135817",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        },
+        {
+          "uid": "5570122",
+          "id": null,
+          "treeIdPath": null,
+          "label": "Outright",
+          "url": "/en/betting/Water+Polo/Outright+-+5570122",
+          "sport": null,
+          "region": "World",
+          "childs": [
+            {
+              "uid": "20173885",
+              "id": null,
+              "treeIdPath": null,
+              "label": "Champions League. Men",
+              "url": "/en/betting/Water+Polo/Outright/Champions+League/Men+-+20173885",
+              "sport": null,
+              "region": null,
+              "childs": [],
+              "hasChilds": false
+            }
+          ],
+          "hasChilds": true
+        }
+      ],
+      "hasChilds": true
+    }
+  ],
+  "hasChilds": false
+}

@@ -1,0 +1,4359 @@
+{
+  "id": 6227190,
+  "providerTimestamp": 1780301329000,
+  "sportsbookTimestamp": 1780301329000,
+  "name": "Juventud De Las Piedras (RES) v Montevideo Wanderers (RES)",
+  "defaultName": "Juventud De Las Piedras (RES) v Montevideo Wanderers (RES)",
+  "startDate": "2026-06-01T12:30:00.000+0000",
+  "status": 1,
+  "providerStatus": "not_started",
+  "eventType": "Match",
+  "sportId": 1,
+  "sportName": "Football",
+  "categoryId": 500000058,
+  "categoryName": "Uruguay",
+  "leagueId": 903,
+  "leagueName": "Uruguayan Reserves",
+  "competitors": [
+    {
+      "id": 10461,
+      "name": "Juventud De Las Piedras (Res)",
+      "externalIds": {
+        "RampFeed": "49_Juventud De Las Piedras (Res)",
+        "betradarUnified": "1111203619"
+      }
+    },
+    {
+      "id": 10460,
+      "name": "Montevideo Wanderers (Res)",
+      "externalIds": {
+        "RampFeed": "49_Montevideo Wanderers (Res)",
+        "betradarUnified": "1111203625"
+      }
+    }
+  ],
+  "odds": [
+    {
+      "id": 1,
+      "name": "3 Way",
+      "outcomes": [
+        {
+          "id": 1548151101,
+          "outcome": "{$competitor1}",
+          "outcomeId": "1001",
+          "status": 0,
+          "oddValue": 2.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151100,
+          "outcome": "X",
+          "outcomeId": "1002",
+          "status": 0,
+          "oddValue": 3.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151099,
+          "outcome": "{$competitor2}",
+          "outcomeId": "1003",
+          "status": 0,
+          "oddValue": 2.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "which team to score {!goalnr} goal",
+      "specifiers": {
+        "goalnr": "1"
+      },
+      "outcomes": [
+        {
+          "id": 1548151588,
+          "outcome": "{$competitor1}",
+          "outcomeId": "8001",
+          "status": 0,
+          "oddValue": 1.85,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151589,
+          "outcome": "none",
+          "outcomeId": "8002",
+          "status": 0,
+          "oddValue": 13.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151590,
+          "outcome": "{$competitor2}",
+          "outcomeId": "8003",
+          "status": 0,
+          "oddValue": 2.05,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Double chance",
+      "outcomes": [
+        {
+          "id": 1548151167,
+          "outcome": "{$competitor1}X",
+          "outcomeId": "10001",
+          "status": 0,
+          "oddValue": 1.4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151164,
+          "outcome": "{$competitor1}{$competitor2}",
+          "outcomeId": "10002",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151166,
+          "outcome": "X{$competitor2}",
+          "outcomeId": "10003",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Total goals",
+      "specifiers": {
+        "total": "0.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151225,
+          "outcome": "over {total}",
+          "outcomeId": "17001",
+          "status": 1,
+          "oddValue": 1.01,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151226,
+          "outcome": "under {total}",
+          "outcomeId": "17002",
+          "status": 0,
+          "oddValue": 11,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Total goals",
+      "specifiers": {
+        "total": "1.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151492,
+          "outcome": "over {total}",
+          "outcomeId": "17001",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151489,
+          "outcome": "under {total}",
+          "outcomeId": "17002",
+          "status": 0,
+          "oddValue": 4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Total goals",
+      "specifiers": {
+        "total": "2.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151332,
+          "outcome": "over {total}",
+          "outcomeId": "17001",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151329,
+          "outcome": "under {total}",
+          "outcomeId": "17002",
+          "status": 0,
+          "oddValue": 2.1,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Total goals",
+      "specifiers": {
+        "total": "3.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151277,
+          "outcome": "over {total}",
+          "outcomeId": "17001",
+          "status": 0,
+          "oddValue": 2.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151276,
+          "outcome": "under {total}",
+          "outcomeId": "17002",
+          "status": 0,
+          "oddValue": 1.4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Total goals",
+      "specifiers": {
+        "total": "4.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151570,
+          "outcome": "over {total}",
+          "outcomeId": "17001",
+          "status": 0,
+          "oddValue": 5.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151571,
+          "outcome": "under {total}",
+          "outcomeId": "17002",
+          "status": 0,
+          "oddValue": 1.11,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Total goals",
+      "specifiers": {
+        "total": "5.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151552,
+          "outcome": "over {total}",
+          "outcomeId": "17001",
+          "status": 0,
+          "oddValue": 8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151576,
+          "outcome": "under {total}",
+          "outcomeId": "17002",
+          "status": 0,
+          "oddValue": 1.04,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Both teams to score",
+      "outcomes": [
+        {
+          "id": 1548151233,
+          "outcome": "yes",
+          "outcomeId": "27001",
+          "status": 0,
+          "oddValue": 1.57,
+          "providerTimestamp": "2026-06-01T08:08:48.000+0000",
+          "updateDate": "1780301329000"
+        },
+        {
+          "id": 1548151235,
+          "outcome": "no",
+          "outcomeId": "27002",
+          "status": 0,
+          "oddValue": 2.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Matchbet & total goals",
+      "specifiers": {
+        "_id": "",
+        "total": "1.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151557,
+          "outcome": "{$competitor1} & over {total}",
+          "outcomeId": "35002",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151558,
+          "outcome": "{$competitor1} & under {total}",
+          "outcomeId": "35001",
+          "status": 0,
+          "oddValue": 9.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151554,
+          "outcome": "draw & over {total}",
+          "outcomeId": "35004",
+          "status": 0,
+          "oddValue": 4.25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151556,
+          "outcome": "draw & under {total}",
+          "outcomeId": "35003",
+          "status": 0,
+          "oddValue": 17,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151560,
+          "outcome": "{$competitor2} & over {total}",
+          "outcomeId": "35006",
+          "status": 0,
+          "oddValue": 3.4,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151553,
+          "outcome": "{$competitor2} & under {total}",
+          "outcomeId": "35005",
+          "status": 0,
+          "oddValue": 10.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Matchbet & total goals",
+      "specifiers": {
+        "_id": "",
+        "total": "2.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151580,
+          "outcome": "{$competitor1} & over {total}",
+          "outcomeId": "35002",
+          "status": 0,
+          "oddValue": 3.1,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151581,
+          "outcome": "{$competitor1} & under {total}",
+          "outcomeId": "35001",
+          "status": 0,
+          "oddValue": 5.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151578,
+          "outcome": "draw & over {total}",
+          "outcomeId": "35004",
+          "status": 0,
+          "oddValue": 9.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151579,
+          "outcome": "draw & under {total}",
+          "outcomeId": "35003",
+          "status": 0,
+          "oddValue": 4.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151573,
+          "outcome": "{$competitor2} & over {total}",
+          "outcomeId": "35006",
+          "status": 0,
+          "oddValue": 4.15,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151574,
+          "outcome": "{$competitor2} & under {total}",
+          "outcomeId": "35005",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Matchbet & total goals",
+      "specifiers": {
+        "_id": "",
+        "total": "3.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151282,
+          "outcome": "{$competitor1} & over {total}",
+          "outcomeId": "35002",
+          "status": 0,
+          "oddValue": 6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151283,
+          "outcome": "{$competitor1} & under {total}",
+          "outcomeId": "35001",
+          "status": 0,
+          "oddValue": 3.4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151280,
+          "outcome": "draw & over {total}",
+          "outcomeId": "35004",
+          "status": 0,
+          "oddValue": 9.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151281,
+          "outcome": "draw & under {total}",
+          "outcomeId": "35003",
+          "status": 0,
+          "oddValue": 4.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151278,
+          "outcome": "{$competitor2} & over {total}",
+          "outcomeId": "35006",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151279,
+          "outcome": "{$competitor2} & under {total}",
+          "outcomeId": "35005",
+          "status": 0,
+          "oddValue": 4.3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Matchbet & total goals",
+      "specifiers": {
+        "_id": "",
+        "total": "4.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151319,
+          "outcome": "{$competitor1} & over {total}",
+          "outcomeId": "35002",
+          "status": 0,
+          "oddValue": 8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151318,
+          "outcome": "{$competitor1} & under {total}",
+          "outcomeId": "35001",
+          "status": 0,
+          "oddValue": 2.65,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151325,
+          "outcome": "draw & over {total}",
+          "outcomeId": "35004",
+          "status": 0,
+          "oddValue": 25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151323,
+          "outcome": "draw & under {total}",
+          "outcomeId": "35003",
+          "status": 0,
+          "oddValue": 3.4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151327,
+          "outcome": "{$competitor2} & over {total}",
+          "outcomeId": "35006",
+          "status": 0,
+          "oddValue": 9.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151326,
+          "outcome": "{$competitor2} & under {total}",
+          "outcomeId": "35005",
+          "status": 0,
+          "oddValue": 3.1,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Halftime/fulltime",
+      "outcomes": [
+        {
+          "id": 1548151509,
+          "outcome": "{$competitor1}/{$competitor1}",
+          "outcomeId": "42001",
+          "status": 0,
+          "oddValue": 3.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151511,
+          "outcome": "{$competitor1}/X",
+          "outcomeId": "42002",
+          "status": 0,
+          "oddValue": 12.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151510,
+          "outcome": "{$competitor1}/{$competitor2}",
+          "outcomeId": "42003",
+          "status": 0,
+          "oddValue": 27,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151515,
+          "outcome": "X/{$competitor1}",
+          "outcomeId": "42004",
+          "status": 0,
+          "oddValue": 6,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151513,
+          "outcome": "X/X",
+          "outcomeId": "42005",
+          "status": 0,
+          "oddValue": 5.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151518,
+          "outcome": "X/{$competitor2}",
+          "outcomeId": "42006",
+          "status": 0,
+          "oddValue": 7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151516,
+          "outcome": "{$competitor2}/{$competitor1}",
+          "outcomeId": "42007",
+          "status": 0,
+          "oddValue": 23,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151520,
+          "outcome": "{$competitor2}/X",
+          "outcomeId": "42008",
+          "status": 0,
+          "oddValue": 12.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151519,
+          "outcome": "{$competitor2}/{$competitor2}",
+          "outcomeId": "42009",
+          "status": 0,
+          "oddValue": 4.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "1st half - 3 way",
+      "outcomes": [
+        {
+          "id": 1548151257,
+          "outcome": "{$competitor1}",
+          "outcomeId": "55001",
+          "status": 0,
+          "oddValue": 2.65,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151266,
+          "outcome": "draw",
+          "outcomeId": "55002",
+          "status": 0,
+          "oddValue": 2.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151262,
+          "outcome": "{$competitor2}",
+          "outcomeId": "55003",
+          "status": 0,
+          "oddValue": 3.2,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "1st half - total goals",
+      "specifiers": {
+        "total": "0.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151161,
+          "outcome": "over {total}",
+          "outcomeId": "62001",
+          "status": 0,
+          "oddValue": 1.29,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151160,
+          "outcome": "under {total}",
+          "outcomeId": "62002",
+          "status": 0,
+          "oddValue": 3.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "1st half - total goals",
+      "specifiers": {
+        "total": "1.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151370,
+          "outcome": "over {total}",
+          "outcomeId": "62001",
+          "status": 0,
+          "oddValue": 2.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151374,
+          "outcome": "under {total}",
+          "outcomeId": "62002",
+          "status": 0,
+          "oddValue": 1.45,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "1st half - total goals",
+      "specifiers": {
+        "total": "2.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151408,
+          "outcome": "over {total}",
+          "outcomeId": "62001",
+          "status": 0,
+          "oddValue": 6.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151411,
+          "outcome": "under {total}",
+          "outcomeId": "62002",
+          "status": 0,
+          "oddValue": 1.08,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "1st half - total goals",
+      "specifiers": {
+        "total": "3.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151273,
+          "outcome": "over {total}",
+          "outcomeId": "62001",
+          "status": 0,
+          "oddValue": 13,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151268,
+          "outcome": "under {total}",
+          "outcomeId": "62002",
+          "status": 1,
+          "oddValue": 1.005,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        }
+      ]
+    },
+    {
+      "id": 501,
+      "name": "Multigoals",
+      "specifiers": {
+        "_id": "582774977"
+      },
+      "outcomes": [
+        {
+          "id": 1548151450,
+          "outcome": "1-2",
+          "outcomeId": "501001",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151452,
+          "outcome": "1-3",
+          "outcomeId": "501002",
+          "status": 0,
+          "oddValue": 1.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151454,
+          "outcome": "1-4",
+          "outcomeId": "501003",
+          "status": 0,
+          "oddValue": 1.19,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151455,
+          "outcome": "1-5",
+          "outcomeId": "501004",
+          "status": 0,
+          "oddValue": 1.08,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151456,
+          "outcome": "1-6",
+          "outcomeId": "501005",
+          "status": 0,
+          "oddValue": 1.04,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151457,
+          "outcome": "2-3",
+          "outcomeId": "501006",
+          "status": 0,
+          "oddValue": 2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151458,
+          "outcome": "2-4",
+          "outcomeId": "501007",
+          "status": 0,
+          "oddValue": 1.45,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151461,
+          "outcome": "2-5",
+          "outcomeId": "501008",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151462,
+          "outcome": "2-6",
+          "outcomeId": "501009",
+          "status": 0,
+          "oddValue": 1.18,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151428,
+          "outcome": "3-4",
+          "outcomeId": "501010",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151430,
+          "outcome": "3-5",
+          "outcomeId": "501011",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151432,
+          "outcome": "3-6",
+          "outcomeId": "501012",
+          "status": 0,
+          "oddValue": 1.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151434,
+          "outcome": "4-6",
+          "outcomeId": "501014",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151436,
+          "outcome": "5-6",
+          "outcomeId": "501015",
+          "status": 0,
+          "oddValue": 6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151437,
+          "outcome": "7+",
+          "outcomeId": "501016",
+          "status": 0,
+          "oddValue": 18.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151439,
+          "outcome": "no goal",
+          "outcomeId": "501017",
+          "status": 0,
+          "oddValue": 17,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 889,
+      "name": "Correct score",
+      "outcomes": [
+        {
+          "id": 1548151154,
+          "outcome": "1:0",
+          "outcomeId": "889002",
+          "status": 0,
+          "oddValue": 9.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151153,
+          "outcome": "2:0",
+          "outcomeId": "889003",
+          "status": 0,
+          "oddValue": 12,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151293,
+          "outcome": "2:1",
+          "outcomeId": "889007",
+          "status": 0,
+          "oddValue": 9,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151152,
+          "outcome": "3:0",
+          "outcomeId": "889004",
+          "status": 0,
+          "oddValue": 23,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151290,
+          "outcome": "3:1",
+          "outcomeId": "889008",
+          "status": 0,
+          "oddValue": 16,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151305,
+          "outcome": "3:2",
+          "outcomeId": "889011",
+          "status": 0,
+          "oddValue": 19,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151151,
+          "outcome": "4:0",
+          "outcomeId": "889005",
+          "status": 0,
+          "oddValue": 48,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151288,
+          "outcome": "4:1",
+          "outcomeId": "889009",
+          "status": 0,
+          "oddValue": 33,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151304,
+          "outcome": "4:2",
+          "outcomeId": "889012",
+          "status": 0,
+          "oddValue": 44,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151302,
+          "outcome": "4:3",
+          "outcomeId": "889014",
+          "status": 0,
+          "oddValue": 75,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151242,
+          "outcome": "5:0",
+          "outcomeId": "889030",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151241,
+          "outcome": "5:1",
+          "outcomeId": "889031",
+          "status": 0,
+          "oddValue": 125,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151240,
+          "outcome": "5:2",
+          "outcomeId": "889032",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151238,
+          "outcome": "5:3",
+          "outcomeId": "889033",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151237,
+          "outcome": "5:4",
+          "outcomeId": "889034",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151236,
+          "outcome": "6:0",
+          "outcomeId": "889035",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151234,
+          "outcome": "6:1",
+          "outcomeId": "889036",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151232,
+          "outcome": "6:2",
+          "outcomeId": "889037",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151231,
+          "outcome": "6:3",
+          "outcomeId": "889038",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151201,
+          "outcome": "6:4",
+          "outcomeId": "889039",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151216,
+          "outcome": "6:5",
+          "outcomeId": "889040",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151214,
+          "outcome": "7:0",
+          "outcomeId": "889041",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151213,
+          "outcome": "7:1",
+          "outcomeId": "889042",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151212,
+          "outcome": "7:2",
+          "outcomeId": "889043",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151209,
+          "outcome": "7:3",
+          "outcomeId": "889044",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151207,
+          "outcome": "7:4",
+          "outcomeId": "889045",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151206,
+          "outcome": "8:0",
+          "outcomeId": "889046",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151205,
+          "outcome": "8:1",
+          "outcomeId": "889047",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151204,
+          "outcome": "8:2",
+          "outcomeId": "889048",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151203,
+          "outcome": "8:3",
+          "outcomeId": "889049",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151399,
+          "outcome": "9:0",
+          "outcomeId": "889050",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151398,
+          "outcome": "9:1",
+          "outcomeId": "889051",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151397,
+          "outcome": "9:2",
+          "outcomeId": "889052",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151255,
+          "outcome": "10:0",
+          "outcomeId": "889027",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151229,
+          "outcome": "10:1",
+          "outcomeId": "889028",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151227,
+          "outcome": "11:0",
+          "outcomeId": "889029",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151156,
+          "outcome": "0:0",
+          "outcomeId": "889001",
+          "status": 0,
+          "oddValue": 17,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151295,
+          "outcome": "1:1",
+          "outcomeId": "889006",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151306,
+          "outcome": "2:2",
+          "outcomeId": "889010",
+          "status": 0,
+          "oddValue": 11,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151303,
+          "outcome": "3:3",
+          "outcomeId": "889013",
+          "status": 0,
+          "oddValue": 34,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151300,
+          "outcome": "4:4",
+          "outcomeId": "889015",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151258,
+          "outcome": "5:5",
+          "outcomeId": "889026",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151298,
+          "outcome": "0:1",
+          "outcomeId": "889016",
+          "status": 0,
+          "oddValue": 10.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151253,
+          "outcome": "0:2",
+          "outcomeId": "889017",
+          "status": 0,
+          "oddValue": 15,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151272,
+          "outcome": "1:2",
+          "outcomeId": "889020",
+          "status": 0,
+          "oddValue": 9.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151251,
+          "outcome": "0:3",
+          "outcomeId": "889018",
+          "status": 0,
+          "oddValue": 30,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151270,
+          "outcome": "1:3",
+          "outcomeId": "889021",
+          "status": 0,
+          "oddValue": 19,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151267,
+          "outcome": "2:3",
+          "outcomeId": "889023",
+          "status": 0,
+          "oddValue": 24,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151249,
+          "outcome": "0:4",
+          "outcomeId": "889019",
+          "status": 0,
+          "oddValue": 85,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151269,
+          "outcome": "1:4",
+          "outcomeId": "889022",
+          "status": 0,
+          "oddValue": 55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151264,
+          "outcome": "2:4",
+          "outcomeId": "889024",
+          "status": 0,
+          "oddValue": 65,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151260,
+          "outcome": "3:4",
+          "outcomeId": "889025",
+          "status": 0,
+          "oddValue": 95,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151392,
+          "outcome": "0:5",
+          "outcomeId": "889056",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151391,
+          "outcome": "1:5",
+          "outcomeId": "889057",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151390,
+          "outcome": "2:5",
+          "outcomeId": "889058",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151388,
+          "outcome": "3:5",
+          "outcomeId": "889059",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151372,
+          "outcome": "4:5",
+          "outcomeId": "889060",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151369,
+          "outcome": "0:6",
+          "outcomeId": "889061",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151366,
+          "outcome": "1:6",
+          "outcomeId": "889062",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151364,
+          "outcome": "2:6",
+          "outcomeId": "889063",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151362,
+          "outcome": "3:6",
+          "outcomeId": "889064",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151360,
+          "outcome": "4:6",
+          "outcomeId": "889065",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151359,
+          "outcome": "5:6",
+          "outcomeId": "889066",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151357,
+          "outcome": "0:7",
+          "outcomeId": "889067",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151356,
+          "outcome": "1:7",
+          "outcomeId": "889068",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151354,
+          "outcome": "2:7",
+          "outcomeId": "889069",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151345,
+          "outcome": "3:7",
+          "outcomeId": "889070",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151344,
+          "outcome": "4:7",
+          "outcomeId": "889071",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151343,
+          "outcome": "0:8",
+          "outcomeId": "889072",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151342,
+          "outcome": "1:8",
+          "outcomeId": "889073",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151341,
+          "outcome": "2:8",
+          "outcomeId": "889074",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151340,
+          "outcome": "3:8",
+          "outcomeId": "889075",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151339,
+          "outcome": "0:9",
+          "outcomeId": "889076",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151337,
+          "outcome": "1:9",
+          "outcomeId": "889077",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151336,
+          "outcome": "2:9",
+          "outcomeId": "889078",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151395,
+          "outcome": "0:10",
+          "outcomeId": "889053",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151394,
+          "outcome": "1:10",
+          "outcomeId": "889054",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151393,
+          "outcome": "0:11",
+          "outcomeId": "889055",
+          "status": 0,
+          "oddValue": 150,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        }
+      ]
+    },
+    {
+      "id": 1035,
+      "name": "A goal scored in both halves",
+      "outcomes": [
+        {
+          "id": 1548151547,
+          "outcome": "yes",
+          "outcomeId": "1035001",
+          "status": 0,
+          "oddValue": 1.56,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151548,
+          "outcome": "no",
+          "outcomeId": "1035002",
+          "status": 0,
+          "oddValue": 2.15,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 1036,
+      "name": "Matchbet & both to score",
+      "specifiers": {
+        "_id": "582774993"
+      },
+      "outcomes": [
+        {
+          "id": 1548151170,
+          "outcome": "{$competitor1} & yes",
+          "outcomeId": "1036002",
+          "status": 0,
+          "oddValue": 4.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151171,
+          "outcome": "draw & yes",
+          "outcomeId": "1036001",
+          "status": 0,
+          "oddValue": 4.25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151169,
+          "outcome": "{$competitor2} & yes",
+          "outcomeId": "1036003",
+          "status": 0,
+          "oddValue": 4.65,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 1038,
+      "name": "Both teams to score & total goals",
+      "specifiers": {
+        "total": "2.5"
+      },
+      "outcomes": [
+        {
+          "id": 1548151484,
+          "outcome": "yes & over {total}",
+          "outcomeId": "1038003",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151483,
+          "outcome": "yes & under {total}",
+          "outcomeId": "1038004",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151486,
+          "outcome": "no & over {total}",
+          "outcomeId": "1038001",
+          "status": 0,
+          "oddValue": 9.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151485,
+          "outcome": "no & under {total}",
+          "outcomeId": "1038002",
+          "status": 0,
+          "oddValue": 2.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 1571,
+      "name": "Handicap (3 way)",
+      "specifiers": {
+        "_id": "582774971",
+        "hcp": "-1.0"
+      },
+      "outcomes": [
+        {
+          "id": 1548151601,
+          "outcome": "{$competitor1} ({+hcp})",
+          "outcomeId": "1571001",
+          "status": 0,
+          "oddValue": 4.15,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151602,
+          "outcome": "draw ({+hcp})",
+          "outcomeId": "1571002",
+          "status": 0,
+          "oddValue": 4.15,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151600,
+          "outcome": "{$competitor2} ({-hcp})",
+          "outcomeId": "1571003",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 2676,
+      "name": "1st half - Team to score {!goalnr} goal ",
+      "specifiers": {
+        "_id": "582775001",
+        "goalnr": "1"
+      },
+      "outcomes": [
+        {
+          "id": 1548151322,
+          "outcome": "{$competitor1}",
+          "outcomeId": "2676001",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151321,
+          "outcome": "none",
+          "outcomeId": "2676002",
+          "status": 0,
+          "oddValue": 3.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151328,
+          "outcome": "{$competitor2}",
+          "outcomeId": "2676003",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 2720,
+      "name": "Total corners",
+      "specifiers": {
+        "_id": "582813589"
+      },
+      "outcomes": [
+        {
+          "id": 1548430542,
+          "outcome": "1 or more corners",
+          "outcomeId": "2720001",
+          "status": 1,
+          "oddValue": 1.001,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430541,
+          "outcome": "2 or more corners",
+          "outcomeId": "2720002",
+          "status": 1,
+          "oddValue": 1.001,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430540,
+          "outcome": "3 or more corners",
+          "outcomeId": "2720003",
+          "status": 1,
+          "oddValue": 1.001,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430539,
+          "outcome": "4 or more corners",
+          "outcomeId": "2720004",
+          "status": 1,
+          "oddValue": 1.005,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430538,
+          "outcome": "5 or more corners",
+          "outcomeId": "2720005",
+          "status": 0,
+          "oddValue": 1.01,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430537,
+          "outcome": "6 or more corners",
+          "outcomeId": "2720006",
+          "status": 0,
+          "oddValue": 1.04,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430536,
+          "outcome": "7 or more corners",
+          "outcomeId": "2720007",
+          "status": 0,
+          "oddValue": 1.12,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430535,
+          "outcome": "8 or more corners",
+          "outcomeId": "2720008",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430533,
+          "outcome": "9 or more corners",
+          "outcomeId": "2720009",
+          "status": 0,
+          "oddValue": 1.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430554,
+          "outcome": "10 or more corners",
+          "outcomeId": "2720010",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430553,
+          "outcome": "11 or more corners",
+          "outcomeId": "2720011",
+          "status": 0,
+          "oddValue": 2.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430552,
+          "outcome": "12 or more corners",
+          "outcomeId": "2720012",
+          "status": 0,
+          "oddValue": 3.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430551,
+          "outcome": "13 or more corners",
+          "outcomeId": "2720013",
+          "status": 0,
+          "oddValue": 5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430550,
+          "outcome": "14 or more corners",
+          "outcomeId": "2720014",
+          "status": 0,
+          "oddValue": 7.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430549,
+          "outcome": "15 or more corners",
+          "outcomeId": "2720015",
+          "status": 0,
+          "oddValue": 11.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430548,
+          "outcome": "16 or more corners",
+          "outcomeId": "2720016",
+          "status": 1,
+          "oddValue": 19,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430547,
+          "outcome": "17 or more corners",
+          "outcomeId": "2720017",
+          "status": 1,
+          "oddValue": 33,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430546,
+          "outcome": "18 or more corners",
+          "outcomeId": "2720018",
+          "status": 1,
+          "oddValue": 60,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430545,
+          "outcome": "19 or more corners",
+          "outcomeId": "2720019",
+          "status": 1,
+          "oddValue": 100,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430544,
+          "outcome": "20 or more corners",
+          "outcomeId": "2720020",
+          "status": 1,
+          "oddValue": 150,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430543,
+          "outcome": "exactly 0 corners",
+          "outcomeId": "2720021",
+          "status": 1,
+          "oddValue": 150,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3134,
+      "name": "1st half Multigol / 2nd half Multigol",
+      "specifiers": {
+        "_id": "582774972"
+      },
+      "outcomes": [
+        {
+          "id": 1548151526,
+          "outcome": "0-4/1-4",
+          "outcomeId": "0070ba281153cd3b3319a23461c64f71",
+          "status": 0,
+          "oddValue": 1.18,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151508,
+          "outcome": "0-1/3-4",
+          "outcomeId": "04b0db770d99e716623c187cd5587f9d",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151504,
+          "outcome": "0-4/3-4",
+          "outcomeId": "0bc340dbd7ff20f72023711c92db42dd",
+          "status": 0,
+          "oddValue": 4.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151419,
+          "outcome": "3-4/0-4",
+          "outcomeId": "0c8d4a885145fd5d0850607b0687ead9",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151162,
+          "outcome": "0-3/1-2",
+          "outcomeId": "0cac6c2fcbf0c3c1f5bf9252ef67bc2c",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151536,
+          "outcome": "1-4/3-4",
+          "outcomeId": "0dac8efb91e40e24eabd0a3abc5ba889",
+          "status": 0,
+          "oddValue": 6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151490,
+          "outcome": "2-4/1-3",
+          "outcomeId": "0fcf360d93c2a876b3c9c219eeac4bb1",
+          "status": 0,
+          "oddValue": 3.1,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151473,
+          "outcome": "0-1/2-4",
+          "outcomeId": "1071b84b6c5a793c2fda1162d7c7ca9f",
+          "status": 0,
+          "oddValue": 3.15,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151324,
+          "outcome": "3-4/0-3",
+          "outcomeId": "142aafe496d890e794857da505bbc39a",
+          "status": 0,
+          "oddValue": 7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151389,
+          "outcome": "1-2/3-4",
+          "outcomeId": "17eeb16285287e2e63b87db66e094de0",
+          "status": 0,
+          "oddValue": 6.3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151535,
+          "outcome": "3-4/2-4",
+          "outcomeId": "18b24a5389c67b08225d748fad527fd7",
+          "status": 0,
+          "oddValue": 13,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151447,
+          "outcome": "1-2/2-4",
+          "outcomeId": "1e7eb118d52f3b1396c109a19a2cab4b",
+          "status": 0,
+          "oddValue": 3.05,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151406,
+          "outcome": "2-4/0-4",
+          "outcomeId": "2147215329e9269c301ebe8f3081c2e2",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151330,
+          "outcome": "2-4/1-2",
+          "outcomeId": "22acda221a4fe468eae91b214105606e",
+          "status": 0,
+          "oddValue": 3.9,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151499,
+          "outcome": "1-2/0-2",
+          "outcomeId": "22f878498ccaa0f13d8ca808632aa0f2",
+          "status": 0,
+          "oddValue": 1.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151275,
+          "outcome": "1-4/0-4",
+          "outcomeId": "28b79286b15a18d95f86e0b71dff4abc",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151211,
+          "outcome": "1-3/1-4",
+          "outcomeId": "2c78db63a433f4853229634483fa5178",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151478,
+          "outcome": "0-1/0-4",
+          "outcomeId": "2ca150407dac1ebe6f0f7c555ec5407c",
+          "status": 0,
+          "oddValue": 1.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151292,
+          "outcome": "1-2/1-3",
+          "outcomeId": "2dca658fdf71fee91b5c1df39ca5cef1",
+          "status": 0,
+          "oddValue": 2.1,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151524,
+          "outcome": "1-3/1-2",
+          "outcomeId": "30b42c904ea83a84aab01665070e9fbc",
+          "status": 0,
+          "oddValue": 2.2,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151529,
+          "outcome": "0-2/2-3",
+          "outcomeId": "3340001d02f51ff669fb2cbf9f75524d",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151410,
+          "outcome": "3-4/1-2",
+          "outcomeId": "3385d4a051906ad1902478dbd0b69198",
+          "status": 0,
+          "oddValue": 9.3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151420,
+          "outcome": "0-4/2-4",
+          "outcomeId": "38e7bcd1048bfb5a41fb7c077e2ed494",
+          "status": 0,
+          "oddValue": 2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151401,
+          "outcome": "0-1/0-3",
+          "outcomeId": "3e44a333ae94c5a79f274a92be12427d",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151591,
+          "outcome": "0-4/0-1",
+          "outcomeId": "4704b62ef4e9aa9d779e232824cb4fab",
+          "status": 0,
+          "oddValue": 1.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151498,
+          "outcome": "0-1/0-1",
+          "outcomeId": "49fcc81beff440004920fdf24e423b97",
+          "status": 0,
+          "oddValue": 2.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151424,
+          "outcome": "0-2/0-3",
+          "outcomeId": "4c82580a9bae6ebbebaa4e1d692a1360",
+          "status": 0,
+          "oddValue": 1.17,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151564,
+          "outcome": "1-2/0-1",
+          "outcomeId": "4d5b7e57cb48ae0a0764f87365bebc44",
+          "status": 0,
+          "oddValue": 2.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151224,
+          "outcome": "2-4/0-2",
+          "outcomeId": "56c9cd4305b9389c23beeaf6a24599e1",
+          "status": 0,
+          "oddValue": 3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151368,
+          "outcome": "1-4/1-2",
+          "outcomeId": "5a402df25c0a9f96343cd0367af7c793",
+          "status": 0,
+          "oddValue": 2.1,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151317,
+          "outcome": "1-2/0-4",
+          "outcomeId": "5cbe9e555b5453f3abe4c93fcfa5d518",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151453,
+          "outcome": "0-4/1-2",
+          "outcomeId": "5d4bf65c877536ada85fad3e6025d346",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151467,
+          "outcome": "0-3/2-3",
+          "outcomeId": "5f30cd9a8f45bc4375599446f35dcb16",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151183,
+          "outcome": "3-4/0-2",
+          "outcomeId": "61a252de88ee6bebfc40da0de8d529ff",
+          "status": 0,
+          "oddValue": 7.3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151271,
+          "outcome": "0-3/3-4",
+          "outcomeId": "6352a405763ab9888ee8fa85fda90c0a",
+          "status": 0,
+          "oddValue": 4.7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151193,
+          "outcome": "0-4/2-3",
+          "outcomeId": "64668e9fb1079f758d14d042f83d50fe",
+          "status": 0,
+          "oddValue": 2.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151460,
+          "outcome": "0-3/1-3",
+          "outcomeId": "6ecd2620ed74858e7cbc618b009c4f8e",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151376,
+          "outcome": "0-2/1-2",
+          "outcomeId": "72ab7376bde0e179a56afd609f5d0866",
+          "status": 0,
+          "oddValue": 1.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151182,
+          "outcome": "2-4/3-4",
+          "outcomeId": "734b50779049271f64ec30aa81aa0a55",
+          "status": 0,
+          "oddValue": 11,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151592,
+          "outcome": "1-4/1-3",
+          "outcomeId": "773b66f9e27c9f8be2ee9dbf16b694ec",
+          "status": 0,
+          "oddValue": 1.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151593,
+          "outcome": "0-3/0-4",
+          "outcomeId": "77eccbc5edb1162aebd6a40083224d72",
+          "status": 0,
+          "oddValue": 1.03,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151333,
+          "outcome": "1-3/0-1",
+          "outcomeId": "7cff786e0addf8235c54f5fe34a4a7fb",
+          "status": 0,
+          "oddValue": 2.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151297,
+          "outcome": "0-2/0-1",
+          "outcomeId": "852a776630dedb1969b6dae6a8e4ec63",
+          "status": 0,
+          "oddValue": 2.05,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151497,
+          "outcome": "1-4/2-4",
+          "outcomeId": "856665bd002fd492c5e05ba5bc3eb7ee",
+          "status": 0,
+          "oddValue": 2.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151470,
+          "outcome": "1-2/2-3",
+          "outcomeId": "8897cb3137639d95db1650f13bd04f29",
+          "status": 0,
+          "oddValue": 3.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151528,
+          "outcome": "0-2/3-4",
+          "outcomeId": "8ccaf9d934be692eac9bb3bef196bd41",
+          "status": 0,
+          "oddValue": 4.75,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151195,
+          "outcome": "2-4/2-4",
+          "outcomeId": "8f9150f153beca69273a989664d8825f",
+          "status": 0,
+          "oddValue": 4.55,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151228,
+          "outcome": "0-4/1-3",
+          "outcomeId": "9152b528159f10afc0d4e9813283f53e",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151210,
+          "outcome": "1-3/3-4",
+          "outcomeId": "951d39754316c9414bc42ee3ba25fae4",
+          "status": 0,
+          "oddValue": 6.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151409,
+          "outcome": "3-4/2-3",
+          "outcomeId": "96315c3dcafff33585251d3e0f14f6d2",
+          "status": 0,
+          "oddValue": 12,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151491,
+          "outcome": "0-2/1-3",
+          "outcomeId": "96c83b770f6b9d27e36177ab66b66c95",
+          "status": 0,
+          "oddValue": 1.45,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151412,
+          "outcome": "0-3/0-3",
+          "outcomeId": "97b20643705c82cab7f4def085f025ee",
+          "status": 0,
+          "oddValue": 1.07,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151472,
+          "outcome": "1-2/1-2",
+          "outcomeId": "9b453cfbef9399af9f519b968b3e3653",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151378,
+          "outcome": "0-4/0-2",
+          "outcomeId": "9e348b1f25885a03c921564eb7b9ce3a",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151464,
+          "outcome": "3-4/1-4",
+          "outcomeId": "a13806ce51b5ede4b8eb3c0bc715b384",
+          "status": 0,
+          "oddValue": 8.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151320,
+          "outcome": "3-4/1-3",
+          "outcomeId": "a1a537dbf8762e608d377cf3d45175bc",
+          "status": 0,
+          "oddValue": 7.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151208,
+          "outcome": "0-1/2-3",
+          "outcomeId": "a2885a5a5173a8b37dce4593f58c25c3",
+          "status": 0,
+          "oddValue": 3.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151546,
+          "outcome": "1-3/0-2",
+          "outcomeId": "a769993529c036990d009c035e36e4e0",
+          "status": 0,
+          "oddValue": 1.7,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151493,
+          "outcome": "1-3/2-4",
+          "outcomeId": "a7c7c6fa360e9c33698cf425cbbad249",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151443,
+          "outcome": "0-3/1-4",
+          "outcomeId": "aa0428093dc084a3c358644f2eee536b",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151192,
+          "outcome": "0-1/1-3",
+          "outcomeId": "ada0ff3f4ca95a6512ddd0ea696b4a22",
+          "status": 0,
+          "oddValue": 2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151414,
+          "outcome": "2-4/2-3",
+          "outcomeId": "afde4c07744e0a44d13ddee0cfb65a51",
+          "status": 0,
+          "oddValue": 5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151246,
+          "outcome": "2-4/1-4",
+          "outcomeId": "b0c5cd4095de0848527fa690ae1526e4",
+          "status": 0,
+          "oddValue": 2.85,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151521,
+          "outcome": "0-3/0-1",
+          "outcomeId": "b48c114230c5bd2756ebad4a13764aa5",
+          "status": 0,
+          "oddValue": 1.85,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151523,
+          "outcome": "0-3/2-4",
+          "outcomeId": "b5820e624e946cc273e9d68c9585de8c",
+          "status": 0,
+          "oddValue": 2.1,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151503,
+          "outcome": "1-2/1-4",
+          "outcomeId": "b651f3644839cb4ce9a306fc7e0772c3",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151584,
+          "outcome": "0-1/0-2",
+          "outcomeId": "bd524f153650c19122cc66f852b41999",
+          "status": 0,
+          "oddValue": 1.85,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151551,
+          "outcome": "1-4/2-3",
+          "outcomeId": "c252d743fcf1da21f288d45503182a02",
+          "status": 0,
+          "oddValue": 2.85,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151172,
+          "outcome": "0-2/0-2",
+          "outcomeId": "c491d67d0dd1f4ed264a9035a5361ca7",
+          "status": 0,
+          "oddValue": 1.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151565,
+          "outcome": "1-2/0-3",
+          "outcomeId": "c4f48dfba1a77d3ba5bf910908fdde4b",
+          "status": 0,
+          "oddValue": 1.7,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151532,
+          "outcome": "1-3/0-3",
+          "outcomeId": "c64dab419ff1173260cdbed2fa00fb96",
+          "status": 0,
+          "oddValue": 1.45,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151375,
+          "outcome": "3-4/0-1",
+          "outcomeId": "c8e1b1d93282b331642941a11eb79401",
+          "status": 0,
+          "oddValue": 11.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151435,
+          "outcome": "0-4/0-4",
+          "outcomeId": "cd0168ff56e7bf7b24385b93a9fe77e1",
+          "status": 0,
+          "oddValue": 1.01,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151313,
+          "outcome": "0-1/1-4",
+          "outcomeId": "cd28d59a75669fd8ec186ebb7abfe83e",
+          "status": 0,
+          "oddValue": 1.85,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151559,
+          "outcome": "1-4/1-4",
+          "outcomeId": "d1fbc0b0ba3fffad0a541152a3486463",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151594,
+          "outcome": "1-4/0-1",
+          "outcomeId": "d2f42d14d42d06889f4028a93c8af8d5",
+          "status": 0,
+          "oddValue": 2.4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151449,
+          "outcome": "1-4/0-2",
+          "outcomeId": "d36b725e4de4b1bd388e47ab54cd9528",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151451,
+          "outcome": "0-2/1-4",
+          "outcomeId": "d4fac3d4fa52b4238bb6c70518920807",
+          "status": 0,
+          "oddValue": 1.35,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151175,
+          "outcome": "2-4/0-3",
+          "outcomeId": "d538e52151340cceca9254743eb82e8f",
+          "status": 0,
+          "oddValue": 2.7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151596,
+          "outcome": "0-3/0-2",
+          "outcomeId": "d59a7a68b8a1ab730224f37910107014",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151577,
+          "outcome": "0-2/0-4",
+          "outcomeId": "dacc795c0fdb40da5199c5fd20a935b3",
+          "status": 0,
+          "oddValue": 1.11,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151442,
+          "outcome": "0-4/0-3",
+          "outcomeId": "db7c650f8739455cf36b7bac6ec095d2",
+          "status": 0,
+          "oddValue": 1.04,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151487,
+          "outcome": "1-3/0-4",
+          "outcomeId": "e37ed6b6187f06fd4f4d5f9919f40a25",
+          "status": 0,
+          "oddValue": 1.35,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151247,
+          "outcome": "1-3/2-3",
+          "outcomeId": "e3ecc632c75ce37555b9d75994564ec1",
+          "status": 0,
+          "oddValue": 3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151527,
+          "outcome": "1-4/0-3",
+          "outcomeId": "eb2f2a9a655b163c80c0945dee379e38",
+          "status": 0,
+          "oddValue": 1.4,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151441,
+          "outcome": "0-1/1-2",
+          "outcomeId": "ee2ec576cb4aa65c497a947acce41fe9",
+          "status": 0,
+          "oddValue": 2.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151555,
+          "outcome": "2-4/0-1",
+          "outcomeId": "ef53617b085e7e5e7d907426137b20cc",
+          "status": 0,
+          "oddValue": 4.7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151184,
+          "outcome": "0-2/2-4",
+          "outcomeId": "f1b0ecd950a41be0d8fecb7bb4cd623a",
+          "status": 0,
+          "oddValue": 2.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151245,
+          "outcome": "1-3/1-3",
+          "outcomeId": "f3425fe02f039d6208fad708156796c8",
+          "status": 0,
+          "oddValue": 1.75,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151586,
+          "outcome": "3-4/3-4",
+          "outcomeId": "f9572b2f60f94ed78ae479c92541bf8b",
+          "status": 0,
+          "oddValue": 27,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 3135,
+      "name": "{$competitor1} Multigol / {$competitor2} Multigol ",
+      "specifiers": {
+        "_id": "582774975"
+      },
+      "outcomes": [
+        {
+          "id": 1548151572,
+          "outcome": "0-4/1-4",
+          "outcomeId": "0070ba281153cd3b3319a23461c64f71",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151585,
+          "outcome": "0-1/3-4",
+          "outcomeId": "04b0db770d99e716623c187cd5587f9d",
+          "status": 0,
+          "oddValue": 10,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151502,
+          "outcome": "0-4/3-4",
+          "outcomeId": "0bc340dbd7ff20f72023711c92db42dd",
+          "status": 0,
+          "oddValue": 6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151403,
+          "outcome": "3-4/0-4",
+          "outcomeId": "0c8d4a885145fd5d0850607b0687ead9",
+          "status": 0,
+          "oddValue": 5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151355,
+          "outcome": "0-3/1-2",
+          "outcomeId": "0cac6c2fcbf0c3c1f5bf9252ef67bc2c",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151146,
+          "outcome": "1-4/3-4",
+          "outcomeId": "0dac8efb91e40e24eabd0a3abc5ba889",
+          "status": 0,
+          "oddValue": 7.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151531,
+          "outcome": "2-4/1-3",
+          "outcomeId": "0fcf360d93c2a876b3c9c219eeac4bb1",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151444,
+          "outcome": "0-1/2-4",
+          "outcomeId": "1071b84b6c5a793c2fda1162d7c7ca9f",
+          "status": 0,
+          "oddValue": 4.35,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151190,
+          "outcome": "3-4/0-3",
+          "outcomeId": "142aafe496d890e794857da505bbc39a",
+          "status": 0,
+          "oddValue": 4.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151448,
+          "outcome": "1-2/3-4",
+          "outcomeId": "17eeb16285287e2e63b87db66e094de0",
+          "status": 0,
+          "oddValue": 9.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151150,
+          "outcome": "3-4/2-4",
+          "outcomeId": "18b24a5389c67b08225d748fad527fd7",
+          "status": 0,
+          "oddValue": 10.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151501,
+          "outcome": "1-2/2-4",
+          "outcomeId": "1e7eb118d52f3b1396c109a19a2cab4b",
+          "status": 0,
+          "oddValue": 3.65,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151307,
+          "outcome": "2-4/0-4",
+          "outcomeId": "2147215329e9269c301ebe8f3081c2e2",
+          "status": 0,
+          "oddValue": 2.15,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151438,
+          "outcome": "2-4/1-2",
+          "outcomeId": "22acda221a4fe468eae91b214105606e",
+          "status": 0,
+          "oddValue": 3.45,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151421,
+          "outcome": "1-2/0-2",
+          "outcomeId": "22f878498ccaa0f13d8ca808632aa0f2",
+          "status": 0,
+          "oddValue": 1.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151396,
+          "outcome": "1-4/0-4",
+          "outcomeId": "28b79286b15a18d95f86e0b71dff4abc",
+          "status": 0,
+          "oddValue": 1.18,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151404,
+          "outcome": "1-3/1-4",
+          "outcomeId": "2c78db63a433f4853229634483fa5178",
+          "status": 0,
+          "oddValue": 1.7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151466,
+          "outcome": "0-1/0-4",
+          "outcomeId": "2ca150407dac1ebe6f0f7c555ec5407c",
+          "status": 0,
+          "oddValue": 1.7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151417,
+          "outcome": "1-2/1-3",
+          "outcomeId": "2dca658fdf71fee91b5c1df39ca5cef1",
+          "status": 0,
+          "oddValue": 2.15,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151178,
+          "outcome": "1-3/1-2",
+          "outcomeId": "30b42c904ea83a84aab01665070e9fbc",
+          "status": 0,
+          "oddValue": 2.1,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151550,
+          "outcome": "0-2/2-3",
+          "outcomeId": "3340001d02f51ff669fb2cbf9f75524d",
+          "status": 0,
+          "oddValue": 3.15,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151422,
+          "outcome": "3-4/1-2",
+          "outcomeId": "3385d4a051906ad1902478dbd0b69198",
+          "status": 0,
+          "oddValue": 7.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151402,
+          "outcome": "0-4/2-4",
+          "outcomeId": "38e7bcd1048bfb5a41fb7c077e2ed494",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151222,
+          "outcome": "0-1/0-3",
+          "outcomeId": "3e44a333ae94c5a79f274a92be12427d",
+          "status": 0,
+          "oddValue": 1.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151561,
+          "outcome": "0-4/0-1",
+          "outcomeId": "4704b62ef4e9aa9d779e232824cb4fab",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151416,
+          "outcome": "0-1/0-1",
+          "outcomeId": "49fcc81beff440004920fdf24e423b97",
+          "status": 0,
+          "oddValue": 2.7,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151361,
+          "outcome": "0-2/0-3",
+          "outcomeId": "4c82580a9bae6ebbebaa4e1d692a1360",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151239,
+          "outcome": "1-2/0-1",
+          "outcomeId": "4d5b7e57cb48ae0a0764f87365bebc44",
+          "status": 0,
+          "oddValue": 2.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151479,
+          "outcome": "2-4/0-2",
+          "outcomeId": "56c9cd4305b9389c23beeaf6a24599e1",
+          "status": 0,
+          "oddValue": 2.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151423,
+          "outcome": "1-4/1-2",
+          "outcomeId": "5a402df25c0a9f96343cd0367af7c793",
+          "status": 0,
+          "oddValue": 1.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151148,
+          "outcome": "1-2/0-4",
+          "outcomeId": "5cbe9e555b5453f3abe4c93fcfa5d518",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151387,
+          "outcome": "0-4/1-2",
+          "outcomeId": "5d4bf65c877536ada85fad3e6025d346",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151316,
+          "outcome": "0-3/2-3",
+          "outcomeId": "5f30cd9a8f45bc4375599446f35dcb16",
+          "status": 0,
+          "oddValue": 2.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151530,
+          "outcome": "3-4/0-2",
+          "outcomeId": "61a252de88ee6bebfc40da0de8d529ff",
+          "status": 0,
+          "oddValue": 5.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151468,
+          "outcome": "0-3/3-4",
+          "outcomeId": "6352a405763ab9888ee8fa85fda90c0a",
+          "status": 0,
+          "oddValue": 6.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151566,
+          "outcome": "0-4/2-3",
+          "outcomeId": "64668e9fb1079f758d14d042f83d50fe",
+          "status": 0,
+          "oddValue": 2.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151353,
+          "outcome": "0-3/1-3",
+          "outcomeId": "6ecd2620ed74858e7cbc618b009c4f8e",
+          "status": 0,
+          "oddValue": 1.4,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151446,
+          "outcome": "0-2/1-2",
+          "outcomeId": "72ab7376bde0e179a56afd609f5d0866",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151582,
+          "outcome": "2-4/3-4",
+          "outcomeId": "734b50779049271f64ec30aa81aa0a55",
+          "status": 0,
+          "oddValue": 11.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151482,
+          "outcome": "1-4/1-3",
+          "outcomeId": "773b66f9e27c9f8be2ee9dbf16b694ec",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151506,
+          "outcome": "0-3/0-4",
+          "outcomeId": "77eccbc5edb1162aebd6a40083224d72",
+          "status": 0,
+          "oddValue": 1.04,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151177,
+          "outcome": "1-3/0-1",
+          "outcomeId": "7cff786e0addf8235c54f5fe34a4a7fb",
+          "status": 0,
+          "oddValue": 2.2,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151413,
+          "outcome": "0-2/0-1",
+          "outcomeId": "852a776630dedb1969b6dae6a8e4ec63",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151525,
+          "outcome": "1-4/2-4",
+          "outcomeId": "856665bd002fd492c5e05ba5bc3eb7ee",
+          "status": 0,
+          "oddValue": 2.7,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151331,
+          "outcome": "1-2/2-3",
+          "outcomeId": "8897cb3137639d95db1650f13bd04f29",
+          "status": 0,
+          "oddValue": 4.05,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151400,
+          "outcome": "0-2/3-4",
+          "outcomeId": "8ccaf9d934be692eac9bb3bef196bd41",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151505,
+          "outcome": "2-4/2-4",
+          "outcomeId": "8f9150f153beca69273a989664d8825f",
+          "status": 0,
+          "oddValue": 4.35,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151415,
+          "outcome": "0-4/1-3",
+          "outcomeId": "9152b528159f10afc0d4e9813283f53e",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151562,
+          "outcome": "1-3/3-4",
+          "outcomeId": "951d39754316c9414bc42ee3ba25fae4",
+          "status": 0,
+          "oddValue": 7.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151197,
+          "outcome": "3-4/2-3",
+          "outcomeId": "96315c3dcafff33585251d3e0f14f6d2",
+          "status": 0,
+          "oddValue": 9.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151274,
+          "outcome": "0-2/1-3",
+          "outcomeId": "96c83b770f6b9d27e36177ab66b66c95",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151418,
+          "outcome": "0-3/0-3",
+          "outcomeId": "97b20643705c82cab7f4def085f025ee",
+          "status": 0,
+          "oddValue": 1.08,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151363,
+          "outcome": "1-2/1-2",
+          "outcomeId": "9b453cfbef9399af9f519b968b3e3653",
+          "status": 0,
+          "oddValue": 2.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151155,
+          "outcome": "0-4/0-2",
+          "outcomeId": "9e348b1f25885a03c921564eb7b9ce3a",
+          "status": 0,
+          "oddValue": 1.12,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151481,
+          "outcome": "3-4/1-4",
+          "outcomeId": "a13806ce51b5ede4b8eb3c0bc715b384",
+          "status": 0,
+          "oddValue": 5.3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151147,
+          "outcome": "3-4/1-3",
+          "outcomeId": "a1a537dbf8762e608d377cf3d45175bc",
+          "status": 0,
+          "oddValue": 5.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151563,
+          "outcome": "0-1/2-3",
+          "outcomeId": "a2885a5a5173a8b37dce4593f58c25c3",
+          "status": 0,
+          "oddValue": 4.65,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151163,
+          "outcome": "1-3/0-2",
+          "outcomeId": "a769993529c036990d009c035e36e4e0",
+          "status": 0,
+          "oddValue": 1.5,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151595,
+          "outcome": "1-3/2-4",
+          "outcomeId": "a7c7c6fa360e9c33698cf425cbbad249",
+          "status": 0,
+          "oddValue": 2.95,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151475,
+          "outcome": "0-3/1-4",
+          "outcomeId": "aa0428093dc084a3c358644f2eee536b",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151386,
+          "outcome": "0-1/1-3",
+          "outcomeId": "ada0ff3f4ca95a6512ddd0ea696b4a22",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151407,
+          "outcome": "2-4/2-3",
+          "outcomeId": "afde4c07744e0a44d13ddee0cfb65a51",
+          "status": 0,
+          "oddValue": 4.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151433,
+          "outcome": "2-4/1-4",
+          "outcomeId": "b0c5cd4095de0848527fa690ae1526e4",
+          "status": 0,
+          "oddValue": 2.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151185,
+          "outcome": "0-3/0-1",
+          "outcomeId": "b48c114230c5bd2756ebad4a13764aa5",
+          "status": 0,
+          "oddValue": 1.65,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151425,
+          "outcome": "0-3/2-4",
+          "outcomeId": "b5820e624e946cc273e9d68c9585de8c",
+          "status": 0,
+          "oddValue": 2.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151198,
+          "outcome": "1-2/1-4",
+          "outcomeId": "b651f3644839cb4ce9a306fc7e0772c3",
+          "status": 0,
+          "oddValue": 2.05,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151263,
+          "outcome": "0-1/0-2",
+          "outcomeId": "bd524f153650c19122cc66f852b41999",
+          "status": 0,
+          "oddValue": 1.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151474,
+          "outcome": "1-4/2-3",
+          "outcomeId": "c252d743fcf1da21f288d45503182a02",
+          "status": 0,
+          "oddValue": 3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151371,
+          "outcome": "0-2/0-2",
+          "outcomeId": "c491d67d0dd1f4ed264a9035a5361ca7",
+          "status": 0,
+          "oddValue": 1.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151196,
+          "outcome": "1-2/0-3",
+          "outcomeId": "c4f48dfba1a77d3ba5bf910908fdde4b",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151469,
+          "outcome": "1-3/0-3",
+          "outcomeId": "c64dab419ff1173260cdbed2fa00fb96",
+          "status": 0,
+          "oddValue": 1.3,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151165,
+          "outcome": "3-4/0-1",
+          "outcomeId": "c8e1b1d93282b331642941a11eb79401",
+          "status": 0,
+          "oddValue": 8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151174,
+          "outcome": "0-4/0-4",
+          "outcomeId": "cd0168ff56e7bf7b24385b93a9fe77e1",
+          "status": 0,
+          "oddValue": 1.01,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151149,
+          "outcome": "0-1/1-4",
+          "outcomeId": "cd28d59a75669fd8ec186ebb7abfe83e",
+          "status": 0,
+          "oddValue": 2.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151168,
+          "outcome": "1-4/1-4",
+          "outcomeId": "d1fbc0b0ba3fffad0a541152a3486463",
+          "status": 0,
+          "oddValue": 1.6,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151537,
+          "outcome": "1-4/0-1",
+          "outcomeId": "d2f42d14d42d06889f4028a93c8af8d5",
+          "status": 0,
+          "oddValue": 2,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151191,
+          "outcome": "1-4/0-2",
+          "outcomeId": "d36b725e4de4b1bd388e47ab54cd9528",
+          "status": 0,
+          "oddValue": 1.4,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151358,
+          "outcome": "0-2/1-4",
+          "outcomeId": "d4fac3d4fa52b4238bb6c70518920807",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151445,
+          "outcome": "2-4/0-3",
+          "outcomeId": "d538e52151340cceca9254743eb82e8f",
+          "status": 0,
+          "oddValue": 2.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151173,
+          "outcome": "0-3/0-2",
+          "outcomeId": "d59a7a68b8a1ab730224f37910107014",
+          "status": 0,
+          "oddValue": 1.18,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151500,
+          "outcome": "0-2/0-4",
+          "outcomeId": "dacc795c0fdb40da5199c5fd20a935b3",
+          "status": 0,
+          "oddValue": 1.17,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151346,
+          "outcome": "0-4/0-3",
+          "outcomeId": "db7c650f8739455cf36b7bac6ec095d2",
+          "status": 0,
+          "oddValue": 1.03,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151230,
+          "outcome": "1-3/0-4",
+          "outcomeId": "e37ed6b6187f06fd4f4d5f9919f40a25",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151488,
+          "outcome": "1-3/2-3",
+          "outcomeId": "e3ecc632c75ce37555b9d75994564ec1",
+          "status": 0,
+          "oddValue": 3.25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151188,
+          "outcome": "1-4/0-3",
+          "outcomeId": "eb2f2a9a655b163c80c0945dee379e38",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151338,
+          "outcome": "0-1/1-2",
+          "outcomeId": "ee2ec576cb4aa65c497a947acce41fe9",
+          "status": 0,
+          "oddValue": 2.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151587,
+          "outcome": "2-4/0-1",
+          "outcomeId": "ef53617b085e7e5e7d907426137b20cc",
+          "status": 0,
+          "oddValue": 3.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151522,
+          "outcome": "0-2/2-4",
+          "outcomeId": "f1b0ecd950a41be0d8fecb7bb4cd623a",
+          "status": 0,
+          "oddValue": 2.9,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151575,
+          "outcome": "1-3/1-3",
+          "outcomeId": "f3425fe02f039d6208fad708156796c8",
+          "status": 0,
+          "oddValue": 1.7,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151507,
+          "outcome": "3-4/3-4",
+          "outcomeId": "f9572b2f60f94ed78ae479c92541bf8b",
+          "status": 0,
+          "oddValue": 25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 3265,
+      "name": "{$competitor1} multigoals",
+      "specifiers": {
+        "_id": "582774976"
+      },
+      "outcomes": [
+        {
+          "id": 1548151248,
+          "outcome": "1-2",
+          "outcomeId": "3265001",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151250,
+          "outcome": "1-3",
+          "outcomeId": "3265002",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151259,
+          "outcome": "1-4",
+          "outcomeId": "3265006",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151252,
+          "outcome": "2-3",
+          "outcomeId": "3265003",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151261,
+          "outcome": "2-4",
+          "outcomeId": "3265007",
+          "status": 0,
+          "oddValue": 2.1,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151265,
+          "outcome": "3-4",
+          "outcomeId": "3265008",
+          "status": 0,
+          "oddValue": 4.95,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151254,
+          "outcome": "5+",
+          "outcomeId": "3265004",
+          "status": 0,
+          "oddValue": 36,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151256,
+          "outcome": "no goal",
+          "outcomeId": "3265005",
+          "status": 0,
+          "oddValue": 4.85,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3266,
+      "name": "{$competitor2} multigoals",
+      "specifiers": {
+        "_id": "582774974"
+      },
+      "outcomes": [
+        {
+          "id": 1548151348,
+          "outcome": "1-2",
+          "outcomeId": "3266001",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151347,
+          "outcome": "1-3",
+          "outcomeId": "3266002",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151351,
+          "outcome": "1-4",
+          "outcomeId": "3266006",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151350,
+          "outcome": "2-3",
+          "outcomeId": "3266003",
+          "status": 0,
+          "oddValue": 2.4,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151367,
+          "outcome": "2-4",
+          "outcomeId": "3266007",
+          "status": 0,
+          "oddValue": 2.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151365,
+          "outcome": "3-4",
+          "outcomeId": "3266008",
+          "status": 0,
+          "oddValue": 5.8,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151349,
+          "outcome": "5+",
+          "outcomeId": "3266004",
+          "status": 0,
+          "oddValue": 50,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151352,
+          "outcome": "no goal",
+          "outcomeId": "3266005",
+          "status": 0,
+          "oddValue": 3.95,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3267,
+      "name": "1st half - multigoals",
+      "specifiers": {
+        "_id": "582774973"
+      },
+      "outcomes": [
+        {
+          "id": 1548151223,
+          "outcome": "1-2",
+          "outcomeId": "3267001",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151220,
+          "outcome": "1-3",
+          "outcomeId": "3267002",
+          "status": 0,
+          "oddValue": 1.35,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151215,
+          "outcome": "1-4",
+          "outcomeId": "3267006",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151221,
+          "outcome": "2-3",
+          "outcomeId": "3267003",
+          "status": 0,
+          "oddValue": 2.75,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151217,
+          "outcome": "2-4",
+          "outcomeId": "3267007",
+          "status": 0,
+          "oddValue": 2.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151194,
+          "outcome": "3-4",
+          "outcomeId": "3267008",
+          "status": 0,
+          "oddValue": 6.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151218,
+          "outcome": "5+",
+          "outcomeId": "3267004",
+          "status": 0,
+          "oddValue": 51,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151219,
+          "outcome": "no goal",
+          "outcomeId": "3267005",
+          "status": 0,
+          "oddValue": 3.3,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        }
+      ]
+    },
+    {
+      "id": 3268,
+      "name": "2nd half - multigoals",
+      "specifiers": {
+        "_id": "582774978"
+      },
+      "outcomes": [
+        {
+          "id": 1548151301,
+          "outcome": "1-2",
+          "outcomeId": "3268001",
+          "status": 0,
+          "oddValue": 1.55,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151299,
+          "outcome": "1-3",
+          "outcomeId": "3268002",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-05-31T20:28:55.000+0000",
+          "updateDate": "1780259336000"
+        },
+        {
+          "id": 1548151296,
+          "outcome": "1-4",
+          "outcomeId": "3268003",
+          "status": 0,
+          "oddValue": 1.19,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151294,
+          "outcome": "2-3",
+          "outcomeId": "3268004",
+          "status": 0,
+          "oddValue": 2.25,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151291,
+          "outcome": "2-4",
+          "outcomeId": "3268005",
+          "status": 0,
+          "oddValue": 1.85,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151286,
+          "outcome": "3-4",
+          "outcomeId": "3268007",
+          "status": 0,
+          "oddValue": 4.5,
+          "providerTimestamp": "2026-06-01T01:42:50.000+0000",
+          "updateDate": "1780288910000"
+        },
+        {
+          "id": 1548151284,
+          "outcome": "5+",
+          "outcomeId": "3268008",
+          "status": 0,
+          "oddValue": 22,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548151289,
+          "outcome": "no goal",
+          "outcomeId": "3268006",
+          "status": 0,
+          "oddValue": 5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3281,
+      "name": "{$competitor1} corners in each half",
+      "specifiers": {
+        "_id": "582813587"
+      },
+      "outcomes": [
+        {
+          "id": 1548430562,
+          "outcome": "1+ in each half",
+          "outcomeId": "3281001",
+          "status": 0,
+          "oddValue": 1.12,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430563,
+          "outcome": "2+ in each half",
+          "outcomeId": "3281002",
+          "status": 0,
+          "oddValue": 1.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430559,
+          "outcome": "3+ in each half",
+          "outcomeId": "3281003",
+          "status": 0,
+          "oddValue": 3.9,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430560,
+          "outcome": "4+ in each half",
+          "outcomeId": "3281004",
+          "status": 0,
+          "oddValue": 10.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430561,
+          "outcome": "5+ in each half",
+          "outcomeId": "3281005",
+          "status": 0,
+          "oddValue": 36,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3282,
+      "name": "{$competitor2} corners in each half",
+      "specifiers": {
+        "_id": "582813582"
+      },
+      "outcomes": [
+        {
+          "id": 1548430523,
+          "outcome": "1+ in each half",
+          "outcomeId": "3282001",
+          "status": 0,
+          "oddValue": 1.2,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430524,
+          "outcome": "2+ in each half",
+          "outcomeId": "3282002",
+          "status": 0,
+          "oddValue": 2.3,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430525,
+          "outcome": "3+ in each half",
+          "outcomeId": "3282003",
+          "status": 0,
+          "oddValue": 5.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430521,
+          "outcome": "4+ in each half",
+          "outcomeId": "3282004",
+          "status": 0,
+          "oddValue": 19,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430522,
+          "outcome": "5+ in each half",
+          "outcomeId": "3282005",
+          "status": 1,
+          "oddValue": 90,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3284,
+      "name": "Each half: goals & Corners",
+      "specifiers": {
+        "_id": "582813584"
+      },
+      "outcomes": [
+        {
+          "id": 1548430511,
+          "outcome": "A goal in each half and 3+ corners in each half",
+          "outcomeId": "3284001",
+          "status": 0,
+          "oddValue": 2.05,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430518,
+          "outcome": "A goal in each half and 4+ corners in each half",
+          "outcomeId": "3284002",
+          "status": 0,
+          "oddValue": 3.05,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430516,
+          "outcome": "A goal in each half and 5+ corners in each half",
+          "outcomeId": "3284003",
+          "status": 0,
+          "oddValue": 5.5,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3285,
+      "name": "Each team corners in each half",
+      "specifiers": {
+        "_id": "582813585"
+      },
+      "outcomes": [
+        {
+          "id": 1548430558,
+          "outcome": "1+ corners each team in each half",
+          "outcomeId": "3285001",
+          "status": 0,
+          "oddValue": 1.45,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430557,
+          "outcome": "2+ corners each team in each half",
+          "outcomeId": "3285002",
+          "status": 0,
+          "oddValue": 4.6,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430556,
+          "outcome": "3+ corners each team in each half",
+          "outcomeId": "3285003",
+          "status": 0,
+          "oddValue": 25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430555,
+          "outcome": "4+ corners each team in each half",
+          "outcomeId": "3285004",
+          "status": 1,
+          "oddValue": 150,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3287,
+      "name": "Each team total corners",
+      "specifiers": {
+        "_id": "582813586"
+      },
+      "outcomes": [
+        {
+          "id": 1548430517,
+          "outcome": "2+ corners each team",
+          "outcomeId": "3287001",
+          "status": 0,
+          "oddValue": 1.07,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430519,
+          "outcome": "3+ corners each team",
+          "outcomeId": "3287002",
+          "status": 0,
+          "oddValue": 1.35,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430520,
+          "outcome": "4+ corners each team",
+          "outcomeId": "3287003",
+          "status": 0,
+          "oddValue": 2.05,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430512,
+          "outcome": "5+ corners each team",
+          "outcomeId": "3287004",
+          "status": 0,
+          "oddValue": 3.75,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430513,
+          "outcome": "6+ corners each team",
+          "outcomeId": "3287005",
+          "status": 0,
+          "oddValue": 7.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430514,
+          "outcome": "7+ corners each team",
+          "outcomeId": "3287006",
+          "status": 0,
+          "oddValue": 19,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430515,
+          "outcome": "8+ corners each team",
+          "outcomeId": "3287007",
+          "status": 0,
+          "oddValue": 55,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    },
+    {
+      "id": 3288,
+      "name": "Corners In each half",
+      "specifiers": {
+        "_id": "582813583"
+      },
+      "outcomes": [
+        {
+          "id": 1548430526,
+          "outcome": "3+ corners in each half",
+          "outcomeId": "3288001",
+          "status": 0,
+          "oddValue": 1.25,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430527,
+          "outcome": "4+ corners in each half",
+          "outcomeId": "3288002",
+          "status": 0,
+          "oddValue": 1.9,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430528,
+          "outcome": "5+ corners in each half",
+          "outcomeId": "3288003",
+          "status": 0,
+          "oddValue": 3.35,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430529,
+          "outcome": "6+ corners in each half",
+          "outcomeId": "3288004",
+          "status": 0,
+          "oddValue": 6.8,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430530,
+          "outcome": "7+ corners in each half",
+          "outcomeId": "3288005",
+          "status": 0,
+          "oddValue": 16,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        },
+        {
+          "id": 1548430531,
+          "outcome": "8+ corners in each half",
+          "outcomeId": "3288006",
+          "status": 1,
+          "oddValue": 50,
+          "providerTimestamp": "2026-06-01T00:33:44.000+0000",
+          "updateDate": "1780289782000"
+        }
+      ]
+    }
+  ],
+  "externalIds": {
+    "RampProvider": null,
+    "RampFeed": "15851577",
+    "BetradarCtrl": "191417847",
+    "betradarUnified": "sr:match:71772916",
+    "betradar": "sr:match:71772916"
+  },
+  "additionalData": {
+    "subscription": {
+      "data": {
+        "id": "85ddb841047738e7abe7e360480e94fc",
+        "templateId": 1
+      }
+    }
+  },
+  "oddsCount": 424,
+  "resultedOddsCount": 0,
+  "totalOddsCount": 513,
+  "enrichment": {
+    "betBuilder": [
+      "active"
+    ]
+  },
+  "marketsCount": 31,
+  "enabled": true,
+  "antepost": false
+}
